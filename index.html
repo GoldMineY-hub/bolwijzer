@@ -312,7 +312,7 @@
             </a>
             <a href="#tools" onclick="setTimeout(()=>switchTab('koop'),100)" class="eco-link">
               <span style="font-size:20px;">&#127942;</span>
-              <div><div style="font-size:13px;font-weight:600;color:var(--text);">Koopblok Check</div><div style="font-size:11px;color:var(--text-muted);">Schat je kans in</div></div>
+              <div><div style="font-size:13px;font-weight:600;color:var(--text);">Koopblok Check</div><div style="font-size:11px;color:var(--text-muted);">Check je positie</div></div>
             </a>
           </div>
           <div class="eco-teaser">
@@ -411,15 +411,15 @@
       <div id="tab-koop" style="display:none">
         <div class="form-grid">
           <div class="form-group">
-            <label class="form-label" for="kbPrijs">Jouw verkoopprijs</label>
+            <label class="form-label" for="kbPrijs">Jouw verkoopprijs <span style="color:var(--text-muted);font-weight:400;">incl. verzending en btw</span></label>
             <input class="form-input" type="number" id="kbPrijs" placeholder="Bijv. 24.95" step="0.01" min="0">
           </div>
           <div class="form-group">
-            <label class="form-label" for="kbConcurrent">Laagste concurrent prijs</label>
+            <label class="form-label" for="kbConcurrent">Prijs van de koopblok-houder <span style="color:var(--text-muted);font-weight:400;">of laagste concurrent</span></label>
             <input class="form-input" type="number" id="kbConcurrent" placeholder="Bijv. 23.50" step="0.01" min="0">
           </div>
           <div class="form-group">
-            <label class="form-label">Levertijd</label>
+            <label class="form-label">Jouw levertijd</label>
             <div class="radio-group">
               <button class="radio-btn active" data-lt="1" onclick="setLevertijd(this)">1 dag</button>
               <button class="radio-btn" data-lt="2" onclick="setLevertijd(this)">2-3 dagen</button>
@@ -427,27 +427,32 @@
             </div>
           </div>
           <div class="form-group">
-            <label class="form-label">Prestatiescores</label>
-            <div class="slider-row">
-              <input class="slider" type="range" id="kbPrestatie" min="1" max="10" value="7" oninput="document.getElementById('kbPVal').textContent=this.value+'/10'">
-              <span class="slider-val" id="kbPVal">7/10</span>
-            </div>
+            <label class="form-label" for="kbConcLev">Levertijd van de concurrent</label>
+            <select class="form-select" id="kbConcLev">
+              <option value="1">1 dag (morgen in huis)</option>
+              <option value="2" selected>2-3 dagen</option>
+              <option value="3">4+ dagen</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="kbKwaliteit">Jouw kwaliteitsscore <span style="color:var(--text-muted);font-weight:400;">0 tot 100, zie je verkoopaccount</span></label>
+            <input class="form-input" type="number" id="kbKwaliteit" placeholder="Bijv. 72" min="0" max="100" step="1">
           </div>
         </div>
         <button class="calc-btn" onclick="berekenKoopblok()">Check mijn kans</button>
         <div style="margin-top:20px;padding:16px 20px;background:var(--orange-glow);border:1px solid rgba(249,115,22,0.15);border-radius:var(--radius-sm);font-size:13px;line-height:1.7;">
           <strong style="color:var(--text);display:block;margin-bottom:6px;">&#127942; Tips voor het koopblok</strong>
           <span style="color:var(--text-dim);">
-            <strong style="color:var(--text);">Prijs weegt het zwaarst</strong> (ca. 45%), maar je hoeft niet de goedkoopste te zijn. Binnen 3-5% van de laagste prijs is vaak voldoende als je levertijd en prestaties goed zijn.<br><br>
-            <strong style="color:var(--text);">Levertijd maakt het verschil.</strong> "Morgen in huis" via VVB of LVB geeft een groot voordeel. Overweeg Verzenden via Bol als je dit nog niet doet.<br><br>
-            <strong style="color:var(--text);">Prestatiescore is cumulatief.</strong> Een slechte week beinvloedt je score wekenlang. Houd je klantvragen onder 5% en lever altijd op tijd.
+            <strong style="color:var(--text);">Bol kijkt naar prijs, levering en kwaliteit.</strong> Hoe zwaar elke factor weegt, verschilt per categorie: bij alledaagse producten telt snelle levering het zwaarst, bij meubels vaak de prijs.<br><br>
+            <strong style="color:var(--text);">Een cent goedkoper heeft geen zin.</strong> Volgens bol maakt een prijsverschil van &euro;0,01 niet uit. Prijsoorlogen om centen kosten je alleen marge.<br><br>
+            <strong style="color:var(--text);">De kwaliteitsscore telt mee sinds juni 2026.</strong> Minimum is 65, vanaf 70 krijg je extra voordelen. <a href="artikelen/koopblok-winnen" style="color:var(--blue-soft);text-decoration:underline;">Lees de volledige koopblok-gids</a>.
           </span>
         </div>
         <div class="result" id="kbResult">
           <div style="text-align:center;">
             <div class="score-ring">
               <svg viewBox="0 0 180 180"><circle class="ring-bg" cx="90" cy="90" r="75"/><circle class="ring-fill" id="kbRingFill" cx="90" cy="90" r="75" stroke-dasharray="471" stroke-dashoffset="471"/></svg>
-              <div class="score-text"><div class="score-num" id="kbScoreNum">0%</div><div class="score-label">koopblok kans</div></div>
+              <div class="score-text"><div class="score-num" id="kbScoreNum">0/3</div><div class="score-label">factoren sterk</div></div>
             </div>
             <p id="kbVerdict" style="font-size:15px;color:var(--text-dim);max-width:400px;margin:0 auto;"></p>
           </div>
@@ -506,11 +511,11 @@
         <p>Van KvK-registratie tot je eerste verkoop.</p>
         <div class="read-time">12 min leestijd</div>
       </a>
-      <a class="article-card" href="artikelen/koopblok-winnen.html">
-        <span class="article-tag tag-tips">Tips</span>
-        <h3>Koopblok winnen: 7 strategieen die echt werken</h3>
-        <p>Het koopblok bepaalt 90% van je verkopen.</p>
-        <div class="read-time">6 min leestijd</div>
+      <a class="article-card" href="artikelen/koopblok-winnen">
+        <span class="article-tag tag-tips">Gids</span>
+        <h3>Koopblok bol.com: zo win je het in 2026</h3>
+        <p>Prijs, levering en de nieuwe kwaliteitsscore: hoe bol het koopblok bepaalt.</p>
+        <div class="read-time">10 min leestijd</div>
       </a>
       <a class="article-card" href="artikelen/boloo-review.html">
         <span class="article-tag tag-review">Review</span>
@@ -829,22 +834,35 @@
 
   /* ---- KOOPBLOK ---- */
   function berekenKoopblok(){
-    const mp=parseFloat(document.getElementById('kbPrijs').value),cp=parseFloat(document.getElementById('kbConcurrent').value),pr=parseInt(document.getElementById('kbPrestatie').value);
-    if(isNaN(mp)||isNaN(cp)||mp<=0||cp<=0){alert('Vul alle velden in.');return;}
-    const pd=(cp-mp)/cp*100;
-    let ps=pd>5?90:pd>0?70:pd>-3?40:pd>-10?20:5;
-    let ls=levertijd===1?90:levertijd===2?55:20;
-    let prs=pr*10;
-    const tot=Math.round(ps*0.45+ls*0.30+prs*0.25);
-    const circ=471,off=circ-circ*tot/100;
-    let col=tot>=70?'var(--green)':tot>=40?'var(--orange)':'var(--red)';
-    document.getElementById('kbRingFill').style.strokeDashoffset=off;
+    const mp=parseFloat(document.getElementById('kbPrijs').value),cp=parseFloat(document.getElementById('kbConcurrent').value),kq=parseFloat(document.getElementById('kbKwaliteit').value),cl=parseInt(document.getElementById('kbConcLev').value);
+    if(isNaN(mp)||isNaN(cp)||isNaN(kq)||mp<=0||cp<=0){alert('Vul je prijs, de prijs van je concurrent en je kwaliteitsscore in.');return;}
+    const G='var(--green)',O='var(--orange)',Rd='var(--red)';
+    const diff=mp-cp, pct=diff/cp*100;
+    let pr;
+    if(diff<=0.01) pr=[G,'Sterk','Je prijs is gelijk aan of lager dan die van je concurrent. Verder zakken levert weinig op: een cent verschil telt niet mee.'];
+    else if(pct<=3) pr=[O,'Redelijk','Je bent '+pct.toFixed(1).replace('.',',')+'% duurder. Met snellere levering of een betere kwaliteitsscore kun je dit vaak goedmaken.'];
+    else pr=[Rd,'Zwak','Je bent '+pct.toFixed(1).replace('.',',')+'% duurder. Controleer je prijssterren in je verkoopaccount; 4 sterren is volgens bol meestal goed.'];
+    let lv;
+    if(levertijd===3) lv=[Rd,'Zwak','Een levertijd van 4+ dagen maakt het koopblok winnen lastig. Overweeg Verzenden via bol of Logistiek via bol.'];
+    else if(levertijd<cl) lv=[G,'Sterk','Je levert sneller dan je concurrent. Dat weegt zwaar, vooral bij alledaagse producten.'];
+    else if(levertijd===cl) lv=[O,'Gelijk','Je levert even snel. Dan beslissen prijs en kwaliteit.'];
+    else lv=[Rd,'Zwak','Je concurrent levert sneller. Kijk of je je besteltijd later kunt zetten of sneller kunt verzenden.'];
+    let kw;
+    if(kq<65) kw=[Rd,'Onder minimum','Onder de 65 haal je de minimumnorm van bol niet. Bij een blijvend lage score (64 of lager) kan bol je account beëindigen.'];
+    else if(kq<70) kw=[O,'Voldoende','Je zit boven het minimum. Vanaf 70 krijg je extra voordelen, zoals altijd-aan Select-deals.'];
+    else if(kq<75) kw=[G,'Goed','Boven de 70 heb je de extra voordelen van bol. Vanaf 75 krijg je ook strike-bescherming bij eigen verzending.'];
+    else kw=[G,'Uitstekend','Topscore. Houd vooral levering op tijd en annuleringen stabiel.'];
+    const fs=[['Prijs',pr],['Levering',lv],['Kwaliteitsscore',kw]];
+    const sterk=fs.filter(x=>x[1][0]===G).length, zwak=fs.filter(x=>x[1][0]===Rd).length;
+    const col=zwak===0&&sterk>=2?G:zwak>=2?Rd:O;
+    const circ=471;
+    document.getElementById('kbRingFill').style.strokeDashoffset=circ-circ*sterk/3;
     document.getElementById('kbRingFill').style.stroke=col;
-    document.getElementById('kbScoreNum').textContent=tot+'%';
+    document.getElementById('kbScoreNum').textContent=sterk+'/3';
     document.getElementById('kbScoreNum').style.color=col;
-    document.getElementById('kbVerdict').textContent=tot>=75?'Sterke positie! Je hebt een goede kans op het koopblok.':tot>=50?'Redelijke kans. Verbeter je prijs of levertijd om sterker te staan.':'Lastige positie. Overweeg je prijs te verlagen of je levertijd te verkorten.';
-    const f=document.getElementById('kbFactors');
-    f.innerHTML=[['Prijs (45%)',ps],['Levertijd (30%)',ls],['Prestatie (25%)',prs],['Totaal',tot]].map(([l,v])=>{let c2=v>=60?'var(--green)':v>=30?'var(--orange)':'var(--red)';return`<div class="score-factor"><div class="score-factor-label">${l}</div><div class="score-factor-val" style="color:${c2}">${v}/100</div><div class="score-factor-bar"><div class="score-factor-fill" style="width:${v}%;background:${c2}"></div></div></div>`;}).join('');
+    const lab=document.querySelector('#kbResult .score-label'); if(lab) lab.textContent='factoren sterk';
+    document.getElementById('kbVerdict').textContent=(col===G?'Sterke positie voor het koopblok.':col===Rd?'Lastige positie. Begin bij de rode punten hieronder.':'Redelijke positie. Verbeter de oranje en rode punten.')+' Dit is een indicatie: bol weegt de factoren per categorie anders.';
+    document.getElementById('kbFactors').innerHTML=fs.map(([l,[c,s,uitleg]])=>`<div class="score-factor" style="text-align:left;grid-column:1/-1"><div class="score-factor-label">${l}: <strong style="color:${c}">${s}</strong></div><div style="font-size:14px;color:var(--text-dim);line-height:1.5;margin-top:4px">${uitleg}</div></div>`).join('');
     const b=document.getElementById('kbResult');b.classList.add('visible');b.scrollIntoView({behavior:'smooth',block:'nearest'});
   }
 
