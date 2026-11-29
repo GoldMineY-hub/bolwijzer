@@ -1,0 +1,72 @@
+/* BolWijzer: aanmeldblok voor de gratis Productcheck (Brevo, dubbele bevestiging).
+   Plaats <div data-bw-signup></div> (groot) of <div data-bw-signup="compact"></div>. */
+(function () {
+  var FORMS = {
+    nee: 'https://a5130788.sibforms.com/serve/MUIFAEmH1f6j4dkxN-vTR5295i6tcvfgV0aPTmalWZ5llZIcwP7Gtkr9RVeZgvEapM0_tSp5Skr15vDuRKqJVh5-iHomZz_D7UCg8zrxl2mbrozhtnC6oNAv00V3BM7PmjulBoSNa5-MaUrsUuv04QZSkUQJwMAWrWHH8UcHXfls_IG86ycI2QUKSoiHtCHUhd3f2hcJ7S_rx2n4cA==',
+    ja: 'https://a5130788.sibforms.com/serve/MUIFAF-T5HeRnAnerBiCQvcGEoBMahxkY1scAn2c7oerGjQunL6gBE_3MQ3NITrd4tOzbVFkGzJwZeWLUSBWxqOuqIeh-oEG-92fC_V1_RlfZHDokWwnD5Qj-FKguVA2gqSV25_i1vhtcA0SQN5q8CGklz4QjsN8_7g64_hI31xXhQndDwK3Fmc4NBeSpP3ZLD2rZvONzFTcs5DgmQ=='
+  };
+  var n = 0;
+
+  function done() { try { return localStorage.getItem('bw_signed_up') === '1'; } catch (e) { return false; } }
+
+  function render(el) {
+    var compact = el.getAttribute('data-bw-signup') === 'compact';
+    var id = 'bws' + (++n);
+    if (done()) {
+      el.innerHTML = compact ? '' : '<div class="bws-thanks"><strong>Je bent aangemeld.</strong> De Productcheck staat in je inbox. Niets ontvangen? Kijk even in je spam of reclamemap.</div>';
+      if (compact) el.style.display = 'none';
+      return;
+    }
+    el.classList.add('bws', compact ? 'bws-compact' : 'bws-full');
+    el.innerHTML =
+      '<div class="bws-badge">Gratis download</div>' +
+      '<h2 class="bws-title">' + (compact ? 'Reken al je producten in één keer door' : 'Gratis: de Productcheck-spreadsheet') + '</h2>' +
+      '<p class="bws-sub">Zie per product je winst, je minimumprijs en hoeveel je hooguit mag inkopen, <strong>voordat</strong> je voorraad koopt. Werkt in Excel en Google Sheets.</p>' +
+      (compact ? '' : '<ul class="bws-list"><li>Winst per product na btw, commissie, verzending en retouren</li><li>Minimumprijs voor jouw doelmarge</li><li>Maximale inkoopprijs bij je leverancier</li></ul>') +
+      '<form class="bws-form" novalidate>' +
+        '<fieldset class="bws-q"><legend>Verkoop je al op bol?</legend>' +
+          '<label><input type="radio" name="' + id + '-v" value="ja"> Ja, ik verkoop al</label>' +
+          '<label><input type="radio" name="' + id + '-v" value="nee"> Nee, ik wil starten</label>' +
+        '</fieldset>' +
+        '<div class="bws-row"><input type="email" name="email" required autocomplete="email" placeholder="jouw@email.nl" aria-label="E-mailadres">' +
+        '<button type="submit">Stuur mij de Productcheck</button></div>' +
+        '<input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" class="bws-hp" aria-hidden="true">' +
+        '<p class="bws-msg" role="status" aria-live="polite"></p>' +
+        '<p class="bws-note">Starters krijgen er een gratis e-mailcursus van 5 dagen bij, verkopers de Bol-update bij wijzigingen. Afmelden kan altijd. Lees onze <a href="/privacy">privacyverklaring</a>.</p>' +
+      '</form>';
+    var form = el.querySelector('form');
+    form.addEventListener('submit', function (ev) {
+      ev.preventDefault();
+      var msg = form.querySelector('.bws-msg');
+      var email = form.email.value.trim();
+      var v = form.querySelector('input[type=radio]:checked');
+      msg.className = 'bws-msg';
+      if (!v) { msg.textContent = 'Kies eerst of je al verkoopt op bol.'; msg.classList.add('err'); return; }
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { msg.textContent = 'Vul een geldig e-mailadres in.'; msg.classList.add('err'); return; }
+      var btn = form.querySelector('button'); btn.disabled = true; btn.textContent = 'Even geduld...';
+      var fd = new FormData();
+      fd.append('EMAIL', email);
+      fd.append('VERKOOPT_AL', v.value);
+      fd.append('email_address_check', form.email_address_check.value);
+      fd.append('locale', 'nl');
+      fetch(FORMS[v.value] + '?isAjax=1', { method: 'POST', body: fd })
+        .then(function (r) { return r.json().catch(function () { return { success: r.ok }; }); })
+        .then(function (j) {
+          if (j && j.success) {
+            try { localStorage.setItem('bw_signed_up', '1'); } catch (e) {}
+            form.innerHTML = '<div class="bws-ok"><strong>Bijna klaar! Check je inbox.</strong><br>We hebben je een bevestigingsmail gestuurd. Klik op de knop in die mail, dan krijg je de Productcheck direct toegestuurd. Niets ontvangen? Kijk in je spam of reclamemap.</div>';
+          } else {
+            msg.textContent = (j && j.errors && j.errors.EMAIL) ? 'Dit e-mailadres lijkt niet te kloppen. Controleer het even.' : 'Aanmelden lukte niet. Probeer het later nog eens.';
+            msg.classList.add('err'); btn.disabled = false; btn.textContent = 'Stuur mij de Productcheck';
+          }
+        })
+        .catch(function () {
+          msg.textContent = 'Aanmelden lukte niet. Controleer je verbinding en probeer het opnieuw.';
+          msg.classList.add('err'); btn.disabled = false; btn.textContent = 'Stuur mij de Productcheck';
+        });
+    });
+  }
+
+  function init() { [].forEach.call(document.querySelectorAll('[data-bw-signup]'), render); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+})();
