@@ -31,7 +31,7 @@
     /* ENHANCED RESULTS */
     .result-metrics { display: grid; grid-template-columns: repeat(3,1fr); gap: 12px; margin-bottom: 20px; }
     .result-metric { text-align: center; padding: 16px 12px; background: rgba(255,255,255,0.03); border: 1px solid var(--border); border-radius: var(--radius-sm); }
-    .result-metric-label { font-size: 11px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 4px; }
+    .result-metric-label { font-size:13px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 4px; }
     .result-metric-val { font-family: var(--font-display); font-weight: 800; font-size: 24px; }
 
     /* TIPS SECTION */
@@ -92,7 +92,7 @@
       .eco-grid { grid-template-columns: 1fr; }
       .card { padding: 24px 18px; }
       .trust-badges { gap: 12px; }
-      .trust-badge { font-size: 12px; }
+      .trust-badge { font-size:13px; }
       .faq-q { font-size: 14px; padding: 16px 0; }
       .section { padding: 48px 16px; }
     }
@@ -135,7 +135,7 @@
     <div style="position:absolute;top:-300px;left:50%;transform:translateX(-50%);width:900px;height:700px;background:radial-gradient(ellipse at center,var(--blue-glow) 0%,transparent 65%);pointer-events:none;animation:glowPulse 6s ease-in-out infinite;"></div>
 
     <div class="hero-calc-header anim-up">
-      <div style="display:inline-flex;align-items:center;gap:8px;padding:6px 16px;background:var(--green-glow);border:1px solid rgba(16,185,129,0.2);border-radius:100px;font-size:12px;font-weight:600;color:var(--green);margin-bottom:20px;text-transform:uppercase;letter-spacing:0.5px;">100% gratis - geen account nodig</div>
+      <div style="display:inline-flex;align-items:center;gap:8px;padding:6px 16px;background:var(--green-glow);border:1px solid rgba(16,185,129,0.2);border-radius:100px;font-size:13px;font-weight:600;color:var(--green);margin-bottom:20px;text-transform:uppercase;letter-spacing:0.5px;">100% gratis - geen account nodig</div>
       <h1 style="font-family:var(--font-display);font-weight:900;font-size:clamp(30px,5vw,48px);line-height:1.12;letter-spacing:-1.5px;max-width:700px;margin:0 auto 14px;">Bol.com Winstcalculator <span style="color:var(--blue-soft)">2026</span></h1>
       <p style="color:var(--text-dim);font-size:16px;max-width:560px;margin:0 auto;line-height:1.7;">Bereken direct wat je overhoudt per verkoop op bol.com. Inclusief de juiste commissie per categorie, echte verzendtarieven en retourkosten.</p>
       <div class="trust-badges">
@@ -214,13 +214,13 @@
           </select>
         </div>
         <div class="form-group full" style="margin-top:-8px;">
-          <div style="font-size:12px;color:var(--text-muted);padding:8px 12px;background:rgba(255,255,255,0.02);border-radius:8px;" id="verzendDetail">VVB Standaard pakket NL: &euro;5,07 excl. BTW</div>
+          <div style="font-size:13px;color:var(--text-muted);padding:8px 12px;background:rgba(255,255,255,0.02);border-radius:8px;" id="verzendDetail">VVB Standaard pakket NL: &euro;5,07 excl. BTW</div>
         </div>
         <div class="form-group">
           <label class="form-label">Bestemming</label>
           <div class="radio-group">
             <button class="radio-btn active" data-dest="nl" onclick="setDest(this)">Nederland</button>
-            <button class="radio-btn" data-dest="be" onclick="setDest(this)">Belgie</button>
+            <button class="radio-btn" data-dest="be" onclick="setDest(this)">België</button>
           </div>
         </div>
         <div class="form-group">
@@ -275,14 +275,14 @@
           <div style="font-size:14px;font-weight:600;color:var(--text);margin-bottom:14px;">&#128300; Wat als... simulator</div>
           <div class="wa-grid">
             <div>
-              <div style="font-size:12px;color:var(--text-muted);margin-bottom:6px;">Retourpercentage wijzigen</div>
+              <div style="font-size:13px;color:var(--text-muted);margin-bottom:6px;">Retourpercentage wijzigen</div>
               <div class="slider-row">
                 <input class="slider" type="range" id="waRetour" min="0" max="40" value="10" oninput="updateWatAls()">
                 <span class="slider-val" id="waRetourVal">10%</span>
               </div>
             </div>
             <div>
-              <div style="font-size:12px;color:var(--text-muted);margin-bottom:6px;">Verkoopprijs wijzigen</div>
+              <div style="font-size:13px;color:var(--text-muted);margin-bottom:6px;">Verkoopprijs wijzigen</div>
               <div class="slider-row">
                 <input class="slider" type="range" id="waPrijs" min="-30" max="30" value="0" oninput="updateWatAls()">
                 <span class="slider-val" id="waPrijsVal">+0%</span>
@@ -290,9 +290,9 @@
             </div>
           </div>
           <div class="wa-result-grid" id="waResult">
-            <div><div style="font-size:11px;color:var(--text-muted);">Nieuwe winst</div><div style="font-size:18px;font-weight:700;" id="waWinst">-</div></div>
-            <div><div style="font-size:11px;color:var(--text-muted);">Nieuwe marge</div><div style="font-size:18px;font-weight:700;" id="waMarge">-</div></div>
-            <div><div style="font-size:11px;color:var(--text-muted);">Verschil</div><div style="font-size:18px;font-weight:700;" id="waVerschil">-</div></div>
+            <div><div style="font-size:13px;color:var(--text-muted);">Nieuwe winst</div><div style="font-size:18px;font-weight:700;" id="waWinst">-</div></div>
+            <div><div style="font-size:13px;color:var(--text-muted);">Nieuwe marge</div><div style="font-size:18px;font-weight:700;" id="waMarge">-</div></div>
+            <div><div style="font-size:13px;color:var(--text-muted);">Verschil</div><div style="font-size:18px;font-weight:700;" id="waVerschil">-</div></div>
           </div>
         </div>
 
@@ -308,29 +308,29 @@
           <div class="eco-grid">
             <a href="#tools" class="eco-link">
               <span style="font-size:20px;">&#128202;</span>
-              <div><div style="font-size:13px;font-weight:600;color:var(--text);">Commissie Finder</div><div style="font-size:11px;color:var(--text-muted);">Alle tarieven per categorie</div></div>
+              <div><div style="font-size:13px;font-weight:600;color:var(--text);">Commissie Finder</div><div style="font-size:13px;color:var(--text-muted);">Alle tarieven per categorie</div></div>
             </a>
             <a href="#tools" onclick="setTimeout(()=>switchTab('koop'),100)" class="eco-link">
               <span style="font-size:20px;">&#127942;</span>
-              <div><div style="font-size:13px;font-weight:600;color:var(--text);">Koopblok Check</div><div style="font-size:11px;color:var(--text-muted);">Check je positie</div></div>
+              <div><div style="font-size:13px;font-weight:600;color:var(--text);">Koopblok Check</div><div style="font-size:13px;color:var(--text-muted);">Check je positie</div></div>
             </a>
           </div>
           <div class="eco-teaser">
             <span style="font-size:16px;">&#128161;</span>
-            <div style="font-size:12px;color:var(--text-dim);line-height:1.5;">
+            <div style="font-size:13px;color:var(--text-dim);line-height:1.5;">
               <strong style="color:var(--text);">Binnenkort op BolWijzer:</strong> automatische marge-berekening voor je hele assortiment met slimme AI. <a href="#newsletter" style="color:var(--blue-soft);text-decoration:underline;text-underline-offset:2px;">Blijf op de hoogte</a>
             </div>
           </div>
         </div>
 
         <!-- SUBTLE RYLEE MENTION -->
-        <div style="margin-top:12px;text-align:center;font-size:12px;color:var(--text-muted);">
+        <div style="margin-top:12px;text-align:center;font-size:13px;color:var(--text-muted);">
           Zoek je nu al een alles-in-een oplossing? Bekijk onze <a href="artikelen/boloo-vs-rylee.html" style="color:var(--text-dim);text-decoration:underline;text-underline-offset:2px;">onafhankelijke tool-vergelijking</a>.
         </div>
       </div>
 
       <!-- DISCLAIMER UNDER CALC -->
-      <div style="margin-top:20px;font-size:11px;color:var(--text-muted);line-height:1.6;text-align:center;">
+      <div style="margin-top:20px;font-size:13px;color:var(--text-muted);line-height:1.6;text-align:center;">
         Deze calculator geeft een indicatie op basis van publiek beschikbare bol.com tarieven (april 2026). De werkelijke commissie kan afwijken per subcategorie. Raadpleeg altijd je eigen verkoopaccount voor exacte bedragen.
       </div>
     </div>
@@ -403,7 +403,7 @@
         </div>
         <div class="internal-cta">
           <span style="font-size:20px;">&#128176;</span>
-          <div style="flex:1;"><div style="font-size:13px;font-weight:600;color:var(--text);">Wil je weten wat je overhoudt?</div><div style="font-size:12px;color:var(--text-muted);">Gebruik de commissie hierboven in onze Winstcalculator voor een complete berekening.</div></div>
+          <div style="flex:1;"><div style="font-size:13px;font-weight:600;color:var(--text);">Wil je weten wat je overhoudt?</div><div style="font-size:13px;color:var(--text-muted);">Gebruik de commissie hierboven in onze Winstcalculator voor een complete berekening.</div></div>
           <a href="#calculator" class="internal-cta-btn">Naar calculator &#8593;</a>
         </div>
       </div>
@@ -459,10 +459,10 @@
           <div class="score-factors" id="kbFactors"></div>
           <div class="internal-cta">
             <span style="font-size:20px;">&#128176;</span>
-            <div style="flex:1;"><div style="font-size:13px;font-weight:600;color:var(--text);">Koopblok strategie bepalen?</div><div style="font-size:12px;color:var(--text-muted);">Check eerst of je marge het toelaat om je prijs te verlagen met onze Winstcalculator.</div></div>
+            <div style="flex:1;"><div style="font-size:13px;font-weight:600;color:var(--text);">Koopblok strategie bepalen?</div><div style="font-size:13px;color:var(--text-muted);">Check eerst of je marge het toelaat om je prijs te verlagen met onze Winstcalculator.</div></div>
             <a href="#calculator" class="internal-cta-btn">Bereken winst &#8593;</a>
           </div>
-          <div style="margin-top:10px;text-align:center;font-size:12px;color:var(--text-muted);">
+          <div style="margin-top:10px;text-align:center;font-size:13px;color:var(--text-muted);">
             Wil je je prijs automatisch laten aanpassen? Lees onze <a href="artikelen/boloo-vs-rylee.html" style="color:var(--text-dim);text-decoration:underline;text-underline-offset:2px;">vergelijking van repricer-tools</a>.
           </div>
         </div>
@@ -609,7 +609,7 @@
     <footer class="footer">
       <div class="footer-brand">
         <div class="logo"><span class="logo-bol">Bol</span><span class="logo-wijzer">Wijzer</span><span class="logo-dot">.</span></div>
-        <p>De gratis toolkit en kennisbank voor slimme bol.com verkopers in Nederland en Belgie.</p>
+        <p>De gratis toolkit en kennisbank voor slimme bol.com verkopers in Nederland en België.</p>
       </div>
       <div class="footer-col"><h4>Tools</h4><a href="#calculator">Winstcalculator</a><a href="#tools">Commissie Finder</a><a href="#tools">Koopblok Check</a></div>
       <div class="footer-col"><h4>Reviews</h4><a href="artikelen/boloo-review.html">Boloo Review</a><a href="artikelen/boloo-vs-rylee.html">Boloo vs Rylee</a></div>
