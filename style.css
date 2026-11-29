@@ -2,9 +2,10 @@
 
 :root {
   --bg: #06090F;
-  --bg-card: rgba(255,255,255,0.025);
-  --bg-card-hover: rgba(255,255,255,0.045);
-  --border: rgba(255,255,255,0.06);
+  --bg-card: rgba(255,255,255,0.04);
+  --bg-card-hover: rgba(255,255,255,0.065);
+  --border: rgba(255,255,255,0.13);
+  --bg-band: #0C121D;
   --border-hover: rgba(0,70,255,0.3);
   --text: #D8DEE9;
   --text-dim: #9BA3B5;
@@ -110,6 +111,15 @@ a { color: inherit; text-decoration: none; }
 }
 .section-header a { font-size: 14px; font-weight: 500; color: var(--blue-soft); transition: opacity 0.2s; }
 .section-header a:hover { opacity: 0.8; }
+
+/* Afwisselende banden over de volle breedte, met een scheidingslijn */
+.section.band {
+  background: var(--bg-band);
+  box-shadow: 0 0 0 100vmax var(--bg-band);
+  clip-path: inset(0 -100vmax);
+  border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);
+}
+.section.band .card, .section.band .article-card { background: rgba(255,255,255,0.03); }
 
 /* CARD */
 .card {
