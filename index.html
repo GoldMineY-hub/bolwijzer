@@ -22,7 +22,7 @@
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"BolWijzer","url":"https://bolwijzer.nl","description":"Gratis bol.com winstcalculator en tools voor verkopers"}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"BolWijzer Winstcalculator","url":"https://bolwijzer.nl/#calculator","description":"Gratis bol.com winstcalculator 2026. Bereken je netto winst inclusief commissie, verzendkosten, retouren en BTW per productcategorie.","applicationCategory":"BusinessApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Hoe bereken ik mijn winst op bol.com?", "acceptedAnswer": {"@type": "Answer", "text": "Trek van je verkoopprijs eerst de btw af (bij 21% btw deel je door 1,21). Haal daarna je inkoopprijs, de bol-commissie (percentage over de prijs incl. btw plus een vast bedrag), je verzendkosten en je retourkosten eraf. Wat overblijft is je netto winst per verkoop. Onze gratis winstcalculator doet dit automatisch."}}, {"@type": "Question", "name": "Hoe werkt de BolWijzer winstcalculator?", "acceptedAnswer": {"@type": "Answer", "text": "Vul je verkoopprijs, inkoopprijs en productcategorie in. De calculator berekent automatisch de bol.com commissie, verzendkosten en retourkosten. Je ziet direct je netto winst, bruto marge en ROI per verkoop."}}, {"@type": "Question", "name": "Is de calculator echt gratis?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, 100% gratis. Geen account nodig, geen registratie, geen verborgen kosten. De berekening draait volledig in je browser, we slaan geen data op."}}, {"@type": "Question", "name": "Wat is een goede marge op bol.com?", "acceptedAnswer": {"@type": "Answer", "text": "Een bruto marge van minimaal 30% is een gezonde richtlijn. Na aftrek van alle kosten (commissie, verzending, retouren) wil je minimaal 15-20% netto marge overhouden om winstgevend te zijn."}}, {"@type": "Question", "name": "Hoe hoog is de bol.com commissie?", "acceptedAnswer": {"@type": "Answer", "text": "De commissie verschilt per productcategorie. Het varieert van 4,1% (elektrisch gereedschap) tot 20,7% (sieraden). De meeste categorieën zitten rond de 12,4%. Daarbovenop betaal je een vast bedrag per verkoop van meestal 0,85 euro."}}]}</script>
-  <link rel="stylesheet" href="style.css?v=20261130b">
+  <link rel="stylesheet" href="style.css?v=20261130f">
   <style>
     /* EXTRA STYLES FOR REDESIGN */
     .hero-calc { max-width: var(--max-w); margin: 0 auto; padding: 48px 24px 0; position: relative; }
@@ -294,30 +294,15 @@
           <button onclick="deelResultaat()" class="export-btn">&#128279; Deel link</button>
         </div>
 
-        <!-- BOLWIJZER ECOSYSTEM CTA -->
-        <div style="margin-top:20px;padding:22px;background:linear-gradient(135deg,var(--blue-glow),rgba(249,115,22,0.04));border:1px solid rgba(0,82,255,0.15);border-radius:12px;">
-          <div style="font-size:15px;font-weight:600;color:var(--text);margin-bottom:10px;">Ga verder met BolWijzer</div>
-          <div class="eco-grid">
-            <a href="#tools" class="eco-link">
-              <span style="font-size:20px;">&#128202;</span>
-              <div><div style="font-size:13px;font-weight:600;color:var(--text);">Commissie Finder</div><div style="font-size:13px;color:var(--text-muted);">Alle tarieven per categorie</div></div>
-            </a>
-            <a href="#tools" onclick="setTimeout(()=>switchTab('koop'),100)" class="eco-link">
-              <span style="font-size:20px;">&#127942;</span>
-              <div><div style="font-size:13px;font-weight:600;color:var(--text);">Koopblok Check</div><div style="font-size:13px;color:var(--text-muted);">Check je positie</div></div>
-            </a>
-          </div>
-          <div class="eco-teaser">
-            <span style="font-size:16px;">&#128161;</span>
-            <div style="font-size:13px;color:var(--text-dim);line-height:1.5;">
-              <strong style="color:var(--text);">Binnenkort op BolWijzer:</strong> automatische marge-berekening voor je hele assortiment met slimme AI. <a href="#newsletter" style="color:var(--blue-soft);text-decoration:underline;text-underline-offset:2px;">Blijf op de hoogte</a>
-            </div>
-          </div>
+        <!-- VERVOLGSTAP: PRODUCTCHECK -->
+        <div class="next-step">
+          <div class="next-step-text"><strong>Eén product berekend. Nu de rest van je lijst?</strong><span>Zet tot 100 producten naast elkaar in de gratis Productcheck, met minimumprijs, advertentieruimte en voorraadcheck.</span></div>
+          <a href="#productcheck" class="next-step-btn">Gratis Productcheck &#8595;</a>
         </div>
-
-        <!-- SUBTLE RYLEE MENTION -->
-        <div style="margin-top:12px;text-align:center;font-size:13px;color:var(--text-muted);">
-          Zoek je nu al een alles-in-een oplossing? Bekijk onze <a href="artikelen/boloo-vs-rylee" style="color:var(--text-dim);text-decoration:underline;text-underline-offset:2px;">onafhankelijke tool-vergelijking</a>.
+        <div class="next-step-links">
+          <a href="/bol-commissie-berekenen">&#128202; Commissie per categorie</a>
+          <a href="#tools" onclick="setTimeout(()=>switchTab('koop'),100)">&#127942; Koopblok Check</a>
+          <a href="/artikelen/bol-tools">&#128295; Welke tools heb je nodig?</a>
         </div>
       </div>
 
@@ -328,21 +313,72 @@
     </div>
   </section>
 
-  <!-- ============ 3. HOE WERKT HET ============ -->
-  <div style="max-width:var(--max-w);margin:0 auto;padding:8px 24px 0"><div data-bw-signup="compact"></div></div>
+  <!-- ============ 3. PRODUCTCHECK: DIT KRIJG JE ============ -->
+  <section class="section band" id="productcheck">
+    <div class="pc-wrap">
+      <div class="pc-info">
+        <span class="pc-kicker">Gratis download &middot; Google Sheets en Excel</span>
+        <h2>Reken al je producten door v&oacute;&oacute;rdat je inkoopt</h2>
+        <p class="pc-lead">De calculator rekent &eacute;&eacute;n product. De Productcheck rekent je hele lijst, en vertelt per product of het je doel haalt.</p>
+        <div class="pc-preview" aria-label="Voorbeeld van de Productcheck">
+          <div class="pc-bar"><span><b>Bol</b>Wijzer. Productcheck</span><span>Doelmarge <b class="g">20%</b></span><span>Totale winst <b>&euro;10,96</b></span></div>
+          <div class="pc-scroll"><table>
+            <thead><tr><th>Product</th><th>Verkoop</th><th>Inkoop</th><th>Winst</th><th>Marge</th><th>Min. prijs</th><th>Oordeel</th></tr></thead>
+            <tbody>
+              <tr><td>Siliconen bakmat</td><td>&euro;19,95</td><td>&euro;4,50</td><td><b>&euro;5,30</b></td><td>32,1%</td><td>&euro;16,23</td><td><span class="pc-ok">Haalt je doel</span></td></tr>
+              <tr><td>Houten speelgoedtrein</td><td>&euro;29,95</td><td>&euro;8,50</td><td><b>&euro;5,66</b></td><td>22,9%</td><td>&euro;28,63</td><td><span class="pc-ok">Haalt je doel</span></td></tr>
+              <tr class="pc-empty"><td>Jouw product&hellip;</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+            </tbody>
+          </table></div>
+        </div>
+        <ul class="pc-list">
+          <li><b>Winst en marge per product</b> na btw, commissie, verzending en retouren</li>
+          <li><b>Minimumprijs en maximale inkoopprijs</b> voor jouw doelmarge</li>
+          <li><b>Ruimte voor advertenties</b> en de maximale ACoS per product</li>
+          <li><b>Voorraadcheck:</b> hoeveel geld je erin stopt en wanneer je het terug hebt</li>
+          <li>Verzending via bol of zelf, NL en BE, met alle commissietarieven ingebouwd</li>
+        </ul>
+      </div>
+      <div class="pc-form"><div class="newsletter-card" data-bw-signup></div></div>
+    </div>
+  </section>
 
+  <!-- ============ 4. VOOR WIE ============ -->
   <section class="section">
-    <div class="section-header" style="justify-content:center;"><h2>Hoe werkt de calculator?</h2></div>
-    <div class="steps-row">
-      <div class="step-item"><div class="step-num">1</div><h4>Kies je categorie</h4><p>De commissie verschilt per productgroep op bol.com</p></div>
-      <div class="step-item"><div class="step-num">2</div><h4>Vul je prijzen in</h4><p>Verkoopprijs (incl. BTW) en inkoopprijs (excl. BTW)</p></div>
-      <div class="step-item"><div class="step-num">3</div><h4>Stel verzending in</h4><p>Kies vervoerder, pakketgrootte en bestemming</p></div>
-      <div class="step-item"><div class="step-num">4</div><h4>Zie je resultaat</h4><p>Direct je netto winst, marge en ROI per verkoop</p></div>
+    <div class="section-header" style="justify-content:center;text-align:center"><h2>Voor wie is BolWijzer?</h2></div>
+    <div class="who-grid">
+      <div class="who-card">
+        <div class="who-ic">&#127793;</div>
+        <h3>Je wilt starten op bol</h3>
+        <p>Je hebt een idee, maar weet nog niet of het iets oplevert. Je krijgt de Productcheck plus een korte mailcursus van 5 dagen:</p>
+        <ol class="who-days"><li>Wat je echt overhoudt</li><li>Een product kiezen</li><li>Wat je moet regelen</li><li>Waarom verkopers stoppen</li><li>Welke tools je nodig hebt</li></ol>
+        <button type="button" class="who-btn" data-pick="nee">Ik wil starten &#8594;</button>
+      </div>
+      <div class="who-card">
+        <div class="who-ic">&#128200;</div>
+        <h3>Je verkoopt al op bol</h3>
+        <p>Je hebt producten online en wilt weten welke echt geld opleveren, en welke je beter kunt schrappen. Je krijgt de Productcheck en een korte Bol-update als er iets verandert aan commissies of regels.</p>
+        <ul class="who-days"><li>Zie in &eacute;&eacute;n keer welke producten verlies draaien</li><li>Weet hoe ver je prijs omlaag kan voor het koopblok</li><li>Weet hoeveel je mag uitgeven aan advertenties</li></ul>
+        <button type="button" class="who-btn" data-pick="ja">Ik verkoop al &#8594;</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 5. WIE ZIT ERACHTER ============ -->
+  <section class="section band">
+    <div class="about">
+      <div class="about-avatar" aria-hidden="true">R</div>
+      <div>
+        <h2>Wie zit achter BolWijzer?</h2>
+        <p>Hoi, ik ben <strong>Riley</strong>. Ik heb bijna twee jaar zelf op bol.com verkocht. Het lastigste vond ik niet het verkopen, maar het kiezen: welk product levert na commissie, verzending en retouren echt iets op?</p>
+        <p>Ik wou dat ik deze website toen had gehad om mijn productkeuze te verbeteren. Daarom heb ik BolWijzer gemaakt: gratis rekentools en eerlijke uitleg, zodat jij v&oacute;&oacute;r de inkoop weet waar je aan begint.</p>
+        <p class="about-note">BolWijzer is onafhankelijk en niet gelieerd aan bol.com. Sommige tools die ik aanraad zijn partnerlinks, dat staat er dan altijd bij.</p>
+      </div>
     </div>
   </section>
 
   <!-- ============ WINST BEREKENEN UITLEG ============ -->
-  <section class="section band" id="winst-berekenen">
+  <section class="section" id="winst-berekenen">
     <div class="section-header" style="max-width:760px;margin-left:auto;margin-right:auto"><h2>Zo bereken je je winst op bol.com</h2></div>
     <div style="max-width:760px;margin:0 auto;color:var(--text-dim);font-size:16px;line-height:1.75">
       <p style="margin-bottom:16px">Je winst per verkoop op bol.com is wat er overblijft van je verkoopprijs nadat je de btw hebt afgedragen en alle kosten hebt betaald. De formule:</p>
@@ -371,8 +407,8 @@
     </div>
   </section>
 
-  <!-- ============ 4. PRAKTISCHE TIPS ============ -->
-  <section class="section">
+  <!-- ============ PRAKTISCHE TIPS ============ -->
+  <section class="section band">
     <div class="section-header"><h2>Tips voor een gezonde marge</h2></div>
     <div class="tips-grid">
       <div class="tip-card">
@@ -399,7 +435,7 @@
   </section>
 
   <!-- ============ 5. MEER TOOLS (TABS) ============ -->
-  <section class="section band" id="tools">
+  <section class="section" id="tools">
     <div class="section-header" style="justify-content:center;"><h2>Meer Gratis Tools</h2></div>
     <div class="tabs" style="max-width:600px;margin:0 auto 24px;">
       <button class="tab active" data-tab="comm" onclick="switchTab('comm')">&#128202; Commissie Finder</button>
@@ -495,29 +531,12 @@
     </div>
   </section>
 
-  <!-- ============ 6. TOOL VERGELIJKING ============ -->
-  <section class="section" id="vergelijk">
-    <div class="section-header"><h2>Populaire Bol.com Tools</h2><a href="artikelen/boloo-vs-rylee">Alle tools vergelijken &#8594;</a></div>
-    <div class="compare-grid">
-      <a class="compare-card" href="artikelen/boloo-review">
-        <div class="compare-logo" style="background:var(--blue-glow);color:var(--blue-soft)">B</div>
-        <h3>Boloo</h3><div class="compare-price">Vanaf &euro;29,95/mo</div>
-        <div class="compare-rating">&#9733;&#9733;&#9733;&#9733;&#9734; 4.3</div>
-        <span class="compare-link">Lees review &#8594;</span>
-      </a>
-      <div class="compare-card">
-        <div class="compare-logo" style="background:var(--green-glow);color:var(--green)">R</div>
-        <h3>Rylee</h3><div class="compare-price">Vanaf &euro;39/mo</div>
-        <div class="compare-rating">&#9733;&#9733;&#9733;&#9733;&#9733; 4.7</div>
-        <span class="compare-link" style="color:var(--text-muted);cursor:default;">Review binnenkort</span>
-      </div>
-      <div class="compare-card">
-        <div class="compare-logo" style="background:var(--orange-glow);color:var(--orange)">BT</div>
-        <h3>BolTools</h3><div class="compare-price">Vanaf &euro;24,95/mo</div>
-        <div class="compare-rating">&#9733;&#9733;&#9733;&#9733;&#9734; 4.1</div>
-        <span class="compare-link" style="color:var(--text-muted);cursor:default;">Review binnenkort</span>
-      </div>
-    </div>
+  <!-- ============ TOOLS-OVERZICHT ============ -->
+  <section class="section" style="padding-top:0">
+    <a class="tools-teaser" href="/artikelen/bol-tools">
+      <div><strong>Welke betaalde tools heb je echt nodig?</strong><span>Productonderzoek, repricers, klantmails en facturen: per fase op een rij, met prijzen.</span></div>
+      <span class="tools-teaser-btn">Bekijk het overzicht &#8594;</span>
+    </a>
   </section>
 
   <!-- ============ 7. ARTIKELEN ============ -->
@@ -601,7 +620,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-q" onclick="toggleFaq(this)">Kan ik de calculator voor meerdere producten tegelijk gebruiken?<span class="faq-arrow">+</span></button>
-        <div class="faq-a"><div class="faq-a-inner">De calculator berekent nu per product. We werken aan een slimme oplossing waarmee je straks je hele assortiment in een keer kunt doorrekenen, direct op BolWijzer. <a href="#newsletter" style="color:var(--blue-soft)">Meld je aan voor de nieuwsbrief</a> om als eerste toegang te krijgen. In de tussentijd kun je tools zoals <a href="artikelen/boloo-vs-rylee" style="color:var(--blue-soft)">Boloo of Rylee</a> overwegen die koppelen met je verkoopaccount.</div></div>
+        <div class="faq-a"><div class="faq-a-inner">De calculator op deze pagina rekent &eacute;&eacute;n product tegelijk. Wil je meerdere producten naast elkaar zetten? Gebruik dan de gratis <a href="#productcheck" style="color:var(--blue-soft)">Productcheck-spreadsheet</a>: tot 100 producten, met minimumprijs, advertentieruimte en voorraadcheck. Werkt in Google Sheets en Excel.</div></div>
       </div>
       <div class="faq-item">
         <button class="faq-q" onclick="toggleFaq(this)">Zijn LVB-kosten, advertenties en verpakking meegenomen?<span class="faq-arrow">+</span></button>
@@ -628,7 +647,7 @@
   </section>
 
   <!-- ============ 10. NEWSLETTER ============ -->
-  <section class="newsletter" id="productcheck"><div class="newsletter-card" data-bw-signup></div></section>
+  <section class="newsletter" id="aanmelden"><div class="newsletter-card" data-bw-signup></div></section>
 
   <!-- ============ 11. FOOTER ============ -->
   <div class="footer-wrap">
@@ -902,11 +921,11 @@
 
   /* ---- SCROLL ANIM ---- */
   const obs=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.style.opacity='1';x.target.style.transform='translateY(0)';}}),{threshold:0.1});
-  document.querySelectorAll('.compare-card,.article-card,.newsletter-card,.tip-card,.step-item').forEach(el=>{el.style.opacity='0';el.style.transform='translateY(20px)';el.style.transition='opacity 0.6s ease,transform 0.6s ease';obs.observe(el);});
+  document.querySelectorAll('.article-card,.tip-card,.who-card').forEach(el=>{el.style.opacity='0';el.style.transform='translateY(20px)';el.style.transition='opacity 0.6s ease,transform 0.6s ease';obs.observe(el);});
 
   /* Init commissie on first tab load */
   renderCommissie();
   </script>
-  <script src="/signup.js?v=1" defer></script>
+  <script src="/signup.js?v=2" defer></script>
 </body>
 </html>

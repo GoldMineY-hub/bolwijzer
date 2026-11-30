@@ -20,9 +20,9 @@
     el.classList.add('bws', compact ? 'bws-compact' : 'bws-full');
     el.innerHTML =
       '<div class="bws-badge">Gratis download</div>' +
-      '<h2 class="bws-title">' + (compact ? 'Reken al je producten in één keer door' : 'Gratis: de Productcheck-spreadsheet') + '</h2>' +
-      '<p class="bws-sub">Zie per product je winst, je minimumprijs en hoeveel je hooguit mag inkopen, <strong>voordat</strong> je voorraad koopt. Werkt in Excel en Google Sheets.</p>' +
-      (compact ? '' : '<ul class="bws-list"><li>Winst per product na btw, commissie, verzending en retouren</li><li>Minimumprijs voor jouw doelmarge</li><li>Maximale inkoopprijs bij je leverancier</li></ul>') +
+      '<h2 class="bws-title">' + (compact ? 'Reken al je producten in één keer door' : (el.closest('#productcheck') ? 'Stuur mij de Productcheck' : 'Gratis: de Productcheck-spreadsheet')) + '</h2>' +
+      (el.closest('#productcheck') ? '<p class="bws-sub">Je ontvangt hem direct na het bevestigen van je e-mailadres. Gratis, geen account nodig.</p>' : '<p class="bws-sub">Zie per product je winst, je minimumprijs en hoeveel je hooguit mag inkopen, <strong>voordat</strong> je voorraad koopt. Werkt in Excel en Google Sheets.</p>') +
+      (compact || el.closest('#productcheck') ? '' : '<ul class="bws-list"><li>Winst en marge per product na btw, commissie, verzending en retouren</li><li>Minimumprijs en maximale inkoopprijs voor jouw doelmarge</li><li>Advertentieruimte en voorraadcheck</li></ul>') +
       '<form class="bws-form" novalidate>' +
         '<fieldset class="bws-q"><legend>Verkoop je al op bol?</legend>' +
           '<label><input type="radio" name="' + id + '-v" value="ja"> Ja, ik verkoop al</label>' +
@@ -68,5 +68,18 @@
   }
 
   function init() { [].forEach.call(document.querySelectorAll('[data-bw-signup]'), render); }
+
+  // Knoppen met data-pick="ja|nee": scroll naar het eerste formulier en kies het antwoord alvast
+  document.addEventListener('click', function (ev) {
+    var b = ev.target.closest && ev.target.closest('[data-pick]');
+    if (!b) return;
+    var box = document.querySelector('#productcheck [data-bw-signup]') || document.querySelector('[data-bw-signup]');
+    if (!box) return;
+    box.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    var r = box.querySelector('input[type=radio][value="' + b.getAttribute('data-pick') + '"]');
+    if (r) r.checked = true;
+    var e = box.querySelector('input[type=email]');
+    if (e) setTimeout(function () { try { e.focus({ preventScroll: true }); } catch (x) { e.focus(); } }, 500);
+  });
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();
