@@ -526,3 +526,11 @@ a { color: inherit; text-decoration: none; }
 .related-tools { margin-top: 16px; font-size: 14px; color: var(--text-dim); }
 .related-tools a { color: var(--text); }
 @media (max-width: 760px) { .related-grid { grid-template-columns: 1fr; } }
+
+/* Gidsen-overzicht */
+.hub-intro { max-width: 680px; margin-top: 14px; font-size: 17px; line-height: 1.7; color: var(--text-dim); }
+.hub-intro a { color: var(--text); text-decoration: underline; }
+.hub-group { max-width: var(--max-w); margin: 0 auto; padding: 8px 24px 40px; }
+.hub-group h2 { font-size: 22px; margin-bottom: 16px; }
+.article-hero .hub-intro { margin-bottom: 32px; }
+@media (max-width: 480px) { .hub-group { padding-left: 20px; padding-right: 20px; } }
