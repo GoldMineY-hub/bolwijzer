@@ -696,3 +696,5 @@ a { color: inherit; text-decoration: none; }
 @media (min-width: 1024px) { .related { max-width: var(--max-w); padding-left: 32px; padding-right: 32px; } }
 .comm-hint { font-size: 14px; color: var(--text-dim); line-height: 1.6; padding: 10px 14px; background: rgba(0,82,255,0.06); border: 1px solid rgba(91,138,255,0.2); border-radius: 8px; }
 .comm-hint strong { color: var(--text); }
+/* Gidsen hub: cards fill the full row, whatever the number per group */
+@media (min-width: 761px) { .hub-group .articles-grid { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); } }
