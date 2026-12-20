@@ -22,7 +22,7 @@
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"BolWijzer","url":"https://bolwijzer.nl","description":"Gratis bol.com winstcalculator en tools voor verkopers"}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"BolWijzer Winstcalculator","url":"https://bolwijzer.nl/#calculator","description":"Gratis bol.com winstcalculator 2026. Bereken je netto winst inclusief commissie, verzendkosten, retouren en BTW per productcategorie.","applicationCategory":"BusinessApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Hoe bereken ik mijn winst op bol.com?", "acceptedAnswer": {"@type": "Answer", "text": "Trek van je verkoopprijs eerst de btw af (bij 21% btw deel je door 1,21). Haal daarna je inkoopprijs, de bol-commissie (percentage over de prijs incl. btw plus een vast bedrag), je verzendkosten en je retourkosten eraf. Wat overblijft is je netto winst per verkoop. Onze gratis winstcalculator doet dit automatisch."}}, {"@type": "Question", "name": "Hoe werkt de BolWijzer winstcalculator?", "acceptedAnswer": {"@type": "Answer", "text": "Vul je verkoopprijs, inkoopprijs en productcategorie in. De calculator berekent automatisch de bol.com commissie, verzendkosten en retourkosten. Je ziet direct je netto winst, bruto marge en ROI per verkoop."}}, {"@type": "Question", "name": "Is de calculator echt gratis?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, 100% gratis. Geen account nodig, geen registratie, geen verborgen kosten. De berekening draait volledig in je browser, we slaan geen data op."}}, {"@type": "Question", "name": "Wat is een goede marge op bol.com?", "acceptedAnswer": {"@type": "Answer", "text": "Een bruto marge van minimaal 30% is een gezonde richtlijn. Na aftrek van alle kosten (commissie, verzending, retouren) wil je minimaal 15-20% netto marge overhouden om winstgevend te zijn."}}, {"@type": "Question", "name": "Hoe hoog is de bol.com commissie?", "acceptedAnswer": {"@type": "Answer", "text": "De commissie verschilt per productcategorie. Het varieert van 4,1% (elektrisch gereedschap) tot 20,7% (sieraden). De meeste categorieën zitten rond de 12,4%. Daarbovenop betaal je een vast bedrag per verkoop van meestal 0,85 euro."}}]}</script>
-  <link rel="stylesheet" href="style.css?v=20261220a">
+  <link rel="stylesheet" href="style.css?v=20261220b">
   <style>
     /* EXTRA STYLES FOR REDESIGN */
     .hero-calc { max-width: var(--max-w); margin: 0 auto; padding: 48px 24px 0; position: relative; }
@@ -82,6 +82,46 @@
     .export-btn { flex: 1; padding: 12px; background: rgba(255,255,255,0.04); border: 1px solid var(--border); border-radius: var(--radius-sm); color: var(--text-dim); font-size: 13px; font-weight: 500; font-family: var(--font-body); cursor: pointer; transition: all 0.2s; }
     .export-btn:hover { border-color: rgba(0,82,255,0.3); }
 
+
+    /* ===== CALCULATOR: invoer + live resultaat ===== */
+    .calc-shell { max-width: 720px; margin: 0 auto; }
+    .calc-note { margin-top: 20px; font-size: 13px; color: var(--text-muted); line-height: 1.6; text-align: center; }
+    .result-empty { display: none; }
+    .result-empty-title { font-family: var(--font-display); font-weight: 800; font-size: 22px; color: var(--text); margin-bottom: 8px; }
+    .result-empty p { color: var(--text-dim); font-size: 15px; line-height: 1.6; margin-bottom: 20px; }
+    .result-metrics-ghost .result-metric-val { color: var(--text-muted); }
+    .result-empty-btn { margin-top: 4px; background: none; border: 1px solid rgba(91,138,255,.45); color: var(--blue-soft); border-radius: 10px; padding: 11px 18px; font: 600 15px var(--font-body); cursor: pointer; }
+    .result-empty-btn:hover { background: var(--blue-glow); }
+    .result-row { gap: 12px; }
+    .result-row-val { white-space: nowrap; }
+    @media (max-width: 1023px) { .calc-output .result { padding: 20px 16px; } }
+
+    @media (min-width: 1024px) {
+      .hero-calc { padding-top: 64px; }
+      .hero-calc-header { margin-bottom: 40px; }
+      .hero-calc-header h1 { font-size: 56px !important; max-width: 820px !important; }
+      .hero-calc-header p { font-size: 18px !important; max-width: 640px !important; }
+      .hero-calc-header .trust-badges { gap: 28px; }
+      .trust-badge { font-size: 15px; }
+      .calc-shell { max-width: none; display: grid; grid-template-columns: minmax(0,1.15fr) minmax(0,1fr); gap: 0; padding: 0; overflow: hidden; }
+      .calc-inputs { padding: 36px; }
+      .calc-output { padding: 36px; background: rgba(0,82,255,0.05); border-left: 1px solid var(--border); }
+      .calc-output .result { margin-top: 0; padding: 0; background: none; border: 0; position: sticky; top: 96px; }
+      .result-empty { display: block; position: sticky; top: 96px; }
+      .calc-note { text-align: left; }
+      .result-metric-val { font-size: 28px; }
+      .result-row { font-size: 15px; }
+    }
+
+    @media (min-width: 1024px) {
+      .tips-grid { grid-template-columns: repeat(4,1fr); gap: 18px; }
+      .tip-card p { font-size: 15px; }
+      .tip-card h4 { font-size: 17px; }
+      .faq-list { max-width: var(--max-w); display: grid; grid-template-columns: 1fr 1fr; column-gap: 48px; align-items: start; }
+      .faq-q { font-size: 16px; }
+      .faq-a-inner { font-size: 15px; }
+      .disclaimer-box { max-width: var(--max-w); }
+    }
     @media (max-width: 768px) {
       .hero-calc { padding: 32px 16px 0; }
       .hero-calc-header h1 { letter-spacing: -1px; }
@@ -121,7 +161,7 @@
 <body>
 
   <!-- ============ 1. NAV ============ -->
-  <nav class="nav"><div class="nav-inner"><a href="/" class="logo"><span class="logo-bol">Bol</span><span class="logo-wijzer">Wijzer</span><span class="logo-dot">.</span></a><ul class="nav-links" id="navLinks" onclick="if(event.target.closest('a')){this.classList.remove('mobile-open');document.getElementById('navBtn').setAttribute('aria-expanded','false')}"><li><a href="/#calculator" class="active" aria-current="page">Winstcalculator</a></li><li><a href="/bol-commissie-berekenen">Commissie berekenen</a></li><li><a href="/#tools">Meer tools</a></li><li><a href="/artikelen/">Gidsen</a></li><li><a href="/#faq">FAQ</a></li></ul><button class="nav-mobile-btn" id="navBtn" aria-label="Menu" aria-controls="navLinks" aria-expanded="false" onclick="var o=document.getElementById('navLinks').classList.toggle('mobile-open');this.setAttribute('aria-expanded',o)">&#9776;</button></div></nav>
+  <nav class="nav"><div class="nav-inner"><a href="/" class="logo"><span class="logo-bol">Bol</span><span class="logo-wijzer">Wijzer</span><span class="logo-dot">.</span></a><ul class="nav-links" id="navLinks" onclick="if(event.target.closest('a')){this.classList.remove('mobile-open');document.getElementById('navBtn').setAttribute('aria-expanded','false')}"><li><a href="/#calculator" class="active" aria-current="page">Winstcalculator</a></li><li><a href="/bol-commissie-berekenen">Commissie berekenen</a></li><li><a href="/#tools">Meer tools</a></li><li><a href="/artikelen/">Gidsen</a></li><li><a href="/#faq">FAQ</a></li></ul><a href="/#productcheck" class="nav-cta">Gratis Productcheck</a><button class="nav-mobile-btn" id="navBtn" aria-label="Menu" aria-controls="navLinks" aria-expanded="false" onclick="var o=document.getElementById('navLinks').classList.toggle('mobile-open');this.setAttribute('aria-expanded',o)">&#9776;</button></div></nav>
 
   <!-- ============ 2. HERO + CALCULATOR (boven de vouw) ============ -->
   <section class="hero-calc" id="calculator">
@@ -140,7 +180,8 @@
     </div>
 
     <!-- CALCULATOR CARD -->
-    <div class="card anim-up-d1" style="max-width:720px;margin:0 auto;">
+    <div class="card calc-shell anim-up-d1">
+      <div class="calc-inputs">
       <div class="form-grid">
         <div class="form-group full">
           <label class="form-label" for="category">Productcategorie <span style="color:var(--text-muted);font-weight:400;">- bepalend voor je commissie</span></label>
@@ -228,6 +269,24 @@
         <button class="calc-btn" onclick="berekenWinst()">Bereken mijn winst</button>
         <button onclick="vulVoorbeeld()" class="example-btn">&#128204; Probeer voorbeeld</button>
       </div>
+      <!-- DISCLAIMER UNDER CALC -->
+      <div class="calc-note">
+        Deze calculator geeft een indicatie op basis van publiek beschikbare bol.com tarieven (april 2026). De werkelijke commissie kan afwijken per subcategorie. Raadpleeg altijd je eigen verkoopaccount voor exacte bedragen.
+      </div>
+      </div>
+
+      <div class="calc-output">
+      <!-- LEEG: VOOR DE EERSTE BEREKENING -->
+      <div class="result-empty" id="resultEmpty">
+        <div class="result-empty-title">Je resultaat verschijnt hier</div>
+        <p>Kies een categorie en vul je verkoop- en inkoopprijs in. De uitkomst rekent direct mee als je iets aanpast.</p>
+        <div class="result-metrics result-metrics-ghost" aria-hidden="true">
+          <div class="result-metric"><div class="result-metric-label">Netto winst</div><div class="result-metric-val">&ndash;</div></div>
+          <div class="result-metric"><div class="result-metric-label">Bruto marge</div><div class="result-metric-val">&ndash;</div></div>
+          <div class="result-metric"><div class="result-metric-label">ROI</div><div class="result-metric-val">&ndash;</div></div>
+        </div>
+        <button type="button" class="result-empty-btn" onclick="vulVoorbeeld()">Laat een voorbeeld zien</button>
+      </div>
 
       <!-- ENHANCED RESULTS -->
       <div class="result" id="resultBox">
@@ -306,10 +365,6 @@
           <a href="/artikelen/bol-tools">&#128295; Welke tools heb je nodig?</a>
         </div>
       </div>
-
-      <!-- DISCLAIMER UNDER CALC -->
-      <div style="margin-top:20px;font-size:13px;color:var(--text-muted);line-height:1.6;text-align:center;">
-        Deze calculator geeft een indicatie op basis van publiek beschikbare bol.com tarieven (april 2026). De werkelijke commissie kan afwijken per subcategorie. Raadpleeg altijd je eigen verkoopaccount voor exacte bedragen.
       </div>
     </div>
   </section>
@@ -695,9 +750,9 @@
   }
 
   /* ---- WINSTCALCULATOR (enhanced) ---- */
-  function berekenWinst(){
+  function berekenWinst(silent){
     const c=document.getElementById('category').value,vp=parseFloat(document.getElementById('verkoopprijs').value),ip=parseFloat(document.getElementById('inkoopprijs').value),rp=parseInt(document.getElementById('retourSlider').value);
-    if(!c||isNaN(vp)||isNaN(ip)||vp<=0){alert('Vul alle velden in om je winst te berekenen.');return;}
+    if(!c||isNaN(vp)||isNaN(ip)||vp<=0){if(!silent)alert('Vul alle velden in om je winst te berekenen.');return;}
 
     const[p,v]=c.split('|').map(Number);
     const pkg=document.getElementById('pakketGrootte').value;
@@ -742,7 +797,8 @@
     else if(nettoMarge>=10){vd.style.background='var(--orange-glow)';vd.style.borderColor='rgba(249,115,22,0.2)';vd.style.color='var(--orange)';vd.innerHTML='<strong>Krappe marge.</strong> Met '+nettoMarge.toFixed(1)+'% netto marge is er weinig ruimte voor tegenvallers. Overweeg je inkoopprijs te verlagen of je verkoopprijs te verhogen.';}
     else{vd.style.background='var(--red-glow)';vd.style.borderColor='rgba(239,68,68,0.2)';vd.style.color='var(--red)';vd.innerHTML='<strong>'+(nw<0?'Verliesgevend.':'Zeer krappe marge.')+'</strong> Met '+nettoMarge.toFixed(1)+'% netto marge is dit product waarschijnlijk niet winstgevend. Heroverweeg je prijsstrategie of kies een ander product.';}
 
-    const b=document.getElementById('resultBox');b.classList.add('visible');b.scrollIntoView({behavior:'smooth',block:'nearest'});
+    const b=document.getElementById('resultBox');b.classList.add('visible');document.getElementById('resultEmpty').style.display='none';
+    if(!silent&&window.innerWidth<1024)b.scrollIntoView({behavior:'smooth',block:'nearest'});
 
 
     // Init wat-als sliders to current values
@@ -752,8 +808,18 @@
     document.getElementById('waPrijsVal').textContent='+0%';
     lastCalc={vp,ip,p,v,pkg,verz,btw};
     updateWatAls();
+    nlKomma(document.getElementById('resultBox'));
   }
+  /* bedragen en percentages met een komma, zoals in het Nederlands */
+  function nlKomma(root){if(!root)return;var w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);var n;while(n=w.nextNode()){var t=n.nodeValue.replace(/(\d)\.(\d)/g,'$1,$2');if(t!==n.nodeValue)n.nodeValue=t;}}
 
+
+  /* ---- LIVE MEEREKENEN ---- */
+  ['category','verkoopprijs','btwTarief','inkoopprijs','pakketGrootte','verzendMethode','retourSlider'].forEach(function(id){
+    var el=document.getElementById(id); if(!el)return;
+    el.addEventListener(el.tagName==='SELECT'?'change':'input',function(){berekenWinst(true);});
+  });
+  document.querySelectorAll('[data-dest]').forEach(function(b){b.addEventListener('click',function(){berekenWinst(true);});});
 
   /* ---- VOORBEELDDATA ---- */
   function vulVoorbeeld(){
@@ -797,6 +863,7 @@
     document.getElementById('waMarge').style.color=marge>=20?'var(--green)':marge>=10?'var(--orange)':'var(--red)';
     document.getElementById('waVerschil').textContent=(verschil>=0?'+':'')+'\u20AC'+verschil.toFixed(2);
     document.getElementById('waVerschil').style.color=vCol;
+    nlKomma(document.getElementById('watAlsBox'));
   }
 
   /* ---- KOPIEER RESULTAAT ---- */
