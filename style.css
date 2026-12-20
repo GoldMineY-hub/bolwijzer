@@ -456,13 +456,13 @@ a { color: inherit; text-decoration: none; }
     top: 100%;
     left: 0;
     right: 0;
-    background: rgba(6,9,15,0.96);
-    backdrop-filter: blur(24px);
-    -webkit-backdrop-filter: blur(24px);
+    /* solid: a blurred child inside the blurred .nav renders see-through */
+    background: #06090f;
     flex-direction: column;
     padding: 20px 24px;
     gap: 4px;
     border-bottom: 1px solid var(--border);
+    box-shadow: 0 16px 32px rgba(0,0,0,0.5);
   }
   .nav-links.mobile-open { display: flex; }
   .nav-links a { display: block; padding: 10px 0; font-size: 16px; color: var(--text); }
