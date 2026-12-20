@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 420" role="img" aria-label="Illustratie: review met sterren, pluspunten en minpunten">
+  <defs><linearGradient id="c" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16203A"/><stop offset="1" stop-color="#0E1424"/></linearGradient><radialGradient id="gl" cx="50%" cy="45%" r="55%"><stop offset="0" stop-color="#F97316" stop-opacity=".18"/><stop offset="1" stop-color="#F97316" stop-opacity="0"/></radialGradient></defs>
+  <rect width="560" height="420" fill="url(#gl)"/>
+  <g font-family="Outfit, system-ui, -apple-system, Segoe UI, sans-serif">
+    <rect x="80" y="60" width="330" height="300" rx="20" fill="url(#c)" stroke="#2A3550"/>
+    <rect x="108" y="88" width="76" height="24" rx="6" fill="#0F1A33"/><text x="146" y="105" fill="#5B8AFF" font-size="12" font-weight="700" text-anchor="middle">REVIEW</text>
+    <text x="108" y="148" fill="#D8DEE9" font-size="20" font-weight="700">Ervaringen &amp; kosten</text>
+    <g fill="#F97316" transform="translate(108 166)">
+      <path id="st" d="M12 0 l3.5 7.5 l8.2 1 l-6 5.6 l1.6 8.1 l-7.3 -4.1 l-7.3 4.1 l1.6 -8.1 l-6 -5.6 l8.2 -1 z"/>
+      <use href="#st" x="30"/><use href="#st" x="60"/><use href="#st" x="90"/><use href="#st" x="120" fill="#3A4766"/>
+    </g>
+    <g font-size="14" fill="#A9B1C2">
+      <circle cx="120" cy="232" r="10" fill="#0B2E24"/><path d="M115 232 h10 M120 227 v10" stroke="#10B981" stroke-width="2.5"/><text x="140" y="237">Veel functies</text>
+      <circle cx="120" cy="268" r="10" fill="#0B2E24"/><path d="M115 268 h10 M120 263 v10" stroke="#10B981" stroke-width="2.5"/><text x="140" y="273">Cursus en community</text>
+      <circle cx="120" cy="304" r="10" fill="#2A0F12"/><path d="M115 304 h10" stroke="#EF4444" stroke-width="2.5"/><text x="140" y="309">Prijs per maand</text>
+    </g>
+    <g transform="translate(450 250)"><circle r="56" fill="#1C1407" stroke="#F97316" stroke-width="3"/><path d="M-22 -6 l14 14 l30 -30" fill="none" stroke="#F97316" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+  </g>
+</svg>

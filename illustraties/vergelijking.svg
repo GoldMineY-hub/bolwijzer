@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 420" role="img" aria-label="Illustratie: twee tools naast elkaar vergeleken">
+  <defs><linearGradient id="c" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16203A"/><stop offset="1" stop-color="#0E1424"/></linearGradient><radialGradient id="gl" cx="50%" cy="45%" r="55%"><stop offset="0" stop-color="#0052FF" stop-opacity=".22"/><stop offset="1" stop-color="#0052FF" stop-opacity="0"/></radialGradient></defs>
+  <rect width="560" height="420" fill="url(#gl)"/>
+  <g font-family="Outfit, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14">
+    <rect x="50" y="80" width="200" height="270" rx="20" fill="url(#c)" stroke="#2A3550"/>
+    <rect x="310" y="80" width="200" height="270" rx="20" fill="url(#c)" stroke="#2D4B8F"/>
+    <text x="150" y="122" fill="#D8DEE9" font-size="18" font-weight="700" text-anchor="middle">Tool A</text>
+    <text x="410" y="122" fill="#D8DEE9" font-size="18" font-weight="700" text-anchor="middle">Tool B</text>
+    <g fill="#A9B1C2">
+      <text x="74" y="170">Onderzoek</text><circle cx="222" cy="165" r="9" fill="#0B2E24"/><path d="M218 165 l3 3 l6 -6" stroke="#10B981" stroke-width="2" fill="none"/>
+      <text x="74" y="210">Repricer</text><circle cx="222" cy="205" r="9" fill="#0B2E24"/><path d="M218 205 l3 3 l6 -6" stroke="#10B981" stroke-width="2" fill="none"/>
+      <text x="74" y="250">Cursus</text><circle cx="222" cy="245" r="9" fill="#0B2E24"/><path d="M218 245 l3 3 l6 -6" stroke="#10B981" stroke-width="2" fill="none"/>
+      <text x="74" y="290">Prijs</text><rect x="168" y="279" width="62" height="14" rx="7" fill="#F97316" opacity=".85"/>
+      <text x="334" y="170">Onderzoek</text><circle cx="482" cy="165" r="9" fill="#0B2E24"/><path d="M478 165 l3 3 l6 -6" stroke="#10B981" stroke-width="2" fill="none"/>
+      <text x="334" y="210">Repricer</text><circle cx="482" cy="205" r="9" fill="#0B2E24"/><path d="M478 205 l3 3 l6 -6" stroke="#10B981" stroke-width="2" fill="none"/>
+      <text x="334" y="250">Cursus</text><circle cx="482" cy="245" r="9" fill="#0B2E24"/><path d="M478 245 l3 3 l6 -6" stroke="#10B981" stroke-width="2" fill="none"/>
+      <text x="334" y="290">Prijs</text><rect x="440" y="279" width="44" height="14" rx="7" fill="#10B981" opacity=".85"/>
+    </g>
+    <circle cx="280" cy="215" r="34" fill="#0052FF"/><text x="280" y="224" fill="#fff" font-size="22" font-weight="800" text-anchor="middle">vs</text>
+  </g>
+</svg>

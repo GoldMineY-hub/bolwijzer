@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 420" role="img" aria-label="Illustratie: dalende verkoopgrafiek met een waarschuwing">
+  <defs><linearGradient id="c" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16203A"/><stop offset="1" stop-color="#0E1424"/></linearGradient><radialGradient id="gl" cx="50%" cy="45%" r="55%"><stop offset="0" stop-color="#EF4444" stop-opacity=".16"/><stop offset="1" stop-color="#EF4444" stop-opacity="0"/></radialGradient></defs>
+  <rect width="560" height="420" fill="url(#gl)"/>
+  <g font-family="Outfit, system-ui, -apple-system, Segoe UI, sans-serif">
+    <rect x="60" y="70" width="380" height="280" rx="20" fill="url(#c)" stroke="#2A3550"/>
+    <text x="88" y="110" fill="#D8DEE9" font-size="18" font-weight="700">Marge per maand</text>
+    <g stroke="#2A3550"><line x1="88" y1="150" x2="412" y2="150"/><line x1="88" y1="200" x2="412" y2="200"/><line x1="88" y1="250" x2="412" y2="250"/><line x1="88" y1="300" x2="412" y2="300"/></g>
+    <path d="M88 160 L140 172 L192 168 L244 210 L296 236 L348 270 L404 292" fill="none" stroke="#EF4444" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M88 160 L140 172 L192 168 L244 210 L296 236 L348 270 L404 292 L404 320 L88 320 Z" fill="#EF4444" opacity=".08"/>
+    <circle cx="404" cy="292" r="7" fill="#EF4444"/>
+    <g transform="translate(468 120)"><path d="M0 -50 L48 36 H-48 Z" fill="#2A0F12" stroke="#EF4444" stroke-width="3" stroke-linejoin="round"/><rect x="-4" y="-18" width="8" height="30" rx="4" fill="#EF4444"/><circle cy="24" r="5" fill="#EF4444"/></g>
+    <rect x="300" y="334" width="190" height="40" rx="20" fill="#0B2E24" stroke="#10B981"/><text x="395" y="359" fill="#34D399" font-size="14" font-weight="600" text-anchor="middle">Zo doe jij het anders</text>
+  </g>
+</svg>
