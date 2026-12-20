@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Koopblok Check bol.com: hoe groot is je kans op het koopblok? | BolWijzer</title>
+  <meta name="description" content="Gratis Koopblok Check voor bol.com verkopers: vergelijk je prijs, levertijd en kwaliteitsscore met de koopblok-houder en zie waar je moet verbeteren.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://bolwijzer.nl/koopblok-check">
+  <meta property="og:title" content="Koopblok Check voor bol.com verkopers">
+  <meta property="og:description" content="Gratis Koopblok Check voor bol.com verkopers: vergelijk je prijs, levertijd en kwaliteitsscore met de koopblok-houder en zie waar je moet verbeteren.">
+  <meta property="og:url" content="https://bolwijzer.nl/koopblok-check">
+  <meta property="og:image" content="https://bolwijzer.nl/og-image.png">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="nl_NL">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon-96.png" sizes="96x96" type="image/png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "BolWijzer Koopblok Check", "url": "https://bolwijzer.nl/koopblok-check", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "inLanguage": "nl"}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bolwijzer.nl/"}, {"@type": "ListItem", "position": 2, "name": "Koopblok Check", "item": "https://bolwijzer.nl/koopblok-check"}]}</script>
+  <link rel="stylesheet" href="/style.css?v=20261220b">
+    <style>
+    .internal-cta { margin-top: 24px; padding: 16px 20px; background: rgba(255,255,255,0.02); border: 1px solid var(--border); border-radius: var(--radius-sm); display: flex; align-items: center; gap: 14px; }
+    .internal-cta-btn { padding: 9px 18px; background: var(--blue-glow); border: 1px solid rgba(0,82,255,0.25); color: var(--blue-soft); border-radius: 8px; font-size: 14px; font-weight: 600; text-decoration: none; white-space: nowrap; }
+    .article-body .internal-cta a, .article-body .calc-card a.internal-cta-btn { text-decoration: none; }
+    @media (max-width: 480px) { .internal-cta { flex-direction: column; text-align: center; } }
+  </style>
+</head>
+<body>
+  <nav class="nav"><div class="nav-inner"><a href="/" class="logo"><span class="logo-bol">Bol</span><span class="logo-wijzer">Wijzer</span><span class="logo-dot">.</span></a><ul class="nav-links" id="navLinks" onclick="if(event.target.closest('a')){this.classList.remove('mobile-open');document.getElementById('navBtn').setAttribute('aria-expanded','false')}"><li><a href="/#calculator">Winstcalculator</a></li><li><a href="/bol-commissie-berekenen">Commissie berekenen</a></li><li><a href="/#tools">Meer tools</a></li><li><a href="/artikelen/">Gidsen</a></li><li><a href="/#faq">FAQ</a></li></ul><button class="nav-mobile-btn" id="navBtn" aria-label="Menu" aria-controls="navLinks" aria-expanded="false" onclick="var o=document.getElementById('navLinks').classList.toggle('mobile-open');this.setAttribute('aria-expanded',o)">&#9776;</button></div></nav>
+
+  <div class="article-hero anim-up">
+    <div class="breadcrumb"><a href="/">Home</a> / <a href="/#tools">Tools</a> / Koopblok Check</div>
+    <span class="article-tag tag-tips">Tool</span>
+    <h1>Koopblok Check: hoe groot is je kans op het koopblok?</h1>
+    <div class="article-meta"><span>Bijgewerkt: december 2026</span><span>Gratis rekentool</span></div>
+  </div>
+
+  <div class="article-body anim-up-d1">
+    <p>Bol bepaalt wie het koopblok krijgt op basis van je prijs, je levering en je kwaliteitsscore. Vul je eigen gegevens en die van de koopblok-houder in, en zie per factor waar je sterk staat en wat je kunt verbeteren.</p>
+
+    <div class="calc-card" style="padding:24px;border:1px solid var(--border);border-radius:var(--radius);background:var(--bg-card);margin:0 0 24px">
+      <div id="tab-koop">
+        <div class="form-grid">
+          <div class="form-group">
+            <label class="form-label" for="kbPrijs">Jouw verkoopprijs <span style="color:var(--text-muted);font-weight:400;">incl. verzending en btw</span></label>
+            <input class="form-input" type="number" id="kbPrijs" placeholder="Bijv. 24.95" step="0.01" min="0">
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="kbConcurrent">Prijs van de koopblok-houder <span style="color:var(--text-muted);font-weight:400;">of laagste concurrent</span></label>
+            <input class="form-input" type="number" id="kbConcurrent" placeholder="Bijv. 23.50" step="0.01" min="0">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Jouw levertijd</label>
+            <div class="radio-group">
+              <button class="radio-btn active" data-lt="1" onclick="setLevertijd(this)">1 dag</button>
+              <button class="radio-btn" data-lt="2" onclick="setLevertijd(this)">2-3 dagen</button>
+              <button class="radio-btn" data-lt="3" onclick="setLevertijd(this)">4+ dagen</button>
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="kbConcLev">Levertijd van de concurrent</label>
+            <select class="form-select" id="kbConcLev">
+              <option value="1">1 dag (morgen in huis)</option>
+              <option value="2" selected>2-3 dagen</option>
+              <option value="3">4+ dagen</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="kbKwaliteit">Jouw kwaliteitsscore <span style="color:var(--text-muted);font-weight:400;">0 tot 100, zie je verkoopaccount</span></label>
+            <input class="form-input" type="number" id="kbKwaliteit" placeholder="Bijv. 72" min="0" max="100" step="1">
+          </div>
+        </div>
+        <button class="calc-btn" onclick="berekenKoopblok()">Check mijn kans</button>
+        <div style="margin-top:20px;padding:16px 20px;background:var(--orange-glow);border:1px solid rgba(249,115,22,0.15);border-radius:var(--radius-sm);font-size:13px;line-height:1.7;">
+          <strong style="color:var(--text);display:block;margin-bottom:6px;">&#127942; Tips voor het koopblok</strong>
+          <span style="color:var(--text-dim);">
+            <strong style="color:var(--text);">Bol kijkt naar prijs, levering en kwaliteit.</strong> Hoe zwaar elke factor weegt, verschilt per categorie: bij alledaagse producten telt snelle levering het zwaarst, bij meubels vaak de prijs.<br><br>
+            <strong style="color:var(--text);">Een cent goedkoper heeft geen zin.</strong> Volgens bol maakt een prijsverschil van &euro;0,01 niet uit. Prijsoorlogen om centen kosten je alleen marge.<br><br>
+            <strong style="color:var(--text);">De kwaliteitsscore telt mee sinds juni 2026.</strong> Minimum is 65, vanaf 70 krijg je extra voordelen. <a href="/artikelen/koopblok-winnen" style="color:var(--blue-soft);text-decoration:underline;">Lees de volledige koopblok-gids</a>.
+          </span>
+        </div>
+        <div class="result" id="kbResult">
+          <div style="text-align:center;">
+            <div class="score-ring">
+              <svg viewBox="0 0 180 180"><circle class="ring-bg" cx="90" cy="90" r="75"/><circle class="ring-fill" id="kbRingFill" cx="90" cy="90" r="75" stroke-dasharray="471" stroke-dashoffset="471"/></svg>
+              <div class="score-text"><div class="score-num" id="kbScoreNum">0/3</div><div class="score-label">factoren sterk</div></div>
+            </div>
+            <p id="kbVerdict" style="font-size:15px;color:var(--text-dim);max-width:400px;margin:0 auto;"></p>
+          </div>
+          <div class="score-factors" id="kbFactors"></div>
+          <div class="internal-cta">
+            <span style="font-size:20px;">&#128176;</span>
+            <div style="flex:1;"><div style="font-size:13px;font-weight:600;color:var(--text);">Koopblok strategie bepalen?</div><div style="font-size:13px;color:var(--text-muted);">Check eerst of je marge het toelaat om je prijs te verlagen met onze Winstcalculator.</div></div>
+            <a href="/#calculator" class="internal-cta-btn">Bereken je winst &#8594;</a>
+          </div>
+          <div style="margin-top:10px;text-align:center;font-size:13px;color:var(--text-muted);">
+            Wil je je prijs automatisch laten aanpassen? Lees onze <a href="/artikelen/boloo-vs-rylee" style="color:var(--text-dim);text-decoration:underline;text-underline-offset:2px;">vergelijking van repricer-tools</a>.
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <p style="font-size:15px">Hoe bol het koopblok precies bepaalt en wat de kwaliteitsscore inhoudt, lees je in onze <a href="/artikelen/koopblok-winnen" style="color:var(--blue-soft)">gids over het koopblok winnen</a>. Wil je eerst weten hoe ver je prijs omlaag kan zonder verlies? Gebruik de <a href="/#calculator" style="color:var(--blue-soft)">winstcalculator</a>.</p>
+  </div>
+
+  <script>
+  let levertijd=1;
+  function setLevertijd(b){document.querySelectorAll('#tab-koop .radio-btn').forEach(x=>x.classList.remove('active'));b.classList.add('active');levertijd=parseInt(b.dataset.lt);}
+  function berekenKoopblok(){
+    const mp=parseFloat(document.getElementById('kbPrijs').value),cp=parseFloat(document.getElementById('kbConcurrent').value),kq=parseFloat(document.getElementById('kbKwaliteit').value),cl=parseInt(document.getElementById('kbConcLev').value);
+    if(isNaN(mp)||isNaN(cp)||isNaN(kq)||mp<=0||cp<=0){alert('Vul je prijs, de prijs van je concurrent en je kwaliteitsscore in.');return;}
+    const G='var(--green)',O='var(--orange)',Rd='var(--red)';
+    const diff=mp-cp, pct=diff/cp*100;
+    let pr;
+    if(diff<=0.01) pr=[G,'Sterk','Je prijs is gelijk aan of lager dan die van je concurrent. Verder zakken levert weinig op: een cent verschil telt niet mee.'];
+    else if(pct<=3) pr=[O,'Redelijk','Je bent '+pct.toFixed(1).replace('.',',')+'% duurder. Met snellere levering of een betere kwaliteitsscore kun je dit vaak goedmaken.'];
+    else pr=[Rd,'Zwak','Je bent '+pct.toFixed(1).replace('.',',')+'% duurder. Controleer je prijssterren in je verkoopaccount; 4 sterren is volgens bol meestal goed.'];
+    let lv;
+    if(levertijd===3) lv=[Rd,'Zwak','Een levertijd van 4+ dagen maakt het koopblok winnen lastig. Overweeg Verzenden via bol of Logistiek via bol.'];
+    else if(levertijd<cl) lv=[G,'Sterk','Je levert sneller dan je concurrent. Dat weegt zwaar, vooral bij alledaagse producten.'];
+    else if(levertijd===cl) lv=[O,'Gelijk','Je levert even snel. Dan beslissen prijs en kwaliteit.'];
+    else lv=[Rd,'Zwak','Je concurrent levert sneller. Kijk of je je besteltijd later kunt zetten of sneller kunt verzenden.'];
+    let kw;
+    if(kq<65) kw=[Rd,'Onder minimum','Onder de 65 haal je de minimumnorm van bol niet. Bij een blijvend lage score (64 of lager) kan bol je account beëindigen.'];
+    else if(kq<70) kw=[O,'Voldoende','Je zit boven het minimum. Vanaf 70 krijg je extra voordelen, zoals altijd-aan Select-deals.'];
+    else if(kq<75) kw=[G,'Goed','Boven de 70 heb je de extra voordelen van bol. Vanaf 75 krijg je ook strike-bescherming bij eigen verzending.'];
+    else kw=[G,'Uitstekend','Topscore. Houd vooral levering op tijd en annuleringen stabiel.'];
+    const fs=[['Prijs',pr],['Levering',lv],['Kwaliteitsscore',kw]];
+    const sterk=fs.filter(x=>x[1][0]===G).length, zwak=fs.filter(x=>x[1][0]===Rd).length;
+    const col=zwak===0&&sterk>=2?G:zwak>=2?Rd:O;
+    const circ=471;
+    document.getElementById('kbRingFill').style.strokeDashoffset=circ-circ*sterk/3;
+    document.getElementById('kbRingFill').style.stroke=col;
+    document.getElementById('kbScoreNum').textContent=sterk+'/3';
+    document.getElementById('kbScoreNum').style.color=col;
+    const lab=document.querySelector('#kbResult .score-label'); if(lab) lab.textContent='factoren sterk';
+    document.getElementById('kbVerdict').textContent=(col===G?'Sterke positie voor het koopblok.':col===Rd?'Lastige positie. Begin bij de rode punten hieronder.':'Redelijke positie. Verbeter de oranje en rode punten.')+' Dit is een indicatie: bol weegt de factoren per categorie anders.';
+    document.getElementById('kbFactors').innerHTML=fs.map(([l,[c,s,uitleg]])=>`<div class="score-factor" style="text-align:left;grid-column:1/-1"><div class="score-factor-label">${l}: <strong style="color:${c}">${s}</strong></div><div style="font-size:14px;color:var(--text-dim);line-height:1.5;margin-top:4px">${uitleg}</div></div>`).join('');
+    const b=document.getElementById('kbResult');b.classList.add('visible');b.scrollIntoView({behavior:'smooth',block:'nearest'});
+  }
+
+  </script>
+
+  <section class="newsletter" id="productcheck"><div class="newsletter-card" data-bw-signup></div></section>
+  <div class="footer-wrap"><footer class="footer"><div class="footer-brand"><div class="logo"><span class="logo-bol">Bol</span><span class="logo-wijzer">Wijzer</span><span class="logo-dot">.</span></div><p>De gratis toolkit en kennisbank voor slimme bol.com verkopers.</p></div><div class="footer-col"><h4>Tools</h4><a href="/#calculator">Winstcalculator</a><a href="/bol-commissie-berekenen">Commissie berekenen</a><a href="/koopblok-check">Koopblok Check</a><a href="/artikelen/bol-tools">Bol.com tools</a></div><div class="footer-col"><h4>Reviews</h4><a href="/artikelen/boloo-review">Boloo Review</a><a href="/artikelen/boloo-vs-rylee">Boloo vs Rylee</a></div><div class="footer-col"><h4>Gidsen</h4><a href="/artikelen/verkopen-op-bol-com">Starten op bol.com</a><a href="/artikelen/koopblok-winnen">Koopblok winnen</a><a href="/artikelen/waarom-verkopers-stoppen">Waarom verkopers stoppen</a><a href="/artikelen/">Alle gidsen</a></div></footer><div class="footer-bottom">BolWijzer.nl is niet gelieerd aan bol.com. Alle product- en merknamen zijn eigendom van hun respectievelijke eigenaren. Sommige links op deze site zijn partnerlinks. &copy; 2026 BolWijzer.nl &middot; <a href="/privacy" style="color:inherit;text-decoration:underline">Privacy</a></div></div>
+  <script src="/signup.js?v=2" defer></script>
+</body>
+</html>
