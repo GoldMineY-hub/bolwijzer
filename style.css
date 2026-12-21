@@ -763,3 +763,45 @@ a { color: inherit; text-decoration: none; }
   .fix-table td:first-child { width: auto; }
 }
 .article-body.readable .info-box p { margin: 0; font-size: 16px; }
+
+/* ===== LICHT THEMA (preview) ===== */
+:root{
+  --bg:#F6F8FB; --bg-band:#EEF2F7;
+  --bg-card:#FFFFFF; --bg-card-hover:#F9FBFE;
+  --border:#DCE2EB; --border-hover:rgba(0,82,255,0.35);
+  --text:#121826; --text-dim:#3E4A5C; --text-muted:#5C6778;
+  --blue-soft:#0047E0;
+  --blue-glow:rgba(0,82,255,0.08); --orange-glow:rgba(249,115,22,0.09);
+  --green:#0A8F62; --green-glow:rgba(16,185,129,0.10); --red:#D92D2D;
+}
+body::before{opacity:.25}
+/* donkere accenten: menu, kop en footer */
+.nav,.page-hero,.footer-wrap{
+  --bg:#06090F; --bg-card:rgba(255,255,255,0.04); --bg-card-hover:rgba(255,255,255,0.065);
+  --border:rgba(255,255,255,0.13); --text:#E6EAF2; --text-dim:#B4BCCB; --text-muted:#9AA3B5; --blue-soft:#7FA3FF;
+  color:var(--text);
+}
+.page-hero{background:radial-gradient(ellipse at 75% 0%, rgba(0,82,255,0.22), transparent 60%),#06090F}
+.footer-wrap{background:#06090F}
+/* kaarten en formulieren op licht */
+.card,.calc-card,.aside-card,.article-card,.newsletter-card{box-shadow:0 1px 2px rgba(16,24,40,.04),0 4px 16px rgba(16,24,40,.05)}
+.form-input,.form-select,.newsletter-form input,.bws-row input{background:#fff!important;color:var(--text)}
+.radio-btn:hover:not(.active){border-color:#C3CCD9}
+input[type=range]{background:#DCE2EB}
+.score-ring .ring-bg{stroke:#E4E9F0}
+.score-factor-bar,.score-factor div[style*="background"]{background:#E4E9F0}
+.newsletter-card{background:linear-gradient(135deg,#EEF3FF,#FFF4EC)}
+.takeaway{background:#FFF8F1}
+.takeaway.myth{background:#FDF1F1}
+.answer-box{background:#F1F5FF}
+.comp-table th{color:var(--text)}
+.marge-box{background:#fff!important}
+.aside-cta,.inline-cta{background:#F1F5FF}
+.article-body.readable p,.article-body.readable li{color:var(--text-dim)}
+.answer-box .label{color:#0047E0}
+.article-body a:hover{color:#0036B0}
+.logo-bol{color:#5B8AFF}
+.nav{background:rgba(6,9,15,0.97)}
+.bws-badge{color:#047857}
+.pc-ok{color:#065F46}
+.bws-msg.err{color:#B91C1C}

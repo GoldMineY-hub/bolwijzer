@@ -30,7 +30,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "BolWijzer", "url": "https://bolwijzer.nl", "description": "Gratis bol.com winstcalculator en tools voor verkopers", "image": "https://bolwijzer.nl/og/home.jpg"}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "BolWijzer Winstcalculator", "url": "https://bolwijzer.nl/#calculator", "description": "Gratis bol.com winstcalculator 2026. Bereken je netto winst inclusief commissie, verzendkosten, retouren en BTW per productcategorie.", "applicationCategory": "BusinessApplication", "operatingSystem": "Web", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "image": "https://bolwijzer.nl/og/home.jpg"}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Hoe bereken ik mijn winst op bol.com?", "acceptedAnswer": {"@type": "Answer", "text": "Trek van je verkoopprijs eerst de btw af (bij 21% btw deel je door 1,21). Haal daarna je inkoopprijs, de bol-commissie (percentage over de prijs incl. btw plus een vast bedrag), je verzendkosten en je retourkosten eraf. Wat overblijft is je netto winst per verkoop. Onze gratis winstcalculator doet dit automatisch."}}, {"@type": "Question", "name": "Hoe werkt de BolWijzer winstcalculator?", "acceptedAnswer": {"@type": "Answer", "text": "Vul je verkoopprijs, inkoopprijs en productcategorie in. De calculator vult een gangbaar commissietarief in binnen de bandbreedte van bol, dat je zelf kunt aanpassen, en rekent verzendkosten en retourkosten mee. Je ziet direct je netto winst, bruto marge en ROI per verkoop."}}, {"@type": "Question", "name": "Is de calculator echt gratis?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, 100% gratis. Geen account nodig, geen registratie, geen verborgen kosten. De berekening draait volledig in je browser, we slaan geen data op."}}, {"@type": "Question", "name": "Wat is een goede marge op bol.com?", "acceptedAnswer": {"@type": "Answer", "text": "Een bruto marge van minimaal 30% is een gezonde richtlijn. Na aftrek van alle kosten (commissie, verzending, retouren) wil je minimaal 15-20% netto marge overhouden om winstgevend te zijn."}}, {"@type": "Question", "name": "Hoe hoog is de bol.com commissie?", "acceptedAnswer": {"@type": "Answer", "text": "De commissie verschilt per productcategorie. Bol publiceert per categorie een bandbreedte: van 2,1% (Communicatie, Computers/Video games) tot 20,7% (Persoonlijke accessoires, Speelgoed/Spellen) van de prijs incl. btw, plus een vast bedrag per artikel. Bij de meeste productgroepen is dat 0,25 euro tot 10 euro, 0,45 euro tot 20 euro en 0,95 euro daarboven, en veel artikelen hebben 12,4%. Je exacte tarief zie je in je verkoopaccount."}}]}</script>
-  <link rel="stylesheet" href="style.css?v=20261220i">
+  <link rel="stylesheet" href="style.css?v=20261221a">
 <script>if(/[?&]embed=1\b/.test(location.search))document.documentElement.classList.add("embed");</script>
   <style>
     /* EXTRA STYLES FOR REDESIGN */
@@ -42,7 +42,7 @@
 
     /* ENHANCED RESULTS */
     .result-metrics { display: grid; grid-template-columns: repeat(3,1fr); gap: 12px; margin-bottom: 20px; }
-    .result-metric { text-align: center; padding: 16px 12px; background: rgba(255,255,255,0.03); border: 1px solid var(--border); border-radius: var(--radius-sm); }
+    .result-metric { text-align: center; padding: 16px 12px; background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-sm); }
     .result-metric-label { font-size:13px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 4px; }
     .result-metric-val { font-family: var(--font-display); font-weight: 800; font-size: 24px; }
 
@@ -64,7 +64,7 @@
     .faq-a-inner { padding: 0 0 20px; font-size: 14px; color: var(--text-dim); line-height: 1.7; }
 
     /* DISCLAIMER */
-    .disclaimer-box { max-width: 720px; margin: 0 auto; padding: 20px 24px; background: rgba(255,255,255,0.02); border: 1px solid var(--border); border-radius: var(--radius-sm); font-size: 14px; color: var(--text-dim); line-height: 1.7; }
+    .disclaimer-box { max-width: 720px; margin: 0 auto; padding: 20px 24px; background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-sm); font-size: 14px; color: var(--text-dim); line-height: 1.7; }
     .disclaimer-box strong { color: var(--text); }
 
     /* HOW IT WORKS */
@@ -78,17 +78,17 @@
     .wa-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
     .wa-result-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; text-align: center; margin-top: 14px; padding: 12px 16px; background: var(--bg-card); border-radius: 8px; }
     .eco-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-    .eco-link { display: flex; align-items: center; gap: 10px; padding: 14px 16px; background: rgba(255,255,255,0.03); border: 1px solid var(--border); border-radius: var(--radius-sm); text-decoration: none; transition: all 0.2s; cursor: pointer; }
+    .eco-link { display: flex; align-items: center; gap: 10px; padding: 14px 16px; background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-sm); text-decoration: none; transition: all 0.2s; cursor: pointer; }
     .eco-link:hover { border-color: rgba(0,82,255,0.3); }
     .btn-row { display: flex; gap: 10px; }
     .calc-btn-row { display: flex; gap: 10px; }
     .calc-btn-row .calc-btn { flex: 1; }
     .eco-teaser { margin-top: 14px; padding: 12px 16px; background: rgba(0,82,255,0.06); border-radius: 8px; display: flex; align-items: center; gap: 10px; }
-    .internal-cta { margin-top: 24px; padding: 16px 20px; background: rgba(255,255,255,0.02); border: 1px solid var(--border); border-radius: var(--radius-sm); display: flex; align-items: center; gap: 14px; }
+    .internal-cta { margin-top: 24px; padding: 16px 20px; background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-sm); display: flex; align-items: center; gap: 14px; }
     .internal-cta-btn { padding: 9px 18px; background: var(--blue-glow); border: 1px solid rgba(0,82,255,0.25); color: var(--blue-soft); border-radius: 8px; font-size: 13px; font-weight: 600; text-decoration: none; white-space: nowrap; }
-    .example-btn { flex: 0 0 auto; padding: 15px 20px; background: rgba(255,255,255,0.04); border: 1px solid var(--border); border-radius: var(--radius-sm); color: var(--text-dim); font-size: 13px; font-weight: 500; font-family: var(--font-body); cursor: pointer; transition: all 0.2s; white-space: nowrap; }
+    .example-btn { flex: 0 0 auto; padding: 15px 20px; background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-sm); color: var(--text-dim); font-size: 13px; font-weight: 500; font-family: var(--font-body); cursor: pointer; transition: all 0.2s; white-space: nowrap; }
     .example-btn:hover { border-color: rgba(0,82,255,0.3); }
-    .export-btn { flex: 1; padding: 12px; background: rgba(255,255,255,0.04); border: 1px solid var(--border); border-radius: var(--radius-sm); color: var(--text-dim); font-size: 13px; font-weight: 500; font-family: var(--font-body); cursor: pointer; transition: all 0.2s; }
+    .export-btn { flex: 1; padding: 12px; background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-sm); color: var(--text-dim); font-size: 13px; font-weight: 500; font-family: var(--font-body); cursor: pointer; transition: all 0.2s; }
     .export-btn:hover { border-color: rgba(0,82,255,0.3); }
 
 
@@ -187,7 +187,7 @@
     .hero2-badge { display: inline-flex; padding: 6px 14px; background: var(--green-glow); border: 1px solid rgba(16,185,129,.25); border-radius: 100px; font-size: 12.5px; font-weight: 600; color: var(--green); text-transform: uppercase; letter-spacing: .5px; margin-bottom: 18px; }
     .hero2 h1 { font-family: var(--font-display); font-weight: 900; font-size: clamp(32px, 5vw, 52px); line-height: 1.08; letter-spacing: -1.5px; margin: 0 0 14px; }
     .hero2 h1 span { display: block; color: var(--blue-soft); font-size: .58em; letter-spacing: -.5px; margin-top: 8px; }
-    .hero2-lead { color: #BAC2D2; font-size: 17px; line-height: 1.65; max-width: 540px; margin: 0 0 22px; }
+    .hero2-lead { color: var(--text-dim); font-size: 17px; line-height: 1.65; max-width: 540px; margin: 0 0 22px; }
     .hero2-ctas { display: flex; gap: 12px; flex-wrap: wrap; }
     .hero2-btn { display: inline-flex; align-items: center; padding: 13px 22px; border-radius: 10px; background: var(--blue); color: #fff; font-weight: 600; font-size: 15px; text-decoration: none; transition: transform .15s, background .15s; }
     .hero2-btn:hover { background: #1a64ff; transform: translateY(-1px); }
@@ -197,7 +197,7 @@
     .hero2-proof li { padding: 14px 16px; border-radius: 12px; background: var(--bg-card); border: 1px solid var(--border); }
     .hero2-proof strong { display: block; font-family: var(--font-display); font-size: 26px; font-weight: 800; color: var(--text); line-height: 1.1; margin-bottom: 4px; }
     .hero2-proof span { display: block; font-size: 13.5px; line-height: 1.4; color: var(--text-dim); }
-    .example-tag { margin: 0 0 14px; padding: 8px 12px; border-radius: 8px; background: rgba(249,115,22,.1); border: 1px solid rgba(249,115,22,.3); color: #FDBA74; font-size: 13px; line-height: 1.45; }
+    .example-tag { margin: 0 0 14px; padding: 8px 12px; border-radius: 8px; background: rgba(249,115,22,.1); border: 1px solid rgba(249,115,22,.3); color: #9A3412; font-size: 13px; line-height: 1.45; }
     #rekenen { scroll-margin-top: 90px; }
     @media (min-width: 900px) {
       .hero2 { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); align-items: center; gap: 48px; margin-bottom: 36px !important; }
@@ -344,7 +344,7 @@
           </select>
         </div>
         <div class="form-group full" style="margin-top:-8px;">
-          <div style="font-size:13px;color:var(--text-muted);padding:8px 12px;background:rgba(255,255,255,0.02);border-radius:8px;" id="verzendDetail">VVB Standaard pakket NL: &euro;5,07 excl. BTW</div>
+          <div style="font-size:13px;color:var(--text-muted);padding:8px 12px;background: var(--bg-card);border-radius:8px;" id="verzendDetail">VVB Standaard pakket NL: &euro;5,07 excl. BTW</div>
         </div>
         <div class="form-group">
           <label class="form-label">Bestemming</label>
@@ -420,7 +420,7 @@
         <div id="resultVerdict" style="margin-top:16px;padding:14px 18px;border-radius:var(--radius-sm);font-size:14px;line-height:1.6;"></div>
 
         <!-- WAT ALS SIMULATOR -->
-        <div id="watAlsBox" style="margin-top:16px;padding:20px;background:rgba(255,255,255,0.02);border:1px solid var(--border);border-radius:var(--radius-sm);">
+        <div id="watAlsBox" style="margin-top:16px;padding:20px;background: var(--bg-card);border:1px solid var(--border);border-radius:var(--radius-sm);">
           <div style="font-size:14px;font-weight:600;color:var(--text);margin-bottom:14px;">&#128300; Wat als... simulator</div>
           <div class="wa-grid">
             <div>
