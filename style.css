@@ -776,12 +776,12 @@ a { color: inherit; text-decoration: none; }
 }
 body::before{opacity:.25}
 /* donkere accenten: menu, kop en footer */
-.nav,.page-hero,.footer-wrap{
+.nav,.footer-wrap{
   --bg:#06090F; --bg-card:rgba(255,255,255,0.04); --bg-card-hover:rgba(255,255,255,0.065);
   --border:rgba(255,255,255,0.13); --text:#E6EAF2; --text-dim:#B4BCCB; --text-muted:#9AA3B5; --blue-soft:#7FA3FF;
   color:var(--text);
 }
-.page-hero{background:radial-gradient(ellipse at 75% 0%, rgba(0,82,255,0.22), transparent 60%),#06090F}
+.page-hero{background:radial-gradient(ellipse at 80% 0%, rgba(0,82,255,0.10), transparent 60%),linear-gradient(180deg,#EAF0FB 0%,#F6F8FB 100%);border-bottom:1px solid var(--border)}
 .footer-wrap{background:#06090F}
 /* kaarten en formulieren op licht */
 .card,.calc-card,.aside-card,.article-card,.newsletter-card{box-shadow:0 1px 2px rgba(16,24,40,.04),0 4px 16px rgba(16,24,40,.05)}
