@@ -8,17 +8,17 @@
   <g font-family="Outfit, system-ui, -apple-system, Segoe UI, sans-serif">
     <rect x="90" y="56" width="340" height="300" rx="20" fill="url(#g1)" stroke="#2A3550"/>
     <text x="118" y="98" fill="#D8DEE9" font-size="18" font-weight="700">Commissie per verkoop</text>
-    <text x="118" y="122" fill="#8E97AA" font-size="13">Speelgoed · 12,4% + €0,85</text>
+    <text x="118" y="122" fill="#8E97AA" font-size="13">Speelgoed · 12,4% + €0,95</text>
     <g font-size="15">
       <text x="118" y="168" fill="#A9B1C2">Verkoopprijs incl. btw</text><text x="402" y="168" fill="#D8DEE9" text-anchor="end">€29,95</text>
       <line x1="118" y1="184" x2="402" y2="184" stroke="#2A3550"/>
       <text x="118" y="212" fill="#A9B1C2">Variabel (12,4%)</text><text x="402" y="212" fill="#5B8AFF" text-anchor="end">€3,71</text>
       <line x1="118" y1="228" x2="402" y2="228" stroke="#2A3550"/>
-      <text x="118" y="256" fill="#A9B1C2">Vast bedrag</text><text x="402" y="256" fill="#F97316" text-anchor="end">€0,85</text>
+      <text x="118" y="256" fill="#A9B1C2">Vast bedrag</text><text x="402" y="256" fill="#F97316" text-anchor="end">€0,95</text>
     </g>
     <rect x="118" y="280" width="284" height="50" rx="12" fill="url(#g2)"/>
     <text x="136" y="311" fill="#fff" font-size="15" font-weight="600">Commissie</text>
-    <text x="386" y="312" fill="#fff" font-size="20" font-weight="800" text-anchor="end">€4,56</text>
+    <text x="386" y="312" fill="#fff" font-size="20" font-weight="800" text-anchor="end">€4,66</text>
     <!-- percentage badge -->
     <circle cx="438" cy="78" r="46" fill="#1C1407" stroke="#F97316" stroke-width="3"/>
     <text x="438" y="86" fill="#F97316" font-size="24" font-weight="800" text-anchor="middle">12,4%</text>
