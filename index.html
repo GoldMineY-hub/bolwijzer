@@ -110,6 +110,13 @@
     @media (max-width: 700px) { .tool-cards { grid-template-columns: 1fr; } }
     /* ===== CALCULATOR: invoer + live resultaat ===== */
     .calc-shell { max-width: 720px; margin: 0 auto; }
+    .calc-next { display: none; padding: 0 0 20px; }
+    .calc-next.visible { display: block; }
+    .calc-next .next-step { margin-top: 0; }
+    @media (min-width: 1024px) {
+      .calc-next { grid-column: 1 / -1; padding: 24px 40px 28px; border-top: 1px solid var(--border); background: var(--bg-band); }
+      .calc-next .next-step-text { flex: 1 1 420px; }
+    }
     .calc-note { margin-top: 20px; font-size: 13px; color: var(--text-muted); line-height: 1.6; text-align: center; }
     .result-empty { display: none; }
     .result-empty-title { font-family: var(--font-display); font-weight: 800; font-size: 22px; color: var(--text); margin-bottom: 8px; }
@@ -450,8 +457,9 @@
           <button onclick="kopieerResultaat()" class="export-btn" id="kopieerBtn">&#128203; Kopieer resultaat</button>
           <button onclick="deelResultaat()" class="export-btn">&#128279; Deel link</button>
         </div>
-
-        <!-- VERVOLGSTAP: PRODUCTCHECK -->
+      </div>
+      </div>
+      <div class="calc-next" id="calcNext">
         <div class="next-step">
           <div class="next-step-text"><strong>Eén product berekend. Nu de rest van je lijst?</strong><span>Zet tot 100 producten naast elkaar in de gratis Productcheck, met minimumprijs, advertentieruimte en voorraadcheck.</span></div>
           <a href="#productcheck" class="next-step-btn">Gratis Productcheck &#8595;</a>
@@ -461,7 +469,6 @@
           <a href="/koopblok-check">&#127942; Koopblok Check</a>
           <a href="/artikelen/bol-tools">&#128295; Welke tools heb je nodig?</a>
         </div>
-      </div>
       </div>
     </div>
   
@@ -744,7 +751,7 @@
     else if(nettoMarge>=10){vd.style.background='var(--orange-glow)';vd.style.borderColor='rgba(249,115,22,0.2)';vd.style.color='var(--orange)';vd.innerHTML='<strong>Krappe marge.</strong> Met '+nettoMarge.toFixed(1)+'% netto marge is er weinig ruimte voor tegenvallers. Overweeg je inkoopprijs te verlagen of je verkoopprijs te verhogen.';}
     else{vd.style.background='var(--red-glow)';vd.style.borderColor='rgba(239,68,68,0.2)';vd.style.color='var(--red)';vd.innerHTML='<strong>'+(nw<0?'Verliesgevend.':'Zeer krappe marge.')+'</strong> Met '+nettoMarge.toFixed(1)+'% netto marge is dit product waarschijnlijk niet winstgevend. Heroverweeg je prijsstrategie of kies een ander product.';}
 
-    const b=document.getElementById('resultBox');b.classList.add('visible');document.getElementById('resultEmpty').style.display='none';
+    const b=document.getElementById('resultBox');b.classList.add('visible');document.getElementById('calcNext').classList.add('visible');document.getElementById('resultEmpty').style.display='none';
     if(!silent&&window.innerWidth<1024)b.scrollIntoView({behavior:'smooth',block:'nearest'});
 
 
