@@ -114,12 +114,18 @@
     .use-steps { list-style: none; padding: 0; margin: 0 0 36px; display: grid; gap: 16px; grid-template-columns: 1fr; }
     @media (min-width: 760px) { .use-steps { grid-template-columns: 1fr 1fr; } }
     @media (min-width: 1100px) { .use-steps { grid-template-columns: repeat(4, 1fr); } }
-    .use-steps li { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px; box-shadow: 0 1px 2px rgba(16,24,40,.04); }
-    .use-steps strong { display: block; font-size: 17px; color: var(--text); margin: 10px 0 6px; }
-    .use-steps p { font-size: 14.5px; color: var(--text-dim); line-height: 1.65; margin: 0; }
+    .use-steps li { display: flex; flex-direction: column; background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px 20px 22px; box-shadow: 0 1px 2px rgba(16,24,40,.04); }
+    .use-top { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
+    .use-steps strong { font-size: 17px; color: var(--text); white-space: nowrap; }
+    .use-steps p { font-size: 15px; color: var(--text-dim); line-height: 1.65; margin: 0; }
     .use-steps a { color: var(--blue-soft); text-decoration: underline; }
     .use-steps b { color: var(--text); }
-    .use-n { display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; border-radius: 50%; background: var(--blue); color: #fff; font-weight: 700; }
+    .use-tip { margin-top: auto; padding-top: 14px; }
+    .use-tip { font-size: 13.5px; line-height: 1.55; color: var(--text-dim); }
+    .use-steps li > p { margin-bottom: 16px; }
+    .use-tip { border-top: 1px dashed var(--border); }
+    .use-tip b { color: var(--text); }
+    .use-n { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; border-radius: 50%; background: var(--blue); color: #fff; font-weight: 700; }
     .use-h3 { font-family: var(--font-display); font-size: 22px; margin: 0 0 14px; }
     .use-table td, .use-table th { font-size: 14.5px; }
     .dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 6px; vertical-align: 1px; }
@@ -502,10 +508,10 @@
     <div class="section-header"><h2>Zo gebruik je de winstcalculator</h2></div>
     <p class="use-intro">In vier stappen weet je wat je per verkoop overhoudt. Alles rekent direct mee als je iets aanpast.</p>
     <ol class="use-steps">
-      <li><span class="use-n">1</span><strong>Kies je categorie</strong><p>De calculator vult een gangbaar commissietarief in, met het vaste bedrag voor jouw prijs. Weet je je exacte tarief? Pas het percentage en het vaste bedrag aan. Je vindt het in je verkoopaccount onder <em>Artikelen</em>, of zoek je productgroep op de <a href="/bol-commissie-berekenen">commissiepagina</a>.</p></li>
-      <li><span class="use-n">2</span><strong>Vul je prijzen in</strong><p><b>Verkoopprijs</b>: wat de klant op bol betaalt, dus inclusief btw. <b>Inkoopprijs</b>: wat je leverancier rekent, exclusief btw. Kies het btw-tarief: 21% voor de meeste producten, 9% voor boeken en eten.</p></li>
-      <li><span class="use-n">3</span><strong>Kies verzending en retouren</strong><p>Verstuur je via bol of zelf met PostNL, DHL of DPD? Kies de pakketgrootte en of het naar Nederland of België gaat. Zet het retourpercentage op wat in jouw categorie normaal is: bij kleding 20 tot 30%, bij speelgoed 3 tot 8%.</p></li>
-      <li><span class="use-n">4</span><strong>Lees je uitslag</strong><p>Je ziet je netto winst, bruto marge en ROI, met een oordeel in groen, oranje of rood. Met de <b>wat-als simulator</b> zie je direct wat een andere prijs of meer retouren doen.</p></li>
+      <li><div class="use-top"><span class="use-n">1</span><strong>Kies je categorie</strong></div><p>De calculator vult een gangbare commissie in, met het vaste bedrag voor jouw prijs. Weet je je exacte tarief? Pas het percentage en het vaste bedrag aan.</p><div class="use-tip"><b>Exact tarief:</b> zie je verkoopaccount onder <em>Artikelen</em> of de <a href="/bol-commissie-berekenen">commissiepagina</a>.</div></li>
+      <li><div class="use-top"><span class="use-n">2</span><strong>Vul je prijzen in</strong></div><p><b>Verkoopprijs</b>: wat de klant op bol betaalt, inclusief btw. <b>Inkoopprijs</b>: wat je leverancier rekent, exclusief btw. Kies daarna het btw-tarief.</p><div class="use-tip"><b>Btw:</b> de meeste producten vallen onder 21%. Boeken en eten meestal onder 9%.</div></li>
+      <li><div class="use-top"><span class="use-n">3</span><strong>Kies je verzending</strong></div><p>Verstuur je via bol, of zelf met PostNL, DHL of DPD? Kies de pakketgrootte, Nederland of België, en hoeveel procent er retour komt.</p><div class="use-tip"><b>Retouren:</b> kleding 20 tot 30%, schoenen 15 tot 25%, elektronica 5 tot 10%, speelgoed 3 tot 8%.</div></li>
+      <li><div class="use-top"><span class="use-n">4</span><strong>Lees je uitslag</strong></div><p>Je ziet je netto winst, bruto marge en ROI, met een oordeel. Met de <b>wat-als simulator</b> zie je wat een andere prijs of meer retouren doen.</p><div class="use-tip"><b>Kleuren:</b> groen is goed, oranje is krap, rood is te laag. De grenzen staan hieronder.</div></li>
     </ol>
     <h3 class="use-h3">Wat betekent je uitslag?</h3>
     <div class="table-scroll"><table class="comp-table use-table">
