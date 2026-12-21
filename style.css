@@ -952,3 +952,23 @@ a.gh-topic:hover{background:#F3F6FF;color:var(--blue)}
 .pc-preview .pc-empty td{color:#5B6574}
 .tag-tips{color:#6D28D9}
 .footer-col h3{margin:0 0 14px}
+/* Rekentools-blok gidsenpagina */
+.gh-tools{display:block;background:linear-gradient(135deg,#F3F6FF,#FFF6EE);border:1px solid #E3E9F7;border-radius:22px;padding:36px 36px 32px;margin:12px 0 40px}
+.gh-tools-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:24px}
+.gh-tools-head p{margin:0;color:var(--text-dim);font-size:15.5px;max-width:440px;text-align:right}
+.gh-tools h2{font-size:30px}
+.gh-tools-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.gh-tools-grid a.gh-tool{position:relative;display:flex;flex-direction:column;gap:6px;background:#fff;border:1px solid #E3E9F7;border-radius:16px;padding:22px 20px 20px;color:inherit;box-shadow:0 1px 2px rgba(16,24,40,.04),0 6px 18px rgba(16,24,40,.05);transition:transform .2s,box-shadow .2s,border-color .2s}
+.gh-tools-grid a.gh-tool:hover{transform:translateY(-3px);border-color:#C9D6F5;box-shadow:0 2px 4px rgba(16,24,40,.05),0 14px 30px rgba(16,24,40,.09)}
+.gh-tool-ic{width:44px;height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center;margin-bottom:8px}
+.gh-tool-ic svg{width:22px;height:22px}
+.gh-tool-ic.ic-blue{background:linear-gradient(135deg,#E8EFFF,#D6E3FF);color:#0052FF}
+.gh-tool-ic.ic-green{background:linear-gradient(135deg,#E3F8EE,#CDEFDF);color:#047857}
+.gh-tool-ic.ic-orange{background:linear-gradient(135deg,#FFF1E6,#FFE0C7);color:#C2410C}
+.gh-tool-ic.ic-purple{background:linear-gradient(135deg,#F1ECFF,#E2D8FF);color:#6D28D9}
+.gh-tools-grid a.gh-tool strong{font-size:16.5px;color:var(--text);white-space:nowrap}
+.gh-tools-grid a.gh-tool span:not(.gh-tool-ic){font-size:14.5px;color:var(--text-dim);line-height:1.5}
+.gh-tool em{position:absolute;top:22px;right:20px;width:30px;height:30px;border-radius:50%;background:#F3F6FF;color:var(--blue);font-style:normal;font-weight:700;display:flex;align-items:center;justify-content:center;transition:background .2s,color .2s}
+.gh-tool:hover em{background:var(--blue);color:#fff}
+@media (max-width:1000px){.gh-tools-grid{grid-template-columns:1fr 1fr}.gh-tools-head{flex-direction:column;align-items:flex-start;gap:8px}.gh-tools-head p{text-align:left}}
+@media (max-width:620px){.gh-tools{padding:24px 18px}.gh-tools h2{font-size:24px}.gh-tools-grid{grid-template-columns:1fr}}

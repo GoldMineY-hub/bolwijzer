@@ -30,7 +30,7 @@
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://bolwijzer.nl/"},{"@type":"ListItem","position":2,"name":"Gidsen","item":"https://bolwijzer.nl/artikelen/"}]}</script>
   <link rel="preload" href="/fonts/outfit.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/style.css?v=20261221k">
+  <link rel="stylesheet" href="/style.css?v=20261221l">
 </head>
 <body>
   <nav class="nav"><div class="nav-inner"><a href="/" class="logo"><span class="logo-bol">Bol</span><span class="logo-wijzer">Wijzer</span><span class="logo-dot">.</span></a><ul class="nav-links" id="navLinks" onclick="if(event.target.closest('a')){this.classList.remove('mobile-open');document.getElementById('navBtn').setAttribute('aria-expanded','false')}"><li><a href="/#calculator">Winstcalculator</a></li><li><a href="/bol-commissie-berekenen">Commissie berekenen</a></li><li><a href="/koopblok-check">Koopblok Check</a></li><li><a href="/artikelen/" class="active" aria-current="page">Gidsen</a></li><li><a href="/#faq">FAQ</a></li><li class="nav-cta-mobile"><a href="/#productcheck">Gratis Productcheck</a></li></ul><a href="/#productcheck" class="nav-cta">Gratis Productcheck</a><button class="nav-mobile-btn" id="navBtn" aria-label="Menu" aria-controls="navLinks" aria-expanded="false" onclick="var o=document.getElementById('navLinks').classList.toggle('mobile-open');this.setAttribute('aria-expanded',o)">&#9776;</button></div></nav>
@@ -150,12 +150,12 @@
     <p class="gh-leeg" id="ghLeeg" hidden>Geen gids gevonden voor <strong id="ghTerm"></strong>. Probeer een ander woord, of <button type="button" id="ghReset">bekijk alle gidsen</button>.</p>
 
     <section class="gh-tools">
-      <div><span class="gh-kicker">Reken het direct na</span><h2>Gratis rekentools</h2></div>
+      <div class="gh-tools-head"><div><span class="gh-kicker">Reken het direct na</span><h2>Gratis rekentools</h2></div><p>Geen account, geen download. Alles rekent direct in je browser.</p></div>
       <div class="gh-tools-grid">
-        <a href="/#calculator"><strong>Winstcalculator</strong><span>Wat hou je over per verkoop?</span></a>
-        <a href="/bol-commissie-berekenen"><strong>Commissie berekenen</strong><span>Het tarief per productgroep</span></a>
-        <a href="/koopblok-check"><strong>Koopblok Check</strong><span>Je kans op het koopblok</span></a>
-        <a href="/#productcheck"><strong>Productcheck</strong><span>Tot 100 producten tegelijk</span></a>
+        <a class="gh-tool" href="/#calculator"><span class="gh-tool-ic ic-blue" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 11h2M12 11h2M16 11h0M8 15h2M12 15h2M8 18h2M12 18h4"/></svg></span><strong>Winstcalculator</strong><span>Wat hou je over per verkoop?</span><em aria-hidden="true">&#8594;</em></a>
+        <a class="gh-tool" href="/bol-commissie-berekenen"><span class="gh-tool-ic ic-green" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><strong>Commissie berekenen</strong><span>Het tarief per productgroep</span><em aria-hidden="true">&#8594;</em></a>
+        <a class="gh-tool" href="/koopblok-check"><span class="gh-tool-ic ic-orange" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4zM7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3"/></svg></span><strong>Koopblok Check</strong><span>Je kans op het koopblok</span><em aria-hidden="true">&#8594;</em></a>
+        <a class="gh-tool" href="/#productcheck"><span class="gh-tool-ic ic-purple" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M3 14h18M9 4v16"/></svg></span><strong>Productcheck</strong><span>Tot 100 producten tegelijk</span><em aria-hidden="true">&#8594;</em></a>
       </div>
     </section>
   </main>
@@ -174,6 +174,33 @@
     </footer>
     <div class="footer-bottom">BolWijzer.nl is niet gelieerd aan bol.com. Alle product- en merknamen zijn eigendom van hun respectievelijke eigenaren. Sommige links op deze site zijn partnerlinks. &copy; 2026 BolWijzer.nl &middot; <a href="/privacy" style="color:inherit;text-decoration:underline">Privacy</a></div>
   </div>
+  <script>
+  (function(){
+    var NAMEN={"starten": "Starten op bol", "producten": "Producten vinden", "kosten": "Kosten en winst", "verkopen": "Meer verkopen", "adverteren": "Adverteren", "logistiek": "Logistiek en service", "tools": "Tools en reviews", "alle": "Alle gidsen"},INTRO={"starten": "Van inschrijven tot je eerste verkoop, en de valkuilen die je wilt vermijden.", "producten": "Welke producten verkopen goed, waar koop je ze in en hoe kies je een niche?", "kosten": "Commissie, btw en verzending: weet wat je per verkoop overhoudt.", "verkopen": "Het koopblok, je prijs en je kwaliteitsscore: zo verkoop je meer.", "adverteren": "Sponsored Products, ACoS en budget: zo adverteer je winstgevend op bol.", "logistiek": "Logistiek via bol of zelf verzenden, retouren en de servicenormen.", "tools": "Welke tools je echt nodig hebt, eerlijk vergeleken.", "alle": "Alle gidsen, reviews en rekentools van BolWijzer, nieuwste en belangrijkste eerst."};
+    var chips=[].slice.call(document.querySelectorAll('.gh-chip')),cards=[].slice.call(document.querySelectorAll('.gh-grid .hb-art')),
+        zoek=document.getElementById('ghZoek'),feat=document.getElementById('ghFeat'),leeg=document.getElementById('ghLeeg'),cat='alle';
+    function toon(){
+      var q=(zoek.value||'').trim().toLowerCase(),n=0,ruw=cat==='alle'&&!q;
+      cards.forEach(function(c){
+        var ok=(cat==='alle'||c.dataset.cat===cat)&&(!q||c.dataset.zoek.indexOf(q)>-1);
+        if(ruw&&c.classList.contains('is-featured'))ok=false;
+        c.hidden=!ok;if(ok)n++;
+      });
+      feat.hidden=!ruw;
+      document.getElementById('ghH').textContent=q?'Zoekresultaten':NAMEN[cat];
+      document.getElementById('ghP').textContent=q?(n+(n===1?' gids gevonden':' gidsen gevonden')+(cat!=='alle'?' in '+NAMEN[cat]:'')):INTRO[cat];
+      leeg.hidden=n>0||ruw;document.getElementById('ghTerm').textContent=q;
+    }
+    chips.forEach(function(b){b.addEventListener('click',function(){
+      cat=b.dataset.cat;chips.forEach(function(x){var on=x===b;x.classList.toggle('is-on',on);x.setAttribute('aria-pressed',on);});
+      toon();var bar=document.getElementById('gidsen');var y=bar.getBoundingClientRect().top+window.scrollY-(window.innerWidth<=768?61:73);if(window.scrollY>y)window.scrollTo({top:y,behavior:'smooth'});
+    });});
+    zoek.addEventListener('input',toon);
+    [].forEach.call(document.querySelectorAll('[data-go]'),function(a){a.addEventListener('click',function(e){e.preventDefault();var b=document.querySelector('.gh-chip[data-cat="'+a.dataset.go+'"]');if(b){b.click();var bar=document.getElementById('gidsen');window.scrollTo({top:bar.getBoundingClientRect().top+window.scrollY-(window.innerWidth<=768?61:73),behavior:'smooth'});}});});
+    document.getElementById('ghReset').addEventListener('click',function(){zoek.value='';chips[0].click();});
+    toon();
+  })();
+  </script>
   <script>
   (function(){
     var NAMEN={"starten": "Starten op bol", "producten": "Producten vinden", "kosten": "Kosten en winst", "verkopen": "Meer verkopen", "adverteren": "Adverteren", "logistiek": "Logistiek en service", "tools": "Tools en reviews", "alle": "Alle gidsen"},INTRO={"starten": "Van inschrijven tot je eerste verkoop, en de valkuilen die je wilt vermijden.", "producten": "Welke producten verkopen goed, waar koop je ze in en hoe kies je een niche?", "kosten": "Commissie, btw en verzending: weet wat je per verkoop overhoudt.", "verkopen": "Het koopblok, je prijs en je kwaliteitsscore: zo verkoop je meer.", "adverteren": "Sponsored Products, ACoS en budget: zo adverteer je winstgevend op bol.", "logistiek": "Logistiek via bol of zelf verzenden, retouren en de servicenormen.", "tools": "Welke tools je echt nodig hebt, eerlijk vergeleken.", "alle": "Alle gidsen, reviews en rekentools van BolWijzer, nieuwste en belangrijkste eerst."};
