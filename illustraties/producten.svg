@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 420" role="img" aria-label="Illustratie: productkandidaten getoetst aan de prijsvloer, met een checklist">
+  <defs>
+    <linearGradient id="p1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16203A"/><stop offset="1" stop-color="#0E1424"/></linearGradient>
+    <radialGradient id="pg" cx="50%" cy="45%" r="55%"><stop offset="0" stop-color="#10B981" stop-opacity=".16"/><stop offset="1" stop-color="#10B981" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="560" height="420" fill="url(#pg)"/>
+  <g font-family="Outfit, system-ui, -apple-system, Segoe UI, sans-serif">
+    <!-- hoofdkaart: kandidaten vs prijsvloer -->
+    <rect x="40" y="54" width="300" height="300" rx="20" fill="url(#p1)" stroke="#2A3550"/>
+    <text x="64" y="90" fill="#D8DEE9" font-size="16" font-weight="700">Productkandidaten</text>
+    <text x="64" y="112" fill="#8E97AA" font-size="12">Verkoopprijs t.o.v. je prijsvloer</text>
+    <line x1="64" y1="250" x2="316" y2="250" stroke="#F97316" stroke-width="2.5" stroke-dasharray="7 5"/>
+    <rect x="64" y="222" width="80" height="20" rx="10" fill="#2A1A0C"/>
+    <text x="104" y="236" fill="#FDBA74" font-size="11" font-weight="700" text-anchor="middle">Prijsvloer</text>
+    <g>
+      <rect x="76" y="280" width="38" height="46" rx="8" fill="#3A2230" stroke="#EF4444" stroke-width="2"/>
+      <text x="95" y="345" fill="#8E97AA" font-size="11" text-anchor="middle">A</text>
+      <rect x="132" y="168" width="38" height="158" rx="8" fill="#10B981"/>
+      <text x="151" y="345" fill="#8E97AA" font-size="11" text-anchor="middle">B</text>
+      <rect x="188" y="262" width="38" height="64" rx="8" fill="#3A2230" stroke="#EF4444" stroke-width="2"/>
+      <text x="207" y="345" fill="#8E97AA" font-size="11" text-anchor="middle">C</text>
+      <rect x="244" y="206" width="38" height="120" rx="8" fill="#10B981" opacity=".55"/>
+      <text x="263" y="345" fill="#8E97AA" font-size="11" text-anchor="middle">D</text>
+    </g>
+    <g transform="translate(151 142)">
+      <circle r="17" fill="#0B2A1F" stroke="#10B981" stroke-width="2.5"/>
+      <path d="M-7 0 L-2 6 L8 -6" fill="none" stroke="#10B981" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <!-- checklist kaart -->
+    <rect x="306" y="196" width="214" height="176" rx="18" fill="#0F1626" stroke="#2A3550"/>
+    <text x="328" y="228" fill="#D8DEE9" font-size="15" font-weight="700">Reken eerst</text>
+    <g font-size="13" fill="#A9B1C2">
+      <circle cx="337" cy="256" r="9" fill="#0B2A1F" stroke="#10B981" stroke-width="2"/><path d="M333 256 l3 3 l5 -6" fill="none" stroke="#10B981" stroke-width="2.2" stroke-linecap="round"/>
+      <text x="354" y="261">Boven prijsvloer</text>
+      <circle cx="337" cy="288" r="9" fill="#0B2A1F" stroke="#10B981" stroke-width="2"/><path d="M333 288 l3 3 l5 -6" fill="none" stroke="#10B981" stroke-width="2.2" stroke-linecap="round"/>
+      <text x="354" y="293">Lage commissie</text>
+      <circle cx="337" cy="320" r="9" fill="#0B2A1F" stroke="#10B981" stroke-width="2"/><path d="M333 320 l3 3 l5 -6" fill="none" stroke="#10B981" stroke-width="2.2" stroke-linecap="round"/>
+      <text x="354" y="325">Weinig retouren</text>
+      <circle cx="337" cy="352" r="9" fill="none" stroke="#5B6574" stroke-width="2"/>
+      <text x="354" y="357">Eigen merk</text>
+    </g>
+    <!-- merk-label -->
+    <g transform="translate(440 110)">
+      <circle r="52" fill="#0E1A33" stroke="#5B8AFF" stroke-width="3"/>
+      <path d="M-24 -14 h26 l22 22 l-22 22 h-26 z" fill="#1D3A7A" stroke="#5B8AFF" stroke-width="2.5" stroke-linejoin="round"/>
+      <circle cx="-14" cy="8" r="4.5" fill="#5B8AFF"/>
+    </g>
+  </g>
+</svg>

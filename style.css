@@ -972,3 +972,4 @@ a.gh-topic:hover{background:#F3F6FF;color:var(--blue)}
 .gh-tool:hover em{background:var(--blue);color:#fff}
 @media (max-width:1000px){.gh-tools-grid{grid-template-columns:1fr 1fr}.gh-tools-head{flex-direction:column;align-items:flex-start;gap:8px}.gh-tools-head p{text-align:left}}
 @media (max-width:620px){.gh-tools{padding:24px 18px}.gh-tools h2{font-size:24px}.gh-tools-grid{grid-template-columns:1fr}}
+.article-body .table-note{font-size:13.5px !important;line-height:1.6 !important;color:var(--text-muted) !important;margin:-6px 0 22px !important}
