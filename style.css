@@ -805,3 +805,13 @@ input[type=range]{background:#DCE2EB}
 .bws-badge{color:#047857}
 .pc-ok{color:#065F46}
 .bws-msg.err{color:#B91C1C}
+
+/* ===== Witte pagina, zachte kop, rustige zijbalk ===== */
+:root{--bg:#FFFFFF;--bg-band:#F6F8FB}
+.page-hero{background:radial-gradient(ellipse at 78% 0%, rgba(0,82,255,0.10), transparent 55%),linear-gradient(180deg,#EEF3FF 0%,#FFFFFF 100%);border-bottom:0}
+.page-aside .aside-card:not(:first-child):not(.aside-cta){display:none}
+.page-aside .aside-card:first-child{background:transparent;border:0;box-shadow:none;border-radius:0;padding:2px 0 2px 16px;border-left:2px solid var(--border)}
+.page-aside .aside-card:first-child h3{margin-bottom:8px}
+.page-aside .aside-card:first-child a.aside-link{border-bottom:0;padding:6px 0 6px 14px;margin-left:-18px;border-left:2px solid transparent;color:var(--text-dim);line-height:1.4}
+.page-aside .aside-card:first-child a.aside-link:hover{color:var(--blue)}
+.page-aside .aside-card:first-child a.aside-link.active{border-left-color:var(--blue);color:var(--blue);font-weight:600}

@@ -83,3 +83,22 @@
   });
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();
+
+/* Inhoudsopgave: markeer het kopje waar je nu leest */
+(function () {
+  function init() {
+    var toc = document.querySelector('.page-aside .aside-card');
+    if (!toc || !('IntersectionObserver' in window)) return;
+    var links = [].slice.call(toc.querySelectorAll('a.aside-link[href^="#"]'));
+    var items = links.map(function (a) { return { a: a, el: document.getElementById(decodeURIComponent(a.getAttribute('href').slice(1))) }; }).filter(function (x) { return x.el; });
+    if (!items.length) return;
+    function update() {
+      var y = 140, cur = items[0];
+      items.forEach(function (x) { if (x.el.getBoundingClientRect().top <= y) cur = x; });
+      items.forEach(function (x) { x.a.classList.toggle('active', x === cur); });
+    }
+    var t; window.addEventListener('scroll', function () { if (t) return; t = requestAnimationFrame(function () { t = null; update(); }); }, { passive: true });
+    update();
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+})();
