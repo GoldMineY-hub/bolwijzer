@@ -31,6 +31,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "BolWijzer Winstcalculator", "url": "https://bolwijzer.nl/#calculator", "description": "Gratis bol.com winstcalculator 2026. Bereken je netto winst inclusief commissie, verzendkosten, retouren en BTW per productcategorie.", "applicationCategory": "BusinessApplication", "operatingSystem": "Web", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "image": "https://bolwijzer.nl/og/home.jpg"}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Hoe bereken ik mijn winst op bol.com?", "acceptedAnswer": {"@type": "Answer", "text": "Trek van je verkoopprijs eerst de btw af (bij 21% btw deel je door 1,21). Haal daarna je inkoopprijs, de bol-commissie (percentage over de prijs incl. btw plus een vast bedrag), je verzendkosten en je retourkosten eraf. Wat overblijft is je netto winst per verkoop. Onze gratis winstcalculator doet dit automatisch."}}, {"@type": "Question", "name": "Hoe werkt de BolWijzer winstcalculator?", "acceptedAnswer": {"@type": "Answer", "text": "Vul je verkoopprijs, inkoopprijs en productcategorie in. De calculator vult een gangbaar commissietarief in binnen de bandbreedte van bol, dat je zelf kunt aanpassen, en rekent verzendkosten en retourkosten mee. Je ziet direct je netto winst, bruto marge en ROI per verkoop."}}, {"@type": "Question", "name": "Is de calculator echt gratis?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, 100% gratis. Geen account nodig, geen registratie, geen verborgen kosten. De berekening draait volledig in je browser, we slaan geen data op."}}, {"@type": "Question", "name": "Wat is een goede marge op bol.com?", "acceptedAnswer": {"@type": "Answer", "text": "Een bruto marge van minimaal 30% is een gezonde richtlijn. Na aftrek van alle kosten (commissie, verzending, retouren) wil je minimaal 15-20% netto marge overhouden om winstgevend te zijn."}}, {"@type": "Question", "name": "Hoe hoog is de bol.com commissie?", "acceptedAnswer": {"@type": "Answer", "text": "De commissie verschilt per productcategorie. Bol publiceert per categorie een bandbreedte: van 2,1% (Communicatie, Computers/Video games) tot 20,7% (Persoonlijke accessoires, Speelgoed/Spellen) van de prijs incl. btw, plus een vast bedrag van 0 tot 2,99 euro per artikel. Veel artikelen zitten rond 12,4% plus 0,85 euro. Je exacte tarief zie je in je verkoopaccount."}}]}</script>
   <link rel="stylesheet" href="style.css?v=20261220i">
+<script>if(/[?&]embed=1\b/.test(location.search))document.documentElement.classList.add("embed");</script>
   <style>
     /* EXTRA STYLES FOR REDESIGN */
     .hero-calc { max-width: var(--max-w); margin: 0 auto; padding: 48px 24px 0; position: relative; }
@@ -209,6 +210,23 @@
       .hero2-proof strong { font-size: 22px; }
       .hero2-proof li { padding: 12px 13px; }
     }
+
+    /* Embed-modus: alleen de calculator, voor op andere sites (?embed=1) */
+    html.embed body > *:not(#calculator), html.embed .hero-calc-header, html.embed #calculator > div[style*="absolute"], html.embed .embed-share { display: none !important; }
+    html.embed .hero-calc { padding: 8px 8px 0 !important; max-width: none; }
+    html.embed .calc-shell { margin: 0; }
+    html.embed .anim-up, html.embed .anim-up-d1 { opacity: 1 !important; transform: none !important; }
+    .embed-credit { display: none; }
+    html.embed .embed-credit { display: block; text-align: center; font-size: 13px; color: var(--text-dim); padding: 12px 8px 14px; }
+    html.embed .embed-credit a { color: var(--blue-soft); font-weight: 600; }
+    /* Deel-balk onder de calculator */
+    .embed-share { max-width: var(--max-w); margin: 18px auto 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 18px; border-radius: 12px; background: var(--bg-card); border: 1px dashed rgba(91,138,255,.35); }
+    .embed-share p { margin: 0; font-size: 14.5px; color: var(--text-dim); }
+    .embed-share strong { color: var(--text); }
+    .embed-share button { flex: 0 0 auto; padding: 10px 16px; border-radius: 9px; border: 1px solid var(--blue-soft); background: transparent; color: var(--text); font-weight: 600; font-size: 14px; cursor: pointer; }
+    .embed-share button:hover { background: rgba(91,138,255,.1); }
+    .embed-share textarea { flex: 1 1 100%; display: none; width: 100%; min-height: 120px; padding: 10px 12px; border-radius: 8px; border: 1px solid var(--border); background: #070b13; color: #BAC2D2; font: 12.5px/1.5 ui-monospace, Menlo, Consolas, monospace; resize: vertical; }
+    .embed-share.open textarea { display: block; }
   </style>
 </head>
 <body>
@@ -445,6 +463,15 @@
         </div>
       </div>
       </div>
+    </div>
+  
+    <div class="embed-credit">Gratis winstcalculator van <a href="https://bolwijzer.nl/" target="_blank" rel="noopener">BolWijzer.nl</a></div>
+    <div class="embed-share" id="embedShare">
+      <p><strong>Heb je een website of blog?</strong> Zet deze calculator gratis op je eigen pagina.</p>
+      <button type="button" onclick="kopieerEmbed(this)">Kopieer de code</button>
+      <textarea readonly id="embedCode" aria-label="Code om de calculator op je site te plaatsen">&lt;iframe src=&quot;https://bolwijzer.nl/?embed=1&quot; title=&quot;Bol.com winstcalculator van BolWijzer.nl&quot; id=&quot;bolwijzer-calculator&quot; loading=&quot;lazy&quot; style=&quot;width:100%;max-width:1120px;height:1250px;border:0;border-radius:16px&quot;&gt;&lt;/iframe&gt;
+&lt;p style=&quot;font-size:13px&quot;&gt;Gratis &lt;a href=&quot;https://bolwijzer.nl/&quot;&gt;bol.com winstcalculator&lt;/a&gt; van BolWijzer.nl&lt;/p&gt;
+&lt;script&gt;addEventListener(&quot;message&quot;,function(e){if(e.origin===&quot;https://bolwijzer.nl&quot;&amp;&amp;e.data&amp;&amp;e.data.bolwijzerHoogte){document.getElementById(&quot;bolwijzer-calculator&quot;).style.height=e.data.bolwijzerHoogte+&quot;px&quot;;}});&lt;/script&gt;</textarea>
     </div>
   </section>
 
@@ -857,6 +884,16 @@
 
   /* Toon meteen een voorbeeld, zodat de uitkomst zichtbaar is */
   if(!document.getElementById('verkoopprijs').value){vulVoorbeeld(true);}
+  /* ---- EMBED ---- */
+  function kopieerEmbed(btn){var box=document.getElementById('embedShare'),ta=document.getElementById('embedCode');box.classList.add('open');ta.select();
+    var ok=function(){btn.textContent='Gekopieerd \u2713';setTimeout(function(){btn.textContent='Kopieer de code';},2500);};
+    if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(ta.value).then(ok,function(){document.execCommand('copy');ok();});}else{document.execCommand('copy');ok();}}
+  if(document.documentElement.classList.contains('embed')){
+    document.querySelectorAll('#calculator a[href]').forEach(function(a){var h=a.getAttribute('href');if(h.charAt(0)==='#'||h.charAt(0)==='/'){a.href='https://bolwijzer.nl'+(h.charAt(0)==='#'?'/':'')+h;}a.target='_blank';a.rel='noopener';});
+    var meldHoogte=function(){try{parent.postMessage({bolwijzerHoogte:Math.ceil(document.documentElement.scrollHeight)},'*');}catch(e){}};
+    if(window.ResizeObserver){new ResizeObserver(meldHoogte).observe(document.body);}
+    addEventListener('load',meldHoogte);meldHoogte();
+  }
   </script>
   <script src="/signup.js?v=2" defer></script>
 </body>
