@@ -26,100 +26,137 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/favicon-96.png" sizes="96x96" type="image/png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Gidsen en reviews voor bol.com verkopers", "url": "https://bolwijzer.nl/artikelen/", "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": 1, "url": "https://bolwijzer.nl/artikelen/verkopen-op-bol-com"}, {"@type": "ListItem", "position": 2, "url": "https://bolwijzer.nl/artikelen/waarom-verkopers-stoppen"}, {"@type": "ListItem", "position": 3, "url": "https://bolwijzer.nl/artikelen/koopblok-winnen"}, {"@type": "ListItem", "position": 4, "url": "https://bolwijzer.nl/artikelen/bol-tools"}, {"@type": "ListItem", "position": 5, "url": "https://bolwijzer.nl/artikelen/boloo-vs-rylee"}, {"@type": "ListItem", "position": 6, "url": "https://bolwijzer.nl/artikelen/boloo-review"}]}, "image": "https://bolwijzer.nl/og/gidsen.jpg"}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Gidsen en reviews voor bol.com verkopers", "url": "https://bolwijzer.nl/artikelen/", "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": 1, "url": "https://bolwijzer.nl/artikelen/verkopen-op-bol-com"}, {"@type": "ListItem", "position": 2, "url": "https://bolwijzer.nl/artikelen/waarom-verkopers-stoppen"}, {"@type": "ListItem", "position": 3, "url": "https://bolwijzer.nl/artikelen/koopblok-winnen"}, {"@type": "ListItem", "position": 4, "url": "https://bolwijzer.nl/bol-commissie-berekenen"}, {"@type": "ListItem", "position": 5, "url": "https://bolwijzer.nl/artikelen/bol-tools"}, {"@type": "ListItem", "position": 6, "url": "https://bolwijzer.nl/artikelen/boloo-vs-rylee"}, {"@type": "ListItem", "position": 7, "url": "https://bolwijzer.nl/artikelen/boloo-review"}]}, "image": "https://bolwijzer.nl/og/gidsen.jpg"}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://bolwijzer.nl/"},{"@type":"ListItem","position":2,"name":"Gidsen","item":"https://bolwijzer.nl/artikelen/"}]}</script>
-  <link rel="stylesheet" href="/style.css?v=20261221f">
+  <link rel="stylesheet" href="/style.css?v=20261221i">
 </head>
 <body>
   <nav class="nav"><div class="nav-inner"><a href="/" class="logo"><span class="logo-bol">Bol</span><span class="logo-wijzer">Wijzer</span><span class="logo-dot">.</span></a><ul class="nav-links" id="navLinks" onclick="if(event.target.closest('a')){this.classList.remove('mobile-open');document.getElementById('navBtn').setAttribute('aria-expanded','false')}"><li><a href="/#calculator">Winstcalculator</a></li><li><a href="/bol-commissie-berekenen">Commissie berekenen</a></li><li><a href="/koopblok-check">Koopblok Check</a></li><li><a href="/artikelen/" class="active" aria-current="page">Gidsen</a></li><li><a href="/#faq">FAQ</a></li><li class="nav-cta-mobile"><a href="/#productcheck">Gratis Productcheck</a></li></ul><a href="/#productcheck" class="nav-cta">Gratis Productcheck</a><button class="nav-mobile-btn" id="navBtn" aria-label="Menu" aria-controls="navLinks" aria-expanded="false" onclick="var o=document.getElementById('navLinks').classList.toggle('mobile-open');this.setAttribute('aria-expanded',o)">&#9776;</button></div></nav>
 
-  <header class="page-hero">
-    <div class="page-hero-inner">
-      <div class="page-hero-text anim-up">
+  <header class="gh-hero">
+    <div class="gh-hero-inner">
+      <div class="gh-hero-text">
         <div class="breadcrumb"><a href="/">Home</a> / Gidsen</div>
-        <span class="article-tag tag-guide">Gidsen</span>
-        <h1>Gidsen en reviews voor bol.com verkopers</h1>
-        <p class="lead">Praktische uitleg zonder verkooppraat: hoe je start, hoe je het koopblok wint, welke tools je echt nodig hebt en hoe je voorkomt dat je verlies draait. Reken alles direct na met de <a href="/#calculator">winstcalculator</a>.</p>
-        <a class="page-hero-btn" href="#gidsen">Bekijk de gidsen &#8595;</a>
-        
+        <h1>Gidsen voor <span>bol.com verkopers</span></h1>
+        <p class="lead">Praktische uitleg zonder verkooppraat: hoe je start, hoe je het koopblok wint, welke tools je echt nodig hebt en hoe je voorkomt dat je verlies draait.</p>
+        <label class="gh-search" for="ghZoek">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <input id="ghZoek" type="search" placeholder="Zoek een gids, bijv. koopblok" autocomplete="off">
+        </label>
+        <ul class="gh-stats">
+          <li><strong>7</strong> gidsen en tools</li>
+          <li><strong>Gratis</strong> en zonder account</li>
+          <li>Bijgewerkt <strong>december 2026</strong></li>
+        </ul>
       </div>
-      <div class="page-hero-art anim-up-d1"><img src="/illustraties/gidsen.svg" width="560" height="420" alt="Stapel gidsen met een checklist voor starten op bol.com"></div>
+      <nav class="gh-topics" aria-label="Onderwerpen">
+        <strong class="gh-topics-h">Onderwerpen</strong>
+        <a href="#starten" class="gh-topic" data-go="starten"><span>Starten op bol</span><em>2 gidsen</em></a>
+        <span class="gh-topic is-soon"><span>Producten vinden</span><em>Binnenkort</em></span>
+        <a href="#kosten" class="gh-topic" data-go="kosten"><span>Kosten en winst</span><em>1 gids</em></a>
+        <a href="#verkopen" class="gh-topic" data-go="verkopen"><span>Meer verkopen</span><em>1 gids</em></a>
+        <span class="gh-topic is-soon"><span>Adverteren</span><em>Binnenkort</em></span>
+        <span class="gh-topic is-soon"><span>Logistiek en service</span><em>Binnenkort</em></span>
+        <a href="#tools" class="gh-topic" data-go="tools"><span>Tools en reviews</span><em>3 gidsen</em></a>
+      </nav>
     </div>
   </header>
 
-  <section class="hub-group anim-up-d1" id="gidsen" style="scroll-margin-top:96px;padding-top:48px">
-    <h2>Starten op bol.com</h2>
-    <div class="hb-arts">
-      <a class="hb-art t-blue" href="/artikelen/verkopen-op-bol-com">
-        <span class="hb-art-img"><img src="/illustraties/gidsen.svg" alt="" width="560" height="420" loading="lazy"><span class="hb-tag ">Gids</span></span>
-        <span class="hb-art-body">
-          <h3>Verkopen op bol.com: het complete stappenplan [2026]</h3>
-          <span class="hb-art-txt">Van KvK-registratie tot je eerste verkoop, in 8 stappen.</span>
-          <span class="hb-art-foot"><span>12 min leestijd</span><span class="hb-read">Lees de gids &#8594;</span></span>
-        </span>
-      </a>
-      <a class="hb-art t-red" href="/artikelen/waarom-verkopers-stoppen">
-        <span class="hb-art-img"><img src="/illustraties/stoppen.svg" alt="" width="560" height="420" loading="lazy"><span class="hb-tag tag-an">Analyse</span></span>
-        <span class="hb-art-body">
-          <h3>Waarom 6.500+ verkopers stopten met bol.com</h3>
-          <span class="hb-art-txt">De 7 grootste valkuilen, en hoe jij het anders doet.</span>
-          <span class="hb-art-foot"><span>10 min leestijd</span><span class="hb-read">Lees de analyse &#8594;</span></span>
-        </span>
-      </a>
-    </div>
-  </section>
+  <div class="gh-bar" id="gidsen">
+    <div class="gh-bar-inner" role="toolbar" aria-label="Filter op onderwerp"><button class="gh-chip is-on" data-cat="alle" aria-pressed="true">Alles <span>7</span></button><button class="gh-chip" data-cat="starten" aria-pressed="false">Starten op bol <span>2</span></button><button class="gh-chip" data-cat="kosten" aria-pressed="false">Kosten en winst <span>1</span></button><button class="gh-chip" data-cat="verkopen" aria-pressed="false">Meer verkopen <span>1</span></button><button class="gh-chip" data-cat="tools" aria-pressed="false">Tools en reviews <span>3</span></button></div>
+  </div>
 
-  <section class="hub-group">
-    <h2>Meer verkopen</h2>
-    <div class="hb-arts">
-      <a class="hb-art t-orange" href="/artikelen/koopblok-winnen">
-        <span class="hb-art-img"><img src="/illustraties/koopblok.svg" alt="" width="560" height="420" loading="lazy"><span class="hb-tag ">Gids</span></span>
-        <span class="hb-art-body">
-          <h3>Koopblok bol.com: zo win je het in 2026</h3>
-          <span class="hb-art-txt">Prijs, levering en de kwaliteitsscore: hoe bol het koopblok bepaalt.</span>
-          <span class="hb-art-foot"><span>10 min leestijd</span><span class="hb-read">Lees de gids &#8594;</span></span>
-        </span>
-      </a>
-      <a class="hb-art t-green" href="/bol-commissie-berekenen">
-        <span class="hb-art-img"><img src="/illustraties/commissie.svg" alt="" width="560" height="420" loading="lazy"><span class="hb-tag tag-tool">Tool</span></span>
-        <span class="hb-art-body">
-          <h3>Bol.com commissie berekenen (2026)</h3>
-          <span class="hb-art-txt">Calculator en alle commissietarieven per categorie, inclusief btw.</span>
-          <span class="hb-art-foot"><span>Rekentool</span><span class="hb-read">Open de tool &#8594;</span></span>
-        </span>
-      </a>
-    </div>
-  </section>
+  <main class="gh-main">
+    <a class="gh-feat t-blue" href="/artikelen/verkopen-op-bol-com" id="ghFeat">
+      <span class="gh-feat-img"><img src="/illustraties/gidsen.svg" alt="" width="560" height="420"></span>
+      <span class="gh-feat-body">
+        <span class="gh-feat-kicker">Nieuw bij bol? Begin hier</span>
+        <h2>Verkopen op bol.com: het complete stappenplan [2026]</h2>
+        <span class="gh-feat-txt">Van KvK-registratie tot je eerste verkoop, in 8 stappen. Met alle kosten, de regels van 2026 en een checklist om af te vinken.</span>
+        <span class="gh-feat-foot"><span>12 min leestijd</span><span class="gh-btn">Lees de gids &#8594;</span></span>
+      </span>
+    </a>
 
-  <section class="hub-group">
-    <h2>Tools en reviews</h2>
-    <div class="hb-arts">
-      <a class="hb-art t-blue" href="/artikelen/bol-tools">
-        <span class="hb-art-img"><img src="/illustraties/tools.svg" alt="" width="560" height="420" loading="lazy"><span class="hb-tag ">Overzicht</span></span>
-        <span class="hb-art-body">
-          <h3>Bol.com tools 2026: de beste tools op een rij</h3>
-          <span class="hb-art-txt">Productonderzoek, repricers, klantmails en facturen: wat heb je echt nodig?</span>
-          <span class="hb-art-foot"><span>9 min leestijd</span><span class="hb-read">Bekijk het overzicht &#8594;</span></span>
-        </span>
-      </a>
-      <a class="hb-art t-purple" href="/artikelen/boloo-vs-rylee">
-        <span class="hb-art-img"><img src="/illustraties/vergelijking.svg" alt="" width="560" height="420" loading="lazy"><span class="hb-tag tag-rev">Vergelijking</span></span>
-        <span class="hb-art-body">
-          <h3>Zoloo (voorheen Boloo) vs Rylee: welke tool past bij jou?</h3>
-          <span class="hb-art-txt">Functies, prijzen en voor wie welke tool het beste werkt.</span>
-          <span class="hb-art-foot"><span>8 min leestijd</span><span class="hb-read">Lees de vergelijking &#8594;</span></span>
-        </span>
-      </a>
-      <a class="hb-art t-orange" href="/artikelen/boloo-review">
-        <span class="hb-art-img"><img src="/illustraties/review.svg" alt="" width="560" height="420" loading="lazy"><span class="hb-tag tag-rev">Review</span></span>
-        <span class="hb-art-body">
-          <h3>Zoloo (voorheen Boloo) review: ervaringen en kosten</h3>
-          <span class="hb-art-txt">Tools, prijzen, de nieuwe repricer, cursussen en community.</span>
-          <span class="hb-art-foot"><span>10 min leestijd</span><span class="hb-read">Lees de review &#8594;</span></span>
-        </span>
-      </a>
-    </div>
-  </section>
+    <section class="gh-all">
+      <div class="gh-sec-head"><h2 id="ghH">Alle gidsen</h2><p id="ghP">Alle gidsen, reviews en rekentools van BolWijzer, nieuwste en belangrijkste eerst.</p></div>
+      <div class="hb-arts gh-grid">
+        <a class="hb-art t-blue is-featured" href="/artikelen/verkopen-op-bol-com" data-cat="starten" data-zoek="verkopen op bol.com: het complete stappenplan [2026] van kvk-registratie tot je eerste verkoop, in 8 stappen. gids starten op bol">
+          <span class="hb-art-img"><img src="/illustraties/gidsen.svg" alt="" width="560" height="420" loading="lazy"><span class="hb-tag ">Gids</span></span>
+          <span class="hb-art-body">
+            <span class="gh-card-cat">Starten op bol</span>
+            <h3>Verkopen op bol.com: het complete stappenplan [2026]</h3>
+            <span class="hb-art-txt">Van KvK-registratie tot je eerste verkoop, in 8 stappen.</span>
+            <span class="hb-art-foot"><span>12 min leestijd</span><span class="hb-read">Lees de gids &#8594;</span></span>
+          </span>
+        </a>
+        <a class="hb-art t-red" href="/artikelen/waarom-verkopers-stoppen" data-cat="starten" data-zoek="waarom 6.500+ verkopers stopten met bol.com de 7 grootste valkuilen, en hoe jij het anders doet. analyse starten op bol">
+          <span class="hb-art-img"><img src="/illustraties/stoppen.svg" alt="" width="560" height="420" loading="lazy"><span class="hb-tag tag-an">Analyse</span></span>
+          <span class="hb-art-body">
+            <span class="gh-card-cat">Starten op bol</span>
+            <h3>Waarom 6.500+ verkopers stopten met bol.com</h3>
+            <span class="hb-art-txt">De 7 grootste valkuilen, en hoe jij het anders doet.</span>
+            <span class="hb-art-foot"><span>10 min leestijd</span><span class="hb-read">Lees de analyse &#8594;</span></span>
+          </span>
+        </a>
+        <a class="hb-art t-orange" href="/artikelen/koopblok-winnen" data-cat="verkopen" data-zoek="koopblok bol.com: zo win je het in 2026 prijs, levering en de kwaliteitsscore: hoe bol het koopblok bepaalt. gids meer verkopen">
+          <span class="hb-art-img"><img src="/illustraties/koopblok.svg" alt="" width="560" height="420" loading="lazy"><span class="hb-tag ">Gids</span></span>
+          <span class="hb-art-body">
+            <span class="gh-card-cat">Meer verkopen</span>
+            <h3>Koopblok bol.com: zo win je het in 2026</h3>
+            <span class="hb-art-txt">Prijs, levering en de kwaliteitsscore: hoe bol het koopblok bepaalt.</span>
+            <span class="hb-art-foot"><span>10 min leestijd</span><span class="hb-read">Lees de gids &#8594;</span></span>
+          </span>
+        </a>
+        <a class="hb-art t-green" href="/bol-commissie-berekenen" data-cat="kosten" data-zoek="bol.com commissie berekenen (2026) calculator en alle commissietarieven per categorie, inclusief btw. tool kosten en winst">
+          <span class="hb-art-img"><img src="/illustraties/commissie.svg" alt="" width="560" height="420" loading="lazy"><span class="hb-tag tag-tool">Tool</span></span>
+          <span class="hb-art-body">
+            <span class="gh-card-cat">Kosten en winst</span>
+            <h3>Bol.com commissie berekenen (2026)</h3>
+            <span class="hb-art-txt">Calculator en alle commissietarieven per categorie, inclusief btw.</span>
+            <span class="hb-art-foot"><span>Rekentool</span><span class="hb-read">Open de tool &#8594;</span></span>
+          </span>
+        </a>
+        <a class="hb-art t-blue" href="/artikelen/bol-tools" data-cat="tools" data-zoek="bol.com tools 2026: de beste tools op een rij productonderzoek, repricers, klantmails en facturen: wat heb je echt nodig? overzicht tools en reviews">
+          <span class="hb-art-img"><img src="/illustraties/tools.svg" alt="" width="560" height="420" loading="lazy"><span class="hb-tag ">Overzicht</span></span>
+          <span class="hb-art-body">
+            <span class="gh-card-cat">Tools en reviews</span>
+            <h3>Bol.com tools 2026: de beste tools op een rij</h3>
+            <span class="hb-art-txt">Productonderzoek, repricers, klantmails en facturen: wat heb je echt nodig?</span>
+            <span class="hb-art-foot"><span>9 min leestijd</span><span class="hb-read">Bekijk het overzicht &#8594;</span></span>
+          </span>
+        </a>
+        <a class="hb-art t-purple" href="/artikelen/boloo-vs-rylee" data-cat="tools" data-zoek="zoloo (voorheen boloo) vs rylee: welke tool past bij jou? functies, prijzen en voor wie welke tool het beste werkt. vergelijking tools en reviews">
+          <span class="hb-art-img"><img src="/illustraties/vergelijking.svg" alt="" width="560" height="420" loading="lazy"><span class="hb-tag tag-rev">Vergelijking</span></span>
+          <span class="hb-art-body">
+            <span class="gh-card-cat">Tools en reviews</span>
+            <h3>Zoloo (voorheen Boloo) vs Rylee: welke tool past bij jou?</h3>
+            <span class="hb-art-txt">Functies, prijzen en voor wie welke tool het beste werkt.</span>
+            <span class="hb-art-foot"><span>8 min leestijd</span><span class="hb-read">Lees de vergelijking &#8594;</span></span>
+          </span>
+        </a>
+        <a class="hb-art t-orange" href="/artikelen/boloo-review" data-cat="tools" data-zoek="zoloo (voorheen boloo) review: ervaringen en kosten tools, prijzen, de nieuwe repricer, cursussen en community. review tools en reviews">
+          <span class="hb-art-img"><img src="/illustraties/review.svg" alt="" width="560" height="420" loading="lazy"><span class="hb-tag tag-rev">Review</span></span>
+          <span class="hb-art-body">
+            <span class="gh-card-cat">Tools en reviews</span>
+            <h3>Zoloo (voorheen Boloo) review: ervaringen en kosten</h3>
+            <span class="hb-art-txt">Tools, prijzen, de nieuwe repricer, cursussen en community.</span>
+            <span class="hb-art-foot"><span>10 min leestijd</span><span class="hb-read">Lees de review &#8594;</span></span>
+          </span>
+        </a>
+      </div>
+    </section>
+    <p class="gh-leeg" id="ghLeeg" hidden>Geen gids gevonden voor <strong id="ghTerm"></strong>. Probeer een ander woord, of <button type="button" id="ghReset">bekijk alle gidsen</button>.</p>
+
+    <section class="gh-tools">
+      <div><span class="gh-kicker">Reken het direct na</span><h2>Gratis rekentools</h2></div>
+      <div class="gh-tools-grid">
+        <a href="/#calculator"><strong>Winstcalculator</strong><span>Wat hou je over per verkoop?</span></a>
+        <a href="/bol-commissie-berekenen"><strong>Commissie berekenen</strong><span>Het tarief per productgroep</span></a>
+        <a href="/koopblok-check"><strong>Koopblok Check</strong><span>Je kans op het koopblok</span></a>
+        <a href="/#productcheck"><strong>Productcheck</strong><span>Tot 100 producten tegelijk</span></a>
+      </div>
+    </section>
+  </main>
 
   <section class="newsletter" id="productcheck"><div class="newsletter-card" data-bw-signup></div></section>
 
@@ -135,6 +172,60 @@
     </footer>
     <div class="footer-bottom">BolWijzer.nl is niet gelieerd aan bol.com. Alle product- en merknamen zijn eigendom van hun respectievelijke eigenaren. Sommige links op deze site zijn partnerlinks. &copy; 2026 BolWijzer.nl &middot; <a href="/privacy" style="color:inherit;text-decoration:underline">Privacy</a></div>
   </div>
+  <script>
+  (function(){
+    var NAMEN={"starten": "Starten op bol", "producten": "Producten vinden", "kosten": "Kosten en winst", "verkopen": "Meer verkopen", "adverteren": "Adverteren", "logistiek": "Logistiek en service", "tools": "Tools en reviews", "alle": "Alle gidsen"},INTRO={"starten": "Van inschrijven tot je eerste verkoop, en de valkuilen die je wilt vermijden.", "producten": "Welke producten verkopen goed, waar koop je ze in en hoe kies je een niche?", "kosten": "Commissie, btw en verzending: weet wat je per verkoop overhoudt.", "verkopen": "Het koopblok, je prijs en je kwaliteitsscore: zo verkoop je meer.", "adverteren": "Sponsored Products, ACoS en budget: zo adverteer je winstgevend op bol.", "logistiek": "Logistiek via bol of zelf verzenden, retouren en de servicenormen.", "tools": "Welke tools je echt nodig hebt, eerlijk vergeleken.", "alle": "Alle gidsen, reviews en rekentools van BolWijzer, nieuwste en belangrijkste eerst."};
+    var chips=[].slice.call(document.querySelectorAll('.gh-chip')),cards=[].slice.call(document.querySelectorAll('.gh-grid .hb-art')),
+        zoek=document.getElementById('ghZoek'),feat=document.getElementById('ghFeat'),leeg=document.getElementById('ghLeeg'),cat='alle';
+    function toon(){
+      var q=(zoek.value||'').trim().toLowerCase(),n=0,ruw=cat==='alle'&&!q;
+      cards.forEach(function(c){
+        var ok=(cat==='alle'||c.dataset.cat===cat)&&(!q||c.dataset.zoek.indexOf(q)>-1);
+        if(ruw&&c.classList.contains('is-featured'))ok=false;
+        c.hidden=!ok;if(ok)n++;
+      });
+      feat.hidden=!ruw;
+      document.getElementById('ghH').textContent=q?'Zoekresultaten':NAMEN[cat];
+      document.getElementById('ghP').textContent=q?(n+(n===1?' gids gevonden':' gidsen gevonden')+(cat!=='alle'?' in '+NAMEN[cat]:'')):INTRO[cat];
+      leeg.hidden=n>0||ruw;document.getElementById('ghTerm').textContent=q;
+    }
+    chips.forEach(function(b){b.addEventListener('click',function(){
+      cat=b.dataset.cat;chips.forEach(function(x){var on=x===b;x.classList.toggle('is-on',on);x.setAttribute('aria-pressed',on);});
+      toon();var bar=document.getElementById('gidsen');var y=bar.getBoundingClientRect().top+window.scrollY-(window.innerWidth<=768?61:73);if(window.scrollY>y)window.scrollTo({top:y,behavior:'smooth'});
+    });});
+    zoek.addEventListener('input',toon);
+    [].forEach.call(document.querySelectorAll('[data-go]'),function(a){a.addEventListener('click',function(e){e.preventDefault();var b=document.querySelector('.gh-chip[data-cat="'+a.dataset.go+'"]');if(b){b.click();var bar=document.getElementById('gidsen');window.scrollTo({top:bar.getBoundingClientRect().top+window.scrollY-(window.innerWidth<=768?61:73),behavior:'smooth'});}});});
+    document.getElementById('ghReset').addEventListener('click',function(){zoek.value='';chips[0].click();});
+    toon();
+  })();
+  </script>
+  <script>
+  (function(){
+    var NAMEN={"starten": "Starten op bol", "producten": "Producten vinden", "kosten": "Kosten en winst", "verkopen": "Meer verkopen", "adverteren": "Adverteren", "logistiek": "Logistiek en service", "tools": "Tools en reviews", "alle": "Alle gidsen"},INTRO={"starten": "Van inschrijven tot je eerste verkoop, en de valkuilen die je wilt vermijden.", "producten": "Welke producten verkopen goed, waar koop je ze in en hoe kies je een niche?", "kosten": "Commissie, btw en verzending: weet wat je per verkoop overhoudt.", "verkopen": "Het koopblok, je prijs en je kwaliteitsscore: zo verkoop je meer.", "adverteren": "Sponsored Products, ACoS en budget: zo adverteer je winstgevend op bol.", "logistiek": "Logistiek via bol of zelf verzenden, retouren en de servicenormen.", "tools": "Welke tools je echt nodig hebt, eerlijk vergeleken.", "alle": "Alle gidsen, reviews en rekentools van BolWijzer, nieuwste en belangrijkste eerst."};
+    var chips=[].slice.call(document.querySelectorAll('.gh-chip')),cards=[].slice.call(document.querySelectorAll('.gh-grid .hb-art')),
+        zoek=document.getElementById('ghZoek'),feat=document.getElementById('ghFeat'),leeg=document.getElementById('ghLeeg'),cat='alle';
+    function toon(){
+      var q=(zoek.value||'').trim().toLowerCase(),n=0,ruw=cat==='alle'&&!q;
+      cards.forEach(function(c){
+        var ok=(cat==='alle'||c.dataset.cat===cat)&&(!q||c.dataset.zoek.indexOf(q)>-1);
+        if(ruw&&c.classList.contains('is-featured'))ok=false;
+        c.hidden=!ok;if(ok)n++;
+      });
+      feat.hidden=!ruw;
+      document.getElementById('ghH').textContent=q?'Zoekresultaten':NAMEN[cat];
+      document.getElementById('ghP').textContent=q?(n+(n===1?' gids gevonden':' gidsen gevonden')+(cat!=='alle'?' in '+NAMEN[cat]:'')):INTRO[cat];
+      leeg.hidden=n>0||ruw;document.getElementById('ghTerm').textContent=q;
+    }
+    chips.forEach(function(b){b.addEventListener('click',function(){
+      cat=b.dataset.cat;chips.forEach(function(x){var on=x===b;x.classList.toggle('is-on',on);x.setAttribute('aria-pressed',on);});
+      toon();var bar=document.getElementById('gidsen');var y=bar.getBoundingClientRect().top+window.scrollY-(window.innerWidth<=768?61:73);if(window.scrollY>y)window.scrollTo({top:y,behavior:'smooth'});
+    });});
+    zoek.addEventListener('input',toon);
+    [].forEach.call(document.querySelectorAll('[data-go]'),function(a){a.addEventListener('click',function(e){e.preventDefault();var b=document.querySelector('.gh-chip[data-cat="'+a.dataset.go+'"]');if(b){b.click();var bar=document.getElementById('gidsen');window.scrollTo({top:bar.getBoundingClientRect().top+window.scrollY-(window.innerWidth<=768?61:73),behavior:'smooth'});}});});
+    document.getElementById('ghReset').addEventListener('click',function(){zoek.value='';chips[0].click();});
+    toon();
+  })();
+  </script>
   <script src="/signup.js?v=3" defer></script>
 </body>
 </html>
