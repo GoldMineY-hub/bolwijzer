@@ -29,7 +29,7 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "BolWijzer", "url": "https://bolwijzer.nl", "description": "Gratis bol.com winstcalculator en tools voor verkopers", "image": "https://bolwijzer.nl/og/home.jpg"}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "BolWijzer Winstcalculator", "url": "https://bolwijzer.nl/#calculator", "description": "Gratis bol.com winstcalculator 2026. Bereken je netto winst inclusief commissie, verzendkosten, retouren en BTW per productcategorie.", "applicationCategory": "BusinessApplication", "operatingSystem": "Web", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "image": "https://bolwijzer.nl/og/home.jpg"}</script>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Hoe bereken ik mijn winst op bol.com?", "acceptedAnswer": {"@type": "Answer", "text": "Trek van je verkoopprijs eerst de btw af (bij 21% btw deel je door 1,21). Haal daarna je inkoopprijs, de bol-commissie (percentage over de prijs incl. btw plus een vast bedrag), je verzendkosten en je retourkosten eraf. Wat overblijft is je netto winst per verkoop. Onze gratis winstcalculator doet dit automatisch."}}, {"@type": "Question", "name": "Hoe werkt de BolWijzer winstcalculator?", "acceptedAnswer": {"@type": "Answer", "text": "Vul je verkoopprijs, inkoopprijs en productcategorie in. De calculator vult een gangbaar commissietarief in binnen de bandbreedte van bol, dat je zelf kunt aanpassen, en rekent verzendkosten en retourkosten mee. Je ziet direct je netto winst, bruto marge en ROI per verkoop."}}, {"@type": "Question", "name": "Is de calculator echt gratis?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, 100% gratis. Geen account nodig, geen registratie, geen verborgen kosten. De berekening draait volledig in je browser, we slaan geen data op."}}, {"@type": "Question", "name": "Wat is een goede marge op bol.com?", "acceptedAnswer": {"@type": "Answer", "text": "Een bruto marge van minimaal 30% is een gezonde richtlijn. Na aftrek van alle kosten (commissie, verzending, retouren) wil je minimaal 15-20% netto marge overhouden om winstgevend te zijn."}}, {"@type": "Question", "name": "Hoe hoog is de bol.com commissie?", "acceptedAnswer": {"@type": "Answer", "text": "De commissie verschilt per productcategorie. Bol publiceert per categorie een bandbreedte: van 2,1% (Communicatie, Computers/Video games) tot 20,7% (Persoonlijke accessoires, Speelgoed/Spellen) van de prijs incl. btw, plus een vast bedrag van 0 tot 2,99 euro per artikel. Veel artikelen zitten rond 12,4% plus 0,85 euro. Je exacte tarief zie je in je verkoopaccount."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Hoe bereken ik mijn winst op bol.com?", "acceptedAnswer": {"@type": "Answer", "text": "Trek van je verkoopprijs eerst de btw af (bij 21% btw deel je door 1,21). Haal daarna je inkoopprijs, de bol-commissie (percentage over de prijs incl. btw plus een vast bedrag), je verzendkosten en je retourkosten eraf. Wat overblijft is je netto winst per verkoop. Onze gratis winstcalculator doet dit automatisch."}}, {"@type": "Question", "name": "Hoe werkt de BolWijzer winstcalculator?", "acceptedAnswer": {"@type": "Answer", "text": "Vul je verkoopprijs, inkoopprijs en productcategorie in. De calculator vult een gangbaar commissietarief in binnen de bandbreedte van bol, dat je zelf kunt aanpassen, en rekent verzendkosten en retourkosten mee. Je ziet direct je netto winst, bruto marge en ROI per verkoop."}}, {"@type": "Question", "name": "Is de calculator echt gratis?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, 100% gratis. Geen account nodig, geen registratie, geen verborgen kosten. De berekening draait volledig in je browser, we slaan geen data op."}}, {"@type": "Question", "name": "Wat is een goede marge op bol.com?", "acceptedAnswer": {"@type": "Answer", "text": "Een bruto marge van minimaal 30% is een gezonde richtlijn. Na aftrek van alle kosten (commissie, verzending, retouren) wil je minimaal 15-20% netto marge overhouden om winstgevend te zijn."}}, {"@type": "Question", "name": "Hoe hoog is de bol.com commissie?", "acceptedAnswer": {"@type": "Answer", "text": "De commissie verschilt per productcategorie. Bol publiceert per categorie een bandbreedte: van 2,1% (Communicatie, Computers/Video games) tot 20,7% (Persoonlijke accessoires, Speelgoed/Spellen) van de prijs incl. btw, plus een vast bedrag per artikel. Bij de meeste productgroepen is dat 0,25 euro tot 10 euro, 0,45 euro tot 20 euro en 0,95 euro daarboven, en veel artikelen hebben 12,4%. Je exacte tarief zie je in je verkoopaccount."}}]}</script>
   <link rel="stylesheet" href="style.css?v=20261220i">
 <script>if(/[?&]embed=1\b/.test(location.search))document.documentElement.classList.add("embed");</script>
   <style>
@@ -305,7 +305,7 @@
         </div>
         <div class="form-group">
           <label class="form-label" for="commVast">Vast bedrag <span style="color:var(--text-muted);font-weight:400;">per artikel, excl. btw</span></label>
-          <input class="form-input" type="number" id="commVast" placeholder="0.85" step="0.01" min="0" max="10">
+          <input class="form-input" type="number" id="commVast" placeholder="0.95" step="0.01" min="0" max="10">
         </div>
         <div class="form-group full" style="margin-top:-8px;">
           <div class="comm-hint" id="commHint">Kies een categorie. We vullen een gangbaar tarief in binnen de bandbreedte van bol. Je exacte tarief zie je in je verkoopaccount onder <em>Artikelen</em>; pas het hier aan als het afwijkt.</div>
@@ -482,23 +482,23 @@
       <div class="howto-col">
       <p style="margin-bottom:16px">Je winst per verkoop op bol.com is wat er overblijft van je verkoopprijs nadat je de btw hebt afgedragen en alle kosten hebt betaald. De formule:</p>
       <div class="info-box blue" style="margin:0 0 20px"><p style="font-size:16px;color:var(--text)"><strong>Winst</strong> = verkoopprijs excl. btw &minus; inkoopprijs &minus; bol-commissie &minus; verzendkosten &minus; retourkosten</p></div>
-      <p style="margin-bottom:8px"><strong style="color:var(--text)">Rekenvoorbeeld:</strong> je verkoopt een product voor &euro;29,95 (21% btw) in een categorie met 12,4% + &euro;0,85 commissie, je koopt het in voor &euro;8,50 en je verstuurt het als standaard pakket via Verzenden via bol.</p>
+      <p style="margin-bottom:8px"><strong style="color:var(--text)">Rekenvoorbeeld:</strong> je verkoopt een product voor &euro;29,95 (21% btw) in een categorie met 12,4% + &euro;0,95 commissie, je koopt het in voor &euro;8,50 en je verstuurt het als standaard pakket via Verzenden via bol.</p>
       <div style="border:1px solid var(--border);border-radius:var(--radius-sm);overflow:hidden;margin:0 0 20px">
         <table style="width:100%;border-collapse:collapse;font-size:15px">
           <tbody>
             <tr><td style="padding:10px 16px;border-bottom:1px solid var(--border)">Verkoopprijs (incl. btw)</td><td style="padding:10px 16px;text-align:right;border-bottom:1px solid var(--border);color:var(--text)">&euro;29,95</td></tr>
             <tr><td style="padding:10px 16px;border-bottom:1px solid var(--border)">Btw afdragen (21%)</td><td style="padding:10px 16px;text-align:right;border-bottom:1px solid var(--border);color:var(--red)">&minus; &euro;5,20</td></tr>
             <tr><td style="padding:10px 16px;border-bottom:1px solid var(--border)">Inkoopprijs</td><td style="padding:10px 16px;text-align:right;border-bottom:1px solid var(--border);color:var(--red)">&minus; &euro;8,50</td></tr>
-            <tr><td style="padding:10px 16px;border-bottom:1px solid var(--border)">Commissie (12,4% van &euro;29,95 + &euro;0,85)</td><td style="padding:10px 16px;text-align:right;border-bottom:1px solid var(--border);color:var(--red)">&minus; &euro;4,56</td></tr>
+            <tr><td style="padding:10px 16px;border-bottom:1px solid var(--border)">Commissie (12,4% van &euro;29,95 + &euro;0,95)</td><td style="padding:10px 16px;text-align:right;border-bottom:1px solid var(--border);color:var(--red)">&minus; &euro;4,66</td></tr>
             <tr><td style="padding:10px 16px;border-bottom:1px solid var(--border)">Verzendkosten (Verzenden via bol)</td><td style="padding:10px 16px;text-align:right;border-bottom:1px solid var(--border);color:var(--red)">&minus; &euro;5,07</td></tr>
             <tr><td style="padding:10px 16px;border-bottom:1px solid var(--border)">Retourkosten (10% retouren)</td><td style="padding:10px 16px;text-align:right;border-bottom:1px solid var(--border);color:var(--red)">&minus; &euro;0,51</td></tr>
-            <tr><td style="padding:12px 16px;color:var(--text);font-weight:700">Netto winst per verkoop</td><td style="padding:12px 16px;text-align:right;color:var(--green);font-weight:700">&euro;6,11</td></tr>
+            <tr><td style="padding:12px 16px;color:var(--text);font-weight:700">Netto winst per verkoop</td><td style="padding:12px 16px;text-align:right;color:var(--green);font-weight:700">&euro;6,01</td></tr>
           </tbody>
         </table>
       </div>
       </div>
       <div class="howto-col">
-      <p style="margin-bottom:16px">Van de &euro;29,95 houd je dus &euro;6,11 over: een netto marge van 24,7% op je omzet excl. btw. Dit zijn de drie fouten die je winst op papier te mooi maken:</p>
+      <p style="margin-bottom:16px">Van de &euro;29,95 houd je dus &euro;6,01 over: een netto marge van 24,3% op je omzet excl. btw. Dit zijn de drie fouten die je winst op papier te mooi maken:</p>
       <ul style="margin:0 0 16px 20px">
         <li style="margin-bottom:8px"><strong style="color:var(--text)">De btw vergeten.</strong> Je verkoopprijs op bol is inclusief btw. Die 21% (of 9%) is niet van jou. In het voorbeeld scheelt dat al &euro;5,20 per verkoop.</li>
         <li style="margin-bottom:8px"><strong style="color:var(--text)">Alleen naar het commissiepercentage kijken.</strong> Bol rekent het percentage over de prijs <em>inclusief</em> btw, plus een vast bedrag per artikel.</li>
@@ -767,9 +767,13 @@
     if(!o||!o.value)return;
     var pv=o.value.split('|');
     document.getElementById('commPct').value=pv[0];
-    document.getElementById('commVast').value=Number(pv[1]).toFixed(2);
-    document.getElementById('commHint').innerHTML='Bandbreedte van bol voor <strong>'+o.textContent+'</strong>: '+o.getAttribute('data-range')+'. Ingevuld: een gangbaar tarief. Je exacte tarief zie je in je verkoopaccount onder <em>Artikelen</em>; pas het hier aan als het afwijkt.';
+    document.getElementById('commVast').value=vastVoorPrijs(o).toFixed(2);vastHandmatig=false;
+    document.getElementById('commHint').innerHTML='Bandbreedte van bol voor <strong>'+o.textContent+'</strong>: '+o.getAttribute('data-range')+'. Ingevuld: een gangbaar tarief, met het vaste bedrag voor jouw prijsklasse (&euro;0,25 tot &euro;10, &euro;0,45 tot &euro;20, daarboven &euro;0,95). Zoek je exacte tarief op de <a href="/bol-commissie-berekenen">commissiepagina</a>. Je exacte tarief zie je in je verkoopaccount onder <em>Artikelen</em>';
   }
+  var vastHandmatig=false;
+  function vastVoorPrijs(o){var pr=parseFloat(document.getElementById('verkoopprijs').value)||0;var v=pr<10?0.25:pr<20?0.45:0.95;var r=(o.getAttribute('data-range')||'').match(/€([\d,]+)–€([\d,]+)/);if(r){var lo=parseFloat(r[1].replace(',','.')),hi=parseFloat(r[2].replace(',','.'));v=Math.min(Math.max(v,lo),hi);}return v;}
+  document.getElementById('commVast').addEventListener('input',function(e){if(e.isTrusted)vastHandmatig=true;});
+  document.getElementById('verkoopprijs').addEventListener('input',function(){var sel=document.getElementById('category'),o=sel.options[sel.selectedIndex];if(o&&o.value&&!vastHandmatig){document.getElementById('commVast').value=vastVoorPrijs(o).toFixed(2);}});
   document.getElementById('category').addEventListener('change',vulCategorie);
 
   /* ---- LIVE MEEREKENEN ---- */
@@ -784,8 +788,8 @@
   document.querySelector('.calc-inputs').addEventListener('input',function(e){if(e.isTrusted)toonVoorbeeldTag(false);},true);
   document.querySelector('.calc-inputs').addEventListener('change',function(e){if(e.isTrusted)toonVoorbeeldTag(false);},true);
   function vulVoorbeeld(stil){
-    var cs=document.getElementById('category');[].forEach.call(cs.options,function(o,i){if(o.textContent==='Speelgoed/Spellen')cs.selectedIndex=i;});vulCategorie();
-    document.getElementById('verkoopprijs').value='29.95';
+    var cs=document.getElementById('category');[].forEach.call(cs.options,function(o,i){if(o.textContent==='Speelgoed/Spellen')cs.selectedIndex=i;});
+    document.getElementById('verkoopprijs').value='29.95';vulCategorie();
     document.getElementById('inkoopprijs').value='8.50';
     document.getElementById('pakketGrootte').value='pakket';
     document.getElementById('verzendMethode').value='vvb';
