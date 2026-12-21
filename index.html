@@ -30,7 +30,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "BolWijzer", "url": "https://bolwijzer.nl", "description": "Gratis bol.com winstcalculator en tools voor verkopers", "image": "https://bolwijzer.nl/og/home.jpg"}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "BolWijzer Winstcalculator", "url": "https://bolwijzer.nl/#calculator", "description": "Gratis bol.com winstcalculator 2026. Bereken je netto winst inclusief commissie, verzendkosten, retouren en BTW per productcategorie.", "applicationCategory": "BusinessApplication", "operatingSystem": "Web", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "image": "https://bolwijzer.nl/og/home.jpg"}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Hoe bereken ik mijn winst op bol.com?", "acceptedAnswer": {"@type": "Answer", "text": "Trek van je verkoopprijs eerst de btw af (bij 21% btw deel je door 1,21). Haal daarna je inkoopprijs, de bol-commissie (percentage over de prijs incl. btw plus een vast bedrag), je verzendkosten en je retourkosten eraf. Wat overblijft is je netto winst per verkoop. Onze gratis winstcalculator doet dit automatisch."}}, {"@type": "Question", "name": "Hoe werkt de BolWijzer winstcalculator?", "acceptedAnswer": {"@type": "Answer", "text": "Vul je verkoopprijs, inkoopprijs en productcategorie in. De calculator vult een gangbaar commissietarief in binnen de bandbreedte van bol, dat je zelf kunt aanpassen, en rekent verzendkosten en retourkosten mee. Je ziet direct je netto winst, bruto marge en ROI per verkoop."}}, {"@type": "Question", "name": "Is de calculator echt gratis?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, 100% gratis. Geen account nodig, geen registratie, geen verborgen kosten. De berekening draait volledig in je browser, we slaan geen data op."}}, {"@type": "Question", "name": "Wat is een goede marge op bol.com?", "acceptedAnswer": {"@type": "Answer", "text": "Een bruto marge van minimaal 30% is een gezonde richtlijn. Na aftrek van alle kosten (commissie, verzending, retouren) wil je minimaal 20% netto marge overhouden. Tussen 10 en 20% is krap."}}, {"@type": "Question", "name": "Hoe hoog is de bol.com commissie?", "acceptedAnswer": {"@type": "Answer", "text": "De commissie verschilt per productcategorie. Bol publiceert per categorie een bandbreedte: van 2,1% (Communicatie, Computers/Video games) tot 20,7% (Persoonlijke accessoires, Speelgoed/Spellen) van de prijs incl. btw, plus een vast bedrag per artikel. Bij de meeste productgroepen is dat 0,25 euro tot 10 euro, 0,45 euro tot 20 euro en 0,95 euro daarboven, en veel artikelen hebben 12,4%. Je exacte tarief zie je in je verkoopaccount."}}]}</script>
-  <link rel="stylesheet" href="style.css?v=20261221i">
+  <link rel="stylesheet" href="style.css?v=20261221j">
 <script>if(/[?&]embed=1\b/.test(location.search))document.documentElement.classList.add("embed");</script>
   <style>
     /* EXTRA STYLES FOR REDESIGN */
@@ -345,6 +345,7 @@
 
   <!-- ============ 1. NAV ============ -->
   <nav class="nav"><div class="nav-inner"><a href="/" class="logo"><span class="logo-bol">Bol</span><span class="logo-wijzer">Wijzer</span><span class="logo-dot">.</span></a><ul class="nav-links" id="navLinks" onclick="if(event.target.closest('a')){this.classList.remove('mobile-open');document.getElementById('navBtn').setAttribute('aria-expanded','false')}"><li><a href="/#calculator" class="active" aria-current="page">Winstcalculator</a></li><li><a href="/bol-commissie-berekenen">Commissie berekenen</a></li><li><a href="/koopblok-check">Koopblok Check</a></li><li><a href="/artikelen/">Gidsen</a></li><li><a href="/#faq">FAQ</a></li><li class="nav-cta-mobile"><a href="/#productcheck">Gratis Productcheck</a></li></ul><a href="/#productcheck" class="nav-cta">Gratis Productcheck</a><button class="nav-mobile-btn" id="navBtn" aria-label="Menu" aria-controls="navLinks" aria-expanded="false" onclick="var o=document.getElementById('navLinks').classList.toggle('mobile-open');this.setAttribute('aria-expanded',o)">&#9776;</button></div></nav>
+  <main id="inhoud">
 
   <!-- ============ 2. HERO + CALCULATOR (boven de vouw) ============ -->
   <section class="hero-calc" id="calculator">
@@ -440,7 +441,7 @@
         </div>
         <div class="form-group">
           <label class="form-label">Pakketgrootte</label>
-          <select class="form-select" id="pakketGrootte">
+          <select class="form-select" id="pakketGrootte" aria-label="Pakketgrootte">
             <option value="brievenbus">Brievenbuspakket (max 38x26,5x3,2 cm)</option>
             <option value="pakket" selected>Standaard pakket tot 10 kg</option>
             <option value="groot">Groot pakket tot 23 kg</option>
@@ -448,7 +449,7 @@
         </div>
         <div class="form-group">
           <label class="form-label">Verzendmethode</label>
-          <select class="form-select" id="verzendMethode" onchange="shippingMethod=this.value;updateVerzendInfo();">
+          <select class="form-select" aria-label="Verzendmethode" id="verzendMethode" onchange="shippingMethod=this.value;updateVerzendInfo();">
             <option value="vvb">Verzenden via Bol (VVB)</option>
             <option value="postnl">Eigen: PostNL</option>
             <option value="dhl">Eigen: DHL eCommerce</option>
@@ -468,7 +469,7 @@
         <div class="form-group">
           <label class="form-label">Verwacht retourpercentage</label>
           <div class="slider-row">
-            <input class="slider" type="range" id="retourSlider" min="0" max="40" value="10" oninput="document.getElementById('retourVal').textContent=this.value+'%'">
+            <input class="slider" type="range" aria-label="Verwacht retourpercentage" id="retourSlider" min="0" max="40" value="10" oninput="document.getElementById('retourVal').textContent=this.value+'%'">
             <span class="slider-val" id="retourVal">10%</span>
           </div>
         </div>
@@ -538,14 +539,14 @@
             <div>
               <div style="font-size:13px;color:var(--text-muted);margin-bottom:6px;">Retourpercentage wijzigen</div>
               <div class="slider-row">
-                <input class="slider" type="range" id="waRetour" min="0" max="40" value="10" oninput="updateWatAls()">
+                <input class="slider" type="range" aria-label="Retourpercentage wijzigen" id="waRetour" min="0" max="40" value="10" oninput="updateWatAls()">
                 <span class="slider-val" id="waRetourVal">10%</span>
               </div>
             </div>
             <div>
               <div style="font-size:13px;color:var(--text-muted);margin-bottom:6px;">Verkoopprijs wijzigen</div>
               <div class="slider-row">
-                <input class="slider" type="range" id="waPrijs" min="-30" max="30" value="0" oninput="updateWatAls()">
+                <input class="slider" type="range" aria-label="Verkoopprijs wijzigen" id="waPrijs" min="-30" max="30" value="0" oninput="updateWatAls()">
                 <span class="slider-val" id="waPrijsVal">+0%</span>
               </div>
             </div>
@@ -803,15 +804,17 @@
   <!-- ============ 10. NEWSLETTER ============ -->
 
   <!-- ============ 11. FOOTER ============ -->
+  </main>
+
   <div class="footer-wrap">
     <footer class="footer">
       <div class="footer-brand">
         <div class="logo"><span class="logo-bol">Bol</span><span class="logo-wijzer">Wijzer</span><span class="logo-dot">.</span></div>
         <p>De gratis toolkit en kennisbank voor slimme bol.com verkopers in Nederland en België.</p>
       </div>
-      <div class="footer-col"><h4>Tools</h4><a href="/#calculator">Winstcalculator</a><a href="/bol-commissie-berekenen">Commissie berekenen</a><a href="/koopblok-check">Koopblok Check</a><a href="/artikelen/bol-tools">Bol.com tools</a></div>
-      <div class="footer-col"><h4>Reviews</h4><a href="/artikelen/boloo-review">Zoloo (Boloo) Review</a><a href="/artikelen/boloo-vs-rylee">Zoloo vs Rylee</a></div>
-      <div class="footer-col"><h4>Gidsen</h4><a href="/artikelen/verkopen-op-bol-com">Starten op bol.com</a><a href="/artikelen/koopblok-winnen">Koopblok winnen</a><a href="/artikelen/waarom-verkopers-stoppen">Waarom verkopers stoppen</a><a href="/artikelen/">Alle gidsen</a></div>
+      <div class="footer-col"><h3>Tools</h3><a href="/#calculator">Winstcalculator</a><a href="/bol-commissie-berekenen">Commissie berekenen</a><a href="/koopblok-check">Koopblok Check</a><a href="/artikelen/bol-tools">Bol.com tools</a></div>
+      <div class="footer-col"><h3>Reviews</h3><a href="/artikelen/boloo-review">Zoloo (Boloo) Review</a><a href="/artikelen/boloo-vs-rylee">Zoloo vs Rylee</a></div>
+      <div class="footer-col"><h3>Gidsen</h3><a href="/artikelen/verkopen-op-bol-com">Starten op bol.com</a><a href="/artikelen/koopblok-winnen">Koopblok winnen</a><a href="/artikelen/waarom-verkopers-stoppen">Waarom verkopers stoppen</a><a href="/artikelen/">Alle gidsen</a></div>
     </footer>
     <div class="footer-bottom">BolWijzer.nl is niet gelieerd aan bol.com. Alle product- en merknamen zijn eigendom van hun respectievelijke eigenaren. Sommige links op deze site zijn partnerlinks. &copy; 2026 BolWijzer.nl &middot; <a href="/privacy" style="color:inherit;text-decoration:underline">Privacy</a></div>
   </div>

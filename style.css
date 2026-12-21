@@ -313,7 +313,7 @@ a { color: inherit; text-decoration: none; }
   display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr; gap: 40px;
 }
 .footer-brand p { font-size: 13px; color: var(--text-muted); line-height: 1.7; margin-top: 12px; max-width: 240px; }
-.footer-col h4 {
+.footer-col h3, .footer-col h4 {
   font-size: 13px; font-weight: 600; color: var(--text-dim);
   text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 16px;
 }
@@ -943,3 +943,10 @@ a.gh-topic:hover{background:#F3F6FF;color:var(--blue)}
 .gh-kicker{display:block;font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);margin-bottom:8px}
 @media (max-width:1000px){.gh-all .gh-grid{grid-template-columns:1fr 1fr}}
 @media (max-width:620px){.gh-all .gh-grid{grid-template-columns:1fr}}
+
+/* ===== Contrast (toegankelijkheid) ===== */
+:root{--green:#047857}
+.pc-kicker,.gh-feat-kicker{color:#C2410C}
+.pc-preview .pc-empty td{color:#5B6574}
+.tag-tips{color:#6D28D9}
+.footer-col h3{margin:0 0 14px}

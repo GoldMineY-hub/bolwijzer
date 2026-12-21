@@ -29,7 +29,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Bol.com commissie calculator", "url": "https://bolwijzer.nl/bol-commissie-berekenen", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "inLanguage": "nl", "image": "https://bolwijzer.nl/og/commissie.jpg"}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Hoe bereken ik de commissie van bol.com?", "acceptedAnswer": {"@type": "Answer", "text": "Neem je verkoopprijs inclusief btw, vermenigvuldig die met het commissiepercentage van je categorie en tel daar het vaste bedrag per artikel bij op. Beide bedragen zijn exclusief btw. Voorbeeld van bol zelf: een pastamachine van 206,50 euro met 12,4% en 0,95 euro vast kost 26,55 euro commissie."}}, {"@type": "Question", "name": "Over welke prijs rekent bol de commissie?", "acceptedAnswer": {"@type": "Answer", "text": "Over de verkoopprijs inclusief btw. Het vaste bedrag hangt af van het soort artikel en de verkoopprijs inclusief btw."}}, {"@type": "Question", "name": "Betaal ik btw over de bol.com commissie?", "acceptedAnswer": {"@type": "Answer", "text": "Is je bedrijf in Nederland gevestigd, dan rekent bol 21% btw over de commissie. Die btw kun je als btw-plichtige ondernemer terugvragen. Zit je bedrijf in een ander EU-land, zoals België, dan rekent bol geen btw als je je btw-nummer doorgeeft; je verlegt de btw dan zelf."}}, {"@type": "Question", "name": "Krijg ik de commissie terug bij een retour?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Stuurt een klant een artikel terug, dan corrigeert bol de eerder berekende commissie op je verkoopfactuur."}}, {"@type": "Question", "name": "Hoe hoog is de commissie voor speelgoed op bol.com?", "acceptedAnswer": {"@type": "Answer", "text": "Bol geeft voor Speelgoed/Spellen een bandbreedte van 4,1% tot 20,7% van de verkoopprijs incl. btw, plus 0,20 tot 2,99 euro per artikel. Het exacte tarief hangt af van de productgroep en de verkoopprijs; dat zie je per artikel in je verkoopaccount."}}, {"@type": "Question", "name": "Hoe hoog is de vaste commissie van bol.com?", "acceptedAnswer": {"@type": "Answer", "text": "Bij de meeste productgroepen is het vaste bedrag 0,25 euro tot 10 euro verkoopprijs, 0,45 euro van 10 tot 20 euro en 0,95 euro vanaf 20 euro, exclusief btw. Een deel van de productgroepen wijkt af, met bedragen van 0,05 tot 3,09 euro."}}, {"@type": "Question", "name": "Waar vind ik het exacte commissietarief voor mijn product?", "acceptedAnswer": {"@type": "Answer", "text": "In je verkoopaccount onder Artikelen: vul het artikel en je verkoopprijs in en je ziet het exacte bedrag. Bol publiceert daarnaast een Excel-overzicht met de tarieven per productgroep en prijsklasse. Met de zoekfunctie in onze rekentool zoek je daarin direct je productgroep op."}}]}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bolwijzer.nl/"}, {"@type": "ListItem", "position": 2, "name": "Commissie berekenen", "item": "https://bolwijzer.nl/bol-commissie-berekenen"}]}</script>
-  <link rel="stylesheet" href="/style.css?v=20261221i">
+  <link rel="stylesheet" href="/style.css?v=20261221j">
   <style>
 .pg-zoek{position:relative;margin:0 0 18px}
 .pg-status{font-size:13px;color:var(--text-muted);margin-top:6px;line-height:1.5}
@@ -46,6 +46,7 @@
 </head>
 <body>
   <nav class="nav"><div class="nav-inner"><a href="/" class="logo"><span class="logo-bol">Bol</span><span class="logo-wijzer">Wijzer</span><span class="logo-dot">.</span></a><ul class="nav-links" id="navLinks" onclick="if(event.target.closest('a')){this.classList.remove('mobile-open');document.getElementById('navBtn').setAttribute('aria-expanded','false')}"><li><a href="/#calculator">Winstcalculator</a></li><li><a href="/bol-commissie-berekenen" class="active" aria-current="page">Commissie berekenen</a></li><li><a href="/koopblok-check">Koopblok Check</a></li><li><a href="/artikelen/">Gidsen</a></li><li><a href="/#faq">FAQ</a></li><li class="nav-cta-mobile"><a href="/#productcheck">Gratis Productcheck</a></li></ul><a href="/#productcheck" class="nav-cta">Gratis Productcheck</a><button class="nav-mobile-btn" id="navBtn" aria-label="Menu" aria-controls="navLinks" aria-expanded="false" onclick="var o=document.getElementById('navLinks').classList.toggle('mobile-open');this.setAttribute('aria-expanded',o)">&#9776;</button></div></nav>
+  <main id="inhoud">
 
   <header class="page-hero">
     <div class="page-hero-inner">
@@ -228,15 +229,17 @@
   </script>
 
   <section class="newsletter" id="productcheck"><div class="newsletter-card" data-bw-signup></div></section>
+  </main>
+
   <div class="footer-wrap">
     <footer class="footer">
       <div class="footer-brand">
         <div class="logo"><span class="logo-bol">Bol</span><span class="logo-wijzer">Wijzer</span><span class="logo-dot">.</span></div>
         <p>De gratis toolkit en kennisbank voor slimme bol.com verkopers in Nederland en België.</p>
       </div>
-      <div class="footer-col"><h4>Tools</h4><a href="/#calculator">Winstcalculator</a><a href="/bol-commissie-berekenen">Commissie berekenen</a><a href="/koopblok-check">Koopblok Check</a><a href="/artikelen/bol-tools">Bol.com tools</a></div>
-      <div class="footer-col"><h4>Reviews</h4><a href="/artikelen/boloo-review">Zoloo (Boloo) Review</a><a href="/artikelen/boloo-vs-rylee">Zoloo vs Rylee</a></div>
-      <div class="footer-col"><h4>Gidsen</h4><a href="/artikelen/verkopen-op-bol-com">Starten op bol.com</a><a href="/artikelen/koopblok-winnen">Koopblok winnen</a><a href="/artikelen/waarom-verkopers-stoppen">Waarom verkopers stoppen</a><a href="/artikelen/">Alle gidsen</a></div>
+      <div class="footer-col"><h3>Tools</h3><a href="/#calculator">Winstcalculator</a><a href="/bol-commissie-berekenen">Commissie berekenen</a><a href="/koopblok-check">Koopblok Check</a><a href="/artikelen/bol-tools">Bol.com tools</a></div>
+      <div class="footer-col"><h3>Reviews</h3><a href="/artikelen/boloo-review">Zoloo (Boloo) Review</a><a href="/artikelen/boloo-vs-rylee">Zoloo vs Rylee</a></div>
+      <div class="footer-col"><h3>Gidsen</h3><a href="/artikelen/verkopen-op-bol-com">Starten op bol.com</a><a href="/artikelen/koopblok-winnen">Koopblok winnen</a><a href="/artikelen/waarom-verkopers-stoppen">Waarom verkopers stoppen</a><a href="/artikelen/">Alle gidsen</a></div>
     </footer>
     <div class="footer-bottom">BolWijzer.nl is niet gelieerd aan bol.com. Alle product- en merknamen zijn eigendom van hun respectievelijke eigenaren. Sommige links op deze site zijn partnerlinks. &copy; 2026 BolWijzer.nl &middot; <a href="/privacy" style="color:inherit;text-decoration:underline">Privacy</a></div>
   </div>

@@ -29,7 +29,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "BolWijzer Koopblok Check", "url": "https://bolwijzer.nl/koopblok-check", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "description": "Vergelijk je prijs, levertijd en kwaliteitsscore met de koopblok-houder en check of je marge een lagere prijs toelaat.", "dateModified": "2026-12-21", "inLanguage": "nl", "image": "https://bolwijzer.nl/og/koopblok-check.jpg"}</script>
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bolwijzer.nl/"}, {"@type": "ListItem", "position": 2, "name": "Koopblok Check", "item": "https://bolwijzer.nl/koopblok-check"}]}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is de Koopblok Check gratis?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Je hebt geen account nodig en er wordt niets opgeslagen: alles rekent in je eigen browser."}}, {"@type": "Question", "name": "Waar vind ik de prijs van de koopblok-houder?", "acceptedAnswer": {"@type": "Answer", "text": "Ga in je verkoopaccount naar Artikelen, Mijn aanbod, klik op Bekijk artikel en open Aanbieders. Daar zie je wie het koopblok heeft en voor welke prijs. Je kunt ook de productpagina op bol.com bekijken: de verkoper bij de knop In winkelwagen heeft het koopblok."}}, {"@type": "Question", "name": "Waarom heeft een duurdere verkoper het koopblok?", "acceptedAnswer": {"@type": "Answer", "text": "Bol kijkt niet alleen naar de prijs, maar naar het hele aanbod: bestelbaarheid, conditie, prijs inclusief verzending en btw, levering en kwaliteitsscore. Een duurdere verkoper die sneller levert of een betere kwaliteitsscore heeft, kan dus winnen."}}, {"@type": "Question", "name": "Moet ik goedkoper zijn dan de koopblok-houder?", "acceptedAnswer": {"@type": "Answer", "text": "Niet per se. Een prijsverschil van €0,01 telt volgens bol niet mee. Zakken heeft alleen zin als je marge het toelaat. Vul in de check ook je inkoopprijs en kosten in: dan zie je wat je overhoudt als je de koopblokprijs volgt."}}, {"@type": "Question", "name": "Hoe snel zie ik of ik het koopblok heb na een wijziging?", "acceptedAnswer": {"@type": "Answer", "text": "Bol werkt het koopblok meestal binnen twintig minuten bij, en uiterlijk binnen een uur."}}, {"@type": "Question", "name": "Telt de €2,99 bij Logistiek via bol mee voor het koopblok?", "acceptedAnswer": {"@type": "Answer", "text": "Nee. De €2,99 die klanten bij Logistiek via bol onder de €25 betalen, neemt bol niet mee in de prijsvergelijking voor het koopblok."}}, {"@type": "Question", "name": "Tellen reviews mee voor het koopblok?", "acceptedAnswer": {"@type": "Answer", "text": "Niet voor je kwaliteitsscore: bol zegt dat beoordelingen daarin niet meetellen. Productreviews horen bij het artikel en worden gedeeld door alle verkopers van dat artikel."}}, {"@type": "Question", "name": "Wat is een goede kwaliteitsscore voor het koopblok?", "acceptedAnswer": {"@type": "Answer", "text": "Het minimum is 65. Vanaf 70 krijg je extra voordelen, en vanaf 75 strike-bescherming bij eigen verzending. Bol rekent de score elke woensdag opnieuw uit over de bestellingen van de afgelopen 22 weken."}}]}</script>
-  <link rel="stylesheet" href="/style.css?v=20261221i">
+  <link rel="stylesheet" href="/style.css?v=20261221j">
     <style>
     .internal-cta { margin-top: 24px; padding: 16px 20px; background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-sm); display: flex; align-items: center; gap: 14px; }
     .internal-cta-btn { padding: 9px 18px; background: var(--blue-glow); border: 1px solid rgba(0,82,255,0.25); color: var(--blue-soft); border-radius: 8px; font-size: 14px; font-weight: 600; text-decoration: none; white-space: nowrap; }
@@ -54,6 +54,7 @@
 </head>
 <body>
   <nav class="nav"><div class="nav-inner"><a href="/" class="logo"><span class="logo-bol">Bol</span><span class="logo-wijzer">Wijzer</span><span class="logo-dot">.</span></a><ul class="nav-links" id="navLinks" onclick="if(event.target.closest('a')){this.classList.remove('mobile-open');document.getElementById('navBtn').setAttribute('aria-expanded','false')}"><li><a href="/#calculator">Winstcalculator</a></li><li><a href="/bol-commissie-berekenen">Commissie berekenen</a></li><li><a href="/koopblok-check" class="active" aria-current="page">Koopblok Check</a></li><li><a href="/artikelen/">Gidsen</a></li><li><a href="/#faq">FAQ</a></li><li class="nav-cta-mobile"><a href="/#productcheck">Gratis Productcheck</a></li></ul><a href="/#productcheck" class="nav-cta">Gratis Productcheck</a><button class="nav-mobile-btn" id="navBtn" aria-label="Menu" aria-controls="navLinks" aria-expanded="false" onclick="var o=document.getElementById('navLinks').classList.toggle('mobile-open');this.setAttribute('aria-expanded',o)">&#9776;</button></div></nav>
+  <main id="inhoud">
 
   <header class="page-hero">
     <div class="page-hero-inner">
@@ -344,15 +345,17 @@
   </script>
 
   <section class="newsletter" id="productcheck"><div class="newsletter-card" data-bw-signup></div></section>
+  </main>
+
   <div class="footer-wrap">
     <footer class="footer">
       <div class="footer-brand">
         <div class="logo"><span class="logo-bol">Bol</span><span class="logo-wijzer">Wijzer</span><span class="logo-dot">.</span></div>
         <p>De gratis toolkit en kennisbank voor slimme bol.com verkopers in Nederland en België.</p>
       </div>
-      <div class="footer-col"><h4>Tools</h4><a href="/#calculator">Winstcalculator</a><a href="/bol-commissie-berekenen">Commissie berekenen</a><a href="/koopblok-check">Koopblok Check</a><a href="/artikelen/bol-tools">Bol.com tools</a></div>
-      <div class="footer-col"><h4>Reviews</h4><a href="/artikelen/boloo-review">Zoloo (Boloo) Review</a><a href="/artikelen/boloo-vs-rylee">Zoloo vs Rylee</a></div>
-      <div class="footer-col"><h4>Gidsen</h4><a href="/artikelen/verkopen-op-bol-com">Starten op bol.com</a><a href="/artikelen/koopblok-winnen">Koopblok winnen</a><a href="/artikelen/waarom-verkopers-stoppen">Waarom verkopers stoppen</a><a href="/artikelen/">Alle gidsen</a></div>
+      <div class="footer-col"><h3>Tools</h3><a href="/#calculator">Winstcalculator</a><a href="/bol-commissie-berekenen">Commissie berekenen</a><a href="/koopblok-check">Koopblok Check</a><a href="/artikelen/bol-tools">Bol.com tools</a></div>
+      <div class="footer-col"><h3>Reviews</h3><a href="/artikelen/boloo-review">Zoloo (Boloo) Review</a><a href="/artikelen/boloo-vs-rylee">Zoloo vs Rylee</a></div>
+      <div class="footer-col"><h3>Gidsen</h3><a href="/artikelen/verkopen-op-bol-com">Starten op bol.com</a><a href="/artikelen/koopblok-winnen">Koopblok winnen</a><a href="/artikelen/waarom-verkopers-stoppen">Waarom verkopers stoppen</a><a href="/artikelen/">Alle gidsen</a></div>
     </footer>
     <div class="footer-bottom">BolWijzer.nl is niet gelieerd aan bol.com. Alle product- en merknamen zijn eigendom van hun respectievelijke eigenaren. Sommige links op deze site zijn partnerlinks. &copy; 2026 BolWijzer.nl &middot; <a href="/privacy" style="color:inherit;text-decoration:underline">Privacy</a></div>
   </div>
