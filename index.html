@@ -30,7 +30,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "BolWijzer", "url": "https://bolwijzer.nl", "description": "Gratis bol.com winstcalculator en tools voor verkopers", "image": "https://bolwijzer.nl/og/home.jpg"}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "BolWijzer Winstcalculator", "url": "https://bolwijzer.nl/#calculator", "description": "Gratis bol.com winstcalculator 2026. Bereken je netto winst inclusief commissie, verzendkosten, retouren en BTW per productcategorie.", "applicationCategory": "BusinessApplication", "operatingSystem": "Web", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "image": "https://bolwijzer.nl/og/home.jpg"}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Hoe bereken ik mijn winst op bol.com?", "acceptedAnswer": {"@type": "Answer", "text": "Trek van je verkoopprijs eerst de btw af (bij 21% btw deel je door 1,21). Haal daarna je inkoopprijs, de bol-commissie (percentage over de prijs incl. btw plus een vast bedrag), je verzendkosten en je retourkosten eraf. Wat overblijft is je netto winst per verkoop. Onze gratis winstcalculator doet dit automatisch."}}, {"@type": "Question", "name": "Hoe werkt de BolWijzer winstcalculator?", "acceptedAnswer": {"@type": "Answer", "text": "Vul je verkoopprijs, inkoopprijs en productcategorie in. De calculator vult een gangbaar commissietarief in binnen de bandbreedte van bol, dat je zelf kunt aanpassen, en rekent verzendkosten en retourkosten mee. Je ziet direct je netto winst, bruto marge en ROI per verkoop."}}, {"@type": "Question", "name": "Is de calculator echt gratis?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, 100% gratis. Geen account nodig, geen registratie, geen verborgen kosten. De berekening draait volledig in je browser, we slaan geen data op."}}, {"@type": "Question", "name": "Wat is een goede marge op bol.com?", "acceptedAnswer": {"@type": "Answer", "text": "Een bruto marge van minimaal 30% is een gezonde richtlijn. Na aftrek van alle kosten (commissie, verzending, retouren) wil je minimaal 15-20% netto marge overhouden om winstgevend te zijn."}}, {"@type": "Question", "name": "Hoe hoog is de bol.com commissie?", "acceptedAnswer": {"@type": "Answer", "text": "De commissie verschilt per productcategorie. Bol publiceert per categorie een bandbreedte: van 2,1% (Communicatie, Computers/Video games) tot 20,7% (Persoonlijke accessoires, Speelgoed/Spellen) van de prijs incl. btw, plus een vast bedrag per artikel. Bij de meeste productgroepen is dat 0,25 euro tot 10 euro, 0,45 euro tot 20 euro en 0,95 euro daarboven, en veel artikelen hebben 12,4%. Je exacte tarief zie je in je verkoopaccount."}}]}</script>
-  <link rel="stylesheet" href="style.css?v=20261221c">
+  <link rel="stylesheet" href="style.css?v=20261221d">
 <script>if(/[?&]embed=1\b/.test(location.search))document.documentElement.classList.add("embed");</script>
   <style>
     /* EXTRA STYLES FOR REDESIGN */
@@ -526,41 +526,8 @@
     <p style="text-align:center;margin-top:22px"><a class="hero2-btn" href="#rekenen">Naar de calculator &uarr;</a></p>
   </section>
 
-  <section class="section" id="winst-berekenen">
-    <div class="section-header"><h2>Zo bereken je je winst op bol.com</h2></div>
-    <div class="howto-grid" style="color:var(--text-dim);font-size:16px;line-height:1.75">
-      <div class="howto-col">
-      <p style="margin-bottom:16px">Je winst per verkoop is wat er overblijft van je verkoopprijs nadat je de btw hebt afgedragen en alle kosten hebt betaald. De calculator rekent zo:</p>
-      <div class="info-box blue" style="margin:0 0 20px"><p style="font-size:16px;color:var(--text)"><strong>Winst</strong> = verkoopprijs excl. btw &minus; inkoopprijs &minus; bol-commissie &minus; verzendkosten &minus; retourkosten</p></div>
-      <p style="margin-bottom:8px"><strong style="color:var(--text)">Rekenvoorbeeld:</strong> je verkoopt speelgoed voor &euro;29,95 (21% btw), met 12,4% + &euro;0,95 commissie. Je koopt het in voor &euro;8,50 en verstuurt het als standaard pakket via Verzenden via bol. Er komt 10% retour.</p>
-      <div style="border:1px solid var(--border);border-radius:var(--radius-sm);overflow:hidden;margin:0 0 20px">
-        <table style="width:100%;border-collapse:collapse;font-size:15px">
-          <tbody>
-            <tr><td style="padding:10px 16px;border-bottom:1px solid var(--border)">Verkoopprijs (incl. btw)</td><td style="padding:10px 16px;text-align:right;border-bottom:1px solid var(--border);color:var(--text)">&euro;29,95</td></tr>
-            <tr><td style="padding:10px 16px;border-bottom:1px solid var(--border)">Btw afdragen (21%)</td><td style="padding:10px 16px;text-align:right;border-bottom:1px solid var(--border);color:var(--red)">&minus; &euro;5,20</td></tr>
-            <tr><td style="padding:10px 16px;border-bottom:1px solid var(--border)">Inkoopprijs</td><td style="padding:10px 16px;text-align:right;border-bottom:1px solid var(--border);color:var(--red)">&minus; &euro;8,50</td></tr>
-            <tr><td style="padding:10px 16px;border-bottom:1px solid var(--border)">Commissie (12,4% van &euro;29,95 + &euro;0,95)</td><td style="padding:10px 16px;text-align:right;border-bottom:1px solid var(--border);color:var(--red)">&minus; &euro;4,66</td></tr>
-            <tr><td style="padding:10px 16px;border-bottom:1px solid var(--border)">Verzendkosten (Verzenden via bol)</td><td style="padding:10px 16px;text-align:right;border-bottom:1px solid var(--border);color:var(--red)">&minus; &euro;5,07</td></tr>
-            <tr><td style="padding:10px 16px;border-bottom:1px solid var(--border)">Retourkosten (10% retouren)</td><td style="padding:10px 16px;text-align:right;border-bottom:1px solid var(--border);color:var(--red)">&minus; &euro;0,51</td></tr>
-            <tr><td style="padding:12px 16px;color:var(--text);font-weight:700">Netto winst per verkoop</td><td style="padding:12px 16px;text-align:right;color:var(--green);font-weight:700">&euro;6,01</td></tr>
-          </tbody>
-        </table>
-      </div>
-      </div>
-      <div class="howto-col">
-      <p style="margin-bottom:16px">Van de &euro;29,95 houd je dus &euro;6,01 over: een netto marge van 24,3%. Dit zijn de drie fouten die je winst op papier te mooi maken:</p>
-      <ul class="check-list" style="margin:0 0 16px">
-        <li><strong style="color:var(--text)">De btw vergeten.</strong> Je verkoopprijs op bol is inclusief btw. Die 21% (of 9%) is niet van jou. In het voorbeeld scheelt dat al &euro;5,20 per verkoop.</li>
-        <li><strong style="color:var(--text)">Alleen naar het commissiepercentage kijken.</strong> Bol rekent het percentage over de prijs <em>inclusief</em> btw, plus een vast bedrag per artikel.</li>
-        <li><strong style="color:var(--text)">Verzending en retouren niet meetellen.</strong> De klant betaalt geen verzendkosten op bol, dus die zitten in jouw prijs. En bij een retour ben je de verzending kwijt.</li>
-      </ul>
-      <p>Wil je weten bij welke prijs je nog het koopblok kunt winnen zonder verlies? Gebruik de <a href="/koopblok-check" style="color:var(--blue-soft);text-decoration:underline">Koopblok Check</a>.</p>
-      </div>
-    </div>
-  </section>
-
   <!-- ============ 3. PRODUCTCHECK: DIT KRIJG JE ============ -->
-  <section class="section band" id="productcheck">
+  <section class="section" id="productcheck">
     <div class="pc-wrap">
       <div class="pc-info">
         <span class="pc-kicker">Gratis download &middot; Google Sheets en Excel</span>
@@ -590,7 +557,7 @@
   </section>
 
   <!-- ============ 5. MEER TOOLS (TABS) ============ -->
-  <section class="section" id="tools">
+  <section class="section band" id="tools">
     <div class="section-header"><h2>Meer gratis tools</h2></div>
     <div class="tool-cards">
       <a class="tool-card" href="/bol-commissie-berekenen">
@@ -609,7 +576,7 @@
   </section>
 
   <!-- ============ 7. ARTIKELEN ============ -->
-  <section class="section band" id="artikelen">
+  <section class="section" id="artikelen">
     <div class="section-header"><h2>Gidsen &amp; Reviews</h2><a href="/artikelen/">Alle gidsen &#8594;</a></div>
     <div class="articles-grid">
       <a class="article-card" href="artikelen/verkopen-op-bol-com">
@@ -634,7 +601,7 @@
   </section>
 
   <!-- ============ 5. WIE ZIT ERACHTER ============ -->
-  <section class="section">
+  <section class="section band">
     <div class="about">
       <div class="about-avatar" aria-hidden="true">R</div>
       <div>
