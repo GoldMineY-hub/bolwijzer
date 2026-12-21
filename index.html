@@ -29,7 +29,7 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "BolWijzer", "url": "https://bolwijzer.nl", "description": "Gratis bol.com winstcalculator en tools voor verkopers", "image": "https://bolwijzer.nl/og/home.jpg"}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "BolWijzer Winstcalculator", "url": "https://bolwijzer.nl/#calculator", "description": "Gratis bol.com winstcalculator 2026. Bereken je netto winst inclusief commissie, verzendkosten, retouren en BTW per productcategorie.", "applicationCategory": "BusinessApplication", "operatingSystem": "Web", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "image": "https://bolwijzer.nl/og/home.jpg"}</script>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Hoe bereken ik mijn winst op bol.com?", "acceptedAnswer": {"@type": "Answer", "text": "Trek van je verkoopprijs eerst de btw af (bij 21% btw deel je door 1,21). Haal daarna je inkoopprijs, de bol-commissie (percentage over de prijs incl. btw plus een vast bedrag), je verzendkosten en je retourkosten eraf. Wat overblijft is je netto winst per verkoop. Onze gratis winstcalculator doet dit automatisch."}}, {"@type": "Question", "name": "Hoe werkt de BolWijzer winstcalculator?", "acceptedAnswer": {"@type": "Answer", "text": "Vul je verkoopprijs, inkoopprijs en productcategorie in. De calculator vult een gangbaar commissietarief in binnen de bandbreedte van bol, dat je zelf kunt aanpassen, en rekent verzendkosten en retourkosten mee. Je ziet direct je netto winst, bruto marge en ROI per verkoop."}}, {"@type": "Question", "name": "Is de calculator echt gratis?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, 100% gratis. Geen account nodig, geen registratie, geen verborgen kosten. De berekening draait volledig in je browser, we slaan geen data op."}}, {"@type": "Question", "name": "Wat is een goede marge op bol.com?", "acceptedAnswer": {"@type": "Answer", "text": "Een bruto marge van minimaal 30% is een gezonde richtlijn. Na aftrek van alle kosten (commissie, verzending, retouren) wil je minimaal 15-20% netto marge overhouden om winstgevend te zijn."}}, {"@type": "Question", "name": "Hoe hoog is de bol.com commissie?", "acceptedAnswer": {"@type": "Answer", "text": "De commissie verschilt per productcategorie. Bol publiceert per categorie een bandbreedte: van 2,1% (Communicatie, Computers/Video games) tot 20,7% (Persoonlijke accessoires, Speelgoed/Spellen) van de prijs incl. btw, plus een vast bedrag per artikel. Bij de meeste productgroepen is dat 0,25 euro tot 10 euro, 0,45 euro tot 20 euro en 0,95 euro daarboven, en veel artikelen hebben 12,4%. Je exacte tarief zie je in je verkoopaccount."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Hoe bereken ik mijn winst op bol.com?", "acceptedAnswer": {"@type": "Answer", "text": "Trek van je verkoopprijs eerst de btw af (bij 21% btw deel je door 1,21). Haal daarna je inkoopprijs, de bol-commissie (percentage over de prijs incl. btw plus een vast bedrag), je verzendkosten en je retourkosten eraf. Wat overblijft is je netto winst per verkoop. Onze gratis winstcalculator doet dit automatisch."}}, {"@type": "Question", "name": "Hoe werkt de BolWijzer winstcalculator?", "acceptedAnswer": {"@type": "Answer", "text": "Vul je verkoopprijs, inkoopprijs en productcategorie in. De calculator vult een gangbaar commissietarief in binnen de bandbreedte van bol, dat je zelf kunt aanpassen, en rekent verzendkosten en retourkosten mee. Je ziet direct je netto winst, bruto marge en ROI per verkoop."}}, {"@type": "Question", "name": "Is de calculator echt gratis?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, 100% gratis. Geen account nodig, geen registratie, geen verborgen kosten. De berekening draait volledig in je browser, we slaan geen data op."}}, {"@type": "Question", "name": "Wat is een goede marge op bol.com?", "acceptedAnswer": {"@type": "Answer", "text": "Een bruto marge van minimaal 30% is een gezonde richtlijn. Na aftrek van alle kosten (commissie, verzending, retouren) wil je minimaal 20% netto marge overhouden. Tussen 10 en 20% is krap."}}, {"@type": "Question", "name": "Hoe hoog is de bol.com commissie?", "acceptedAnswer": {"@type": "Answer", "text": "De commissie verschilt per productcategorie. Bol publiceert per categorie een bandbreedte: van 2,1% (Communicatie, Computers/Video games) tot 20,7% (Persoonlijke accessoires, Speelgoed/Spellen) van de prijs incl. btw, plus een vast bedrag per artikel. Bij de meeste productgroepen is dat 0,25 euro tot 10 euro, 0,45 euro tot 20 euro en 0,95 euro daarboven, en veel artikelen hebben 12,4%. Je exacte tarief zie je in je verkoopaccount."}}]}</script>
   <link rel="stylesheet" href="style.css?v=20261221d">
 <script>if(/[?&]embed=1\b/.test(location.search))document.documentElement.classList.add("embed");</script>
   <style>
@@ -255,6 +255,104 @@
     .embed-share button:hover { background: rgba(91,138,255,.1); }
     .embed-share textarea { flex: 1 1 100%; display: none; width: 100%; min-height: 120px; padding: 10px 12px; border-radius: 8px; border: 1px solid var(--border); background: #070b13; color: #BAC2D2; font: 12.5px/1.5 ui-monospace, Menlo, Consolas, monospace; resize: vertical; }
     .embed-share.open textarea { display: block; }
+
+    /* ===== Onderste deel homepage (modern) ===== */
+    .hb-head { max-width: 640px; margin-bottom: 32px; }
+    .hb-head-row { max-width: none; display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; }
+    .hb-head-row > div { max-width: 640px; }
+    .hb-kicker { display: inline-block; font-size: 12.5px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--blue); margin-bottom: 10px; }
+    .hb-head h2, .hb-about h2, .hb-faq h2 { font-family: var(--font-display); font-weight: 800; font-size: 36px; letter-spacing: -0.5px; line-height: 1.15; margin: 0 0 10px; }
+    .hb-head p, .hb-faq-side > p { color: var(--text-dim); font-size: 16.5px; line-height: 1.65; margin: 0; }
+    .hb-all { flex: none; font-weight: 600; font-size: 15px; color: var(--blue); padding: 10px 16px; border: 1px solid var(--border); border-radius: 999px; background: #fff; transition: border-color .2s, background .2s; }
+    .hb-all:hover { border-color: var(--blue); background: #F3F6FF; }
+
+    .hb-tools { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .hb-tool { position: relative; display: flex; gap: 20px; align-items: flex-start; padding: 28px 28px 26px; background: #fff; border: 1px solid var(--border); border-radius: 18px; box-shadow: 0 1px 2px rgba(16,24,40,.04), 0 8px 24px rgba(16,24,40,.05); transition: transform .2s, box-shadow .2s, border-color .2s; color: inherit; }
+    .hb-tool:hover { transform: translateY(-3px); border-color: #C9D6F5; box-shadow: 0 2px 4px rgba(16,24,40,.05), 0 16px 36px rgba(16,24,40,.09); }
+    .hb-tool-ic { flex: none; width: 52px; height: 52px; border-radius: 14px; display: flex; align-items: center; justify-content: center; }
+    .hb-tool-ic svg { width: 26px; height: 26px; }
+    .ic-blue { background: linear-gradient(135deg, #E8EFFF, #D6E3FF); color: var(--blue); }
+    .ic-orange { background: linear-gradient(135deg, #FFF1E6, #FFE0C7); color: #EA580C; }
+    .hb-tool-body { display: flex; flex-direction: column; gap: 8px; padding-right: 36px; }
+    .hb-tool-body strong { font-size: 20px; color: var(--text); line-height: 1.3; }
+    .hb-tool-txt { color: var(--text-dim); font-size: 15.5px; line-height: 1.6; }
+    .hb-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+    .hb-chips span { font-size: 12.5px; font-weight: 600; color: var(--text-dim); background: #F3F5F9; border: 1px solid #E6EAF1; border-radius: 999px; padding: 4px 10px; }
+    .hb-go { position: absolute; top: 26px; right: 24px; width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: #F3F6FF; color: var(--blue); font-weight: 700; transition: background .2s, color .2s, transform .2s; }
+    .hb-tool:hover .hb-go { background: var(--blue); color: #fff; transform: translateX(3px); }
+
+    .hb-arts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .hb-art { display: flex; flex-direction: column; background: #fff; border: 1px solid var(--border); border-radius: 18px; overflow: hidden; color: inherit; box-shadow: 0 1px 2px rgba(16,24,40,.04), 0 8px 24px rgba(16,24,40,.05); transition: transform .2s, box-shadow .2s; }
+    .hb-art:hover { transform: translateY(-4px); box-shadow: 0 2px 4px rgba(16,24,40,.05), 0 18px 40px rgba(16,24,40,.10); }
+    .hb-art-img { position: relative; display: block; aspect-ratio: 16/10; overflow: hidden; background: radial-gradient(120% 90% at 70% 30%, #E9EFFF 0%, #F4F6FB 60%, #F8F9FC 100%); border-bottom: 1px solid #EEF1F6; }
+    .hb-art:nth-child(2) .hb-art-img { background: radial-gradient(120% 90% at 70% 30%, #FFEEDF 0%, #F7F4F2 60%, #F9F8F7 100%); }
+    .hb-art:nth-child(3) .hb-art-img { background: radial-gradient(120% 90% at 70% 30%, #FDE8E8 0%, #F7F4F5 60%, #F9F8F9 100%); }
+    .hb-art-img img { width: 100%; height: 100%; object-fit: contain; padding: 14px 18px 6px; display: block; transition: transform .4s; }
+    .hb-art:hover .hb-art-img img { transform: scale(1.04); }
+    .hb-tag { position: absolute; top: 12px; left: 12px; font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 999px; background: rgba(255,255,255,.94); color: var(--blue); box-shadow: 0 2px 8px rgba(0,0,0,.12); }
+    .hb-tag.tag-an { color: #C2410C; }
+    .hb-art-body { display: flex; flex-direction: column; gap: 8px; padding: 20px 22px 22px; flex: 1; }
+    .hb-art-body h3 { font-size: 18px; font-weight: 700; line-height: 1.4; color: var(--text); margin: 0; }
+    .hb-art-txt { color: var(--text-dim); font-size: 15px; line-height: 1.6; }
+    .hb-art-foot { margin-top: auto; padding-top: 14px; display: flex; justify-content: space-between; align-items: center; font-size: 13.5px; color: var(--text-muted); border-top: 1px solid #EEF1F6; }
+    .hb-read { color: var(--blue); font-weight: 600; }
+
+    .hb-about { display: grid; grid-template-columns: 220px 1fr; gap: 40px; background: #fff; border: 1px solid var(--border); border-radius: 22px; padding: 40px 44px; box-shadow: 0 1px 2px rgba(16,24,40,.04), 0 8px 24px rgba(16,24,40,.05); }
+    .hb-about-side { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px; padding-top: 6px; }
+    .hb-avatar { width: 112px; height: 112px; border-radius: 50%; background: linear-gradient(135deg, var(--blue), var(--orange)); color: #fff; font: 800 46px var(--font-display); display: flex; align-items: center; justify-content: center; margin-bottom: 12px; box-shadow: 0 0 0 6px #F3F6FF; }
+    .hb-who { display: flex; flex-direction: column; gap: 2px; }
+    .hb-about-side strong { font-size: 18px; color: var(--text); }
+    .hb-about-side span { font-size: 14px; color: var(--text-muted); }
+    .hb-about-main p { color: var(--text-dim); font-size: 16.5px; line-height: 1.75; margin: 0 0 12px; }
+    .hb-about-main p strong { color: var(--text); }
+    .hb-trust { list-style: none; padding: 0; margin: 18px 0 14px; display: flex; flex-wrap: wrap; gap: 8px; }
+    .hb-trust li { display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 600; color: var(--text); background: #F6F8FB; border: 1px solid #E6EAF1; border-radius: 999px; padding: 7px 14px 7px 8px; }
+    .hb-check { width: 20px; height: 20px; border-radius: 50%; background: #DCFCE7; color: #15803D; font-size: 12px; display: flex; align-items: center; justify-content: center; }
+    .hb-about-main .hb-note { font-size: 13.5px; color: var(--text-muted); margin: 0; }
+
+    .hb-faq { display: grid; grid-template-columns: 340px 1fr; gap: 56px; align-items: start; }
+    .hb-faq-side { position: sticky; top: 96px; }
+    .hb-faq-cta { margin-top: 24px; padding: 20px 22px; border-radius: 16px; background: linear-gradient(135deg, #F3F6FF, #FFF6EE); border: 1px solid #E3E9F7; display: flex; flex-direction: column; gap: 6px; }
+    .hb-faq-cta strong { font-size: 16px; color: var(--text); }
+    .hb-faq-cta span { font-size: 14.5px; color: var(--text-dim); line-height: 1.55; }
+    .hb-faq-cta a { margin-top: 4px; font-weight: 600; color: var(--blue); }
+    .faq-list.hb-faq-list { max-width: none; margin: 0; display: flex; flex-direction: column; gap: 10px; }
+    .hb-faq-list .faq-item { background: #fff; border: 1px solid var(--border); border-radius: 14px; transition: border-color .2s, box-shadow .2s; }
+    .hb-faq-list .faq-item:hover { border-color: #C9D6F5; }
+    .hb-faq-list .faq-item.open { border-color: #C9D6F5; box-shadow: 0 8px 24px rgba(16,24,40,.06); }
+    .hb-faq-list .faq-q { padding: 18px 20px; font-size: 16px; font-weight: 600; }
+    .hb-faq-list .faq-q:hover { color: var(--text); }
+    .hb-faq-list .faq-arrow { width: 30px; height: 30px; border-radius: 50%; background: #F3F6FF; color: var(--blue); display: flex; align-items: center; justify-content: center; transition: transform .3s, background .2s, color .2s; }
+    .hb-faq-list .faq-item.open .faq-arrow { transform: rotate(180deg); background: var(--blue); color: #fff; }
+    .hb-faq-list .faq-a-inner { padding: 0 20px 20px; font-size: 15.5px; }
+
+    .hb-disc-wrap { padding-top: 0 !important; }
+    .hb-disc { display: flex; gap: 10px; max-width: none; margin: 0; font-size: 13.5px; line-height: 1.7; color: var(--text-muted); padding-top: 28px; border-top: 1px solid #EEF1F6; }
+    .hb-disc strong { color: var(--text-dim); }
+    .hb-disc > span:first-child { font-size: 16px; line-height: 1.4; color: var(--text-muted); }
+
+    @media (max-width: 1000px) {
+      .hb-arts { grid-template-columns: 1fr 1fr; }
+      .hb-faq { grid-template-columns: 1fr; gap: 28px; }
+      .hb-faq-side { position: static; }
+    }
+    @media (max-width: 760px) {
+      .hb-head h2, .hb-about h2, .hb-faq h2 { font-size: 28px; }
+      .hb-head-row { flex-direction: column; align-items: flex-start; }
+      .hb-tools, .hb-arts { grid-template-columns: 1fr; }
+      .hb-tool { padding: 22px 20px; gap: 14px; flex-direction: column; }
+      .hb-tool-body { padding-right: 0; }
+      .hb-trust li { border-radius: 12px; }
+      .hb-tool-ic { width: 44px; height: 44px; }
+      .hb-go { top: 20px; right: 18px; width: 32px; height: 32px; }
+      .hb-about { grid-template-columns: 1fr; gap: 20px; padding: 28px 22px; }
+      .hb-about-side { flex-direction: row; text-align: left; gap: 14px; }
+      .hb-avatar { width: 64px; height: 64px; font-size: 28px; margin: 0; box-shadow: 0 0 0 4px #F3F6FF; }
+      
+      .hb-faq-list .faq-q { padding: 16px; font-size: 15px; }
+      .hb-faq-list .faq-a-inner { padding: 0 16px 16px; font-size: 15px; }
+    }
+
   </style>
 </head>
 <body>
@@ -556,121 +654,164 @@
     </div>
   </section>
 
-  <!-- ============ 5. MEER TOOLS (TABS) ============ -->
+  <!-- ============ 5. MEER TOOLS ============ -->
   <section class="section band" id="tools">
-    <div class="section-header"><h2>Meer gratis tools</h2></div>
-    <div class="tool-cards">
-      <a class="tool-card" href="/bol-commissie-berekenen">
-        <span class="tool-card-ic">&#128202;</span>
-        <strong>Commissie berekenen</strong>
-        <span>Zoek de commissie van je categorie op en reken uit wat bol per verkoop inhoudt, inclusief btw over de commissie.</span>
-        <span class="tool-card-go">Naar de commissietool &#8594;</span>
+    <div class="hb-head">
+      <span class="hb-kicker">Rekentools</span>
+      <h2>Meer gratis tools</h2>
+      <p>Geen account, geen download. Alles rekent direct in je browser.</p>
+    </div>
+    <div class="hb-tools">
+      <a class="hb-tool" href="/bol-commissie-berekenen">
+        <span class="hb-tool-ic ic-blue" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>
+        <span class="hb-tool-body">
+          <strong>Commissie berekenen</strong>
+          <span class="hb-tool-txt">Zoek je productgroep op en zie wat bol per verkoop inhoudt, inclusief btw over de commissie.</span>
+          <span class="hb-chips"><span>Offici&euml;le bol-tarieven</span><span>Vast bedrag per prijsklasse</span><span>Btw over commissie</span></span>
+        </span>
+        <span class="hb-go" aria-hidden="true">&#8594;</span>
       </a>
-      <a class="tool-card" href="/koopblok-check">
-        <span class="tool-card-ic">&#127942;</span>
-        <strong>Koopblok Check</strong>
-        <span>Vergelijk je prijs, levertijd en kwaliteitsscore met de koopblok-houder en zie waar je moet verbeteren.</span>
-        <span class="tool-card-go">Naar de Koopblok Check &#8594;</span>
+      <a class="hb-tool" href="/koopblok-check">
+        <span class="hb-tool-ic ic-orange" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4zM7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <span class="hb-tool-body">
+          <strong>Koopblok Check</strong>
+          <span class="hb-tool-txt">Vergelijk je prijs, levertijd en kwaliteitsscore met de koopblok-houder en zie waar je moet verbeteren.</span>
+          <span class="hb-chips"><span>Prijs en levertijd</span><span>Kwaliteitsscore</span><span>Margecheck</span></span>
+        </span>
+        <span class="hb-go" aria-hidden="true">&#8594;</span>
       </a>
     </div>
   </section>
 
   <!-- ============ 7. ARTIKELEN ============ -->
   <section class="section" id="artikelen">
-    <div class="section-header"><h2>Gidsen &amp; Reviews</h2><a href="/artikelen/">Alle gidsen &#8594;</a></div>
-    <div class="articles-grid">
-      <a class="article-card" href="artikelen/verkopen-op-bol-com">
-        <span class="article-tag tag-guide">Gids</span>
-        <h3>Verkopen op bol.com: het complete stappenplan [2026]</h3>
-        <p>Van KvK-registratie tot je eerste verkoop.</p>
-        <div class="read-time">12 min leestijd</div>
+    <div class="hb-head hb-head-row">
+      <div>
+        <span class="hb-kicker">Leren verkopen</span>
+        <h2>Gidsen &amp; Reviews</h2>
+        <p>Eerlijke uitleg over verkopen op bol, gecontroleerd op de regels van 2026.</p>
+      </div>
+      <a class="hb-all" href="/artikelen/">Alle gidsen &#8594;</a>
+    </div>
+    <div class="hb-arts">
+      <a class="hb-art" href="artikelen/verkopen-op-bol-com">
+        <span class="hb-art-img"><img src="/illustraties/gidsen.svg" alt="" width="560" height="420" loading="lazy"><span class="hb-tag">Gids</span></span>
+        <span class="hb-art-body">
+          <h3>Verkopen op bol.com: het complete stappenplan [2026]</h3>
+          <span class="hb-art-txt">Van KvK-registratie tot je eerste verkoop.</span>
+          <span class="hb-art-foot"><span>12 min leestijd</span><span class="hb-read">Lees de gids &#8594;</span></span>
+        </span>
       </a>
-      <a class="article-card" href="artikelen/koopblok-winnen">
-        <span class="article-tag tag-tips">Gids</span>
-        <h3>Koopblok bol.com: zo win je het in 2026</h3>
-        <p>Prijs, levering en de nieuwe kwaliteitsscore: hoe bol het koopblok bepaalt.</p>
-        <div class="read-time">10 min leestijd</div>
+      <a class="hb-art" href="artikelen/koopblok-winnen">
+        <span class="hb-art-img"><img src="/illustraties/koopblok.svg" alt="" width="560" height="420" loading="lazy"><span class="hb-tag">Gids</span></span>
+        <span class="hb-art-body">
+          <h3>Koopblok bol.com: zo win je het in 2026</h3>
+          <span class="hb-art-txt">Prijs, levering en de nieuwe kwaliteitsscore: hoe bol het koopblok bepaalt.</span>
+          <span class="hb-art-foot"><span>10 min leestijd</span><span class="hb-read">Lees de gids &#8594;</span></span>
+        </span>
       </a>
-      <a class="article-card" href="artikelen/waarom-verkopers-stoppen">
-        <span class="article-tag tag-guide">Analyse</span>
-        <h3>Waarom 6.500+ verkopers stopten met bol.com</h3>
-        <p>De 7 redenen en hoe jij het anders doet.</p>
-        <div class="read-time">10 min leestijd</div>
+      <a class="hb-art" href="artikelen/waarom-verkopers-stoppen">
+        <span class="hb-art-img"><img src="/illustraties/stoppen.svg" alt="" width="560" height="420" loading="lazy"><span class="hb-tag tag-an">Analyse</span></span>
+        <span class="hb-art-body">
+          <h3>Waarom 6.500+ verkopers stopten met bol.com</h3>
+          <span class="hb-art-txt">De 7 redenen en hoe jij het anders doet.</span>
+          <span class="hb-art-foot"><span>10 min leestijd</span><span class="hb-read">Lees de analyse &#8594;</span></span>
+        </span>
       </a>
     </div>
   </section>
 
   <!-- ============ 5. WIE ZIT ERACHTER ============ -->
   <section class="section band">
-    <div class="about">
-      <div class="about-avatar" aria-hidden="true">R</div>
-      <div>
+    <div class="hb-about">
+      <div class="hb-about-side">
+        <div class="hb-avatar" aria-hidden="true">R</div>
+        <div class="hb-who"><strong>Riley</strong><span>Maker van BolWijzer</span></div>
+      </div>
+      <div class="hb-about-main">
+        <span class="hb-kicker">Over BolWijzer</span>
         <h2>Wie zit achter BolWijzer?</h2>
         <p>Hoi, ik ben <strong>Riley</strong>. Ik heb bijna twee jaar zelf op bol.com verkocht. Het lastigste vond ik niet het verkopen, maar het kiezen: welk product levert na commissie, verzending en retouren echt iets op?</p>
         <p>Ik wou dat ik deze website toen had gehad om mijn productkeuze te verbeteren. Daarom heb ik BolWijzer gemaakt: gratis rekentools en eerlijke uitleg, zodat jij v&oacute;&oacute;r de inkoop weet waar je aan begint.</p>
-        <p class="about-note">BolWijzer is onafhankelijk en niet gelieerd aan bol.com. Sommige tools die ik aanraad zijn partnerlinks, dat staat er dan altijd bij.</p>
+        <ul class="hb-trust">
+          <li><span class="hb-check" aria-hidden="true">&#10003;</span>Bijna 2 jaar zelf verkoper op bol</li>
+          <li><span class="hb-check" aria-hidden="true">&#10003;</span>Tarieven gecontroleerd op 20 december 2026</li>
+          <li><span class="hb-check" aria-hidden="true">&#10003;</span>Onafhankelijk, niet gelieerd aan bol.com</li>
+        </ul>
+        <p class="hb-note">Sommige tools die ik aanraad zijn partnerlinks, dat staat er dan altijd bij.</p>
       </div>
     </div>
   </section>
 
   <!-- ============ 8. FAQ ============ -->
   <section class="section" id="faq">
-    <div class="section-header" style="justify-content:center;"><h2>Veelgestelde vragen</h2></div>
-    <div class="faq-list">
+    <div class="hb-faq">
+      <div class="hb-faq-side">
+        <span class="hb-kicker">Vragen</span>
+        <h2>Veelgestelde vragen</h2>
+        <p>Korte antwoorden over winst, commissie, btw en retouren op bol.com.</p>
+        <div class="hb-faq-cta">
+          <strong>Staat je vraag er niet bij?</strong>
+          <span>In de gidsen leggen we alles stap voor stap uit.</span>
+          <a href="/artikelen/">Naar de gidsen &#8594;</a>
+        </div>
+      </div>
+      <div class="faq-list hb-faq-list">
       <div class="faq-item">
-        <button class="faq-q" onclick="toggleFaq(this)">Hoe bereken ik mijn winst op bol.com?<span class="faq-arrow">+</span></button>
+        <button class="faq-q" onclick="toggleFaq(this)">Hoe bereken ik mijn winst op bol.com?<span class="faq-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
         <div class="faq-a"><div class="faq-a-inner">Trek van je verkoopprijs eerst de btw af (bij 21% btw deel je door 1,21). Haal daarna je inkoopprijs, de bol-commissie (percentage over de prijs incl. btw plus een vast bedrag), je verzendkosten en je retourkosten eraf. Wat overblijft is je netto winst per verkoop. Onze gratis winstcalculator doet dit automatisch.</div></div>
       </div>
       <div class="faq-item">
-        <button class="faq-q" onclick="toggleFaq(this)">Hoe werkt de BolWijzer winstcalculator?<span class="faq-arrow">+</span></button>
+        <button class="faq-q" onclick="toggleFaq(this)">Hoe werkt de BolWijzer winstcalculator?<span class="faq-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
         <div class="faq-a"><div class="faq-a-inner">Je vult je verkoopprijs (incl. BTW), inkoopprijs (excl. BTW) en productcategorie in. De calculator vult een gangbaar commissietarief in binnen de bandbreedte die bol voor die categorie publiceert. Weet je je exacte tarief uit je verkoopaccount, dan pas je het percentage en het vaste bedrag zelf aan. Vervolgens kies je je verzendmethode, pakketgrootte en bestemming. De berekening toont je netto winst, bruto marge en ROI per verkoop. Alles draait in je browser, er wordt niks opgeslagen.</div></div>
       </div>
       <div class="faq-item">
-        <button class="faq-q" onclick="toggleFaq(this)">Is deze tool echt 100% gratis?<span class="faq-arrow">+</span></button>
+        <button class="faq-q" onclick="toggleFaq(this)">Is deze tool echt 100% gratis?<span class="faq-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
         <div class="faq-a"><div class="faq-a-inner">Ja, volledig gratis. Geen account, geen registratie, geen verborgen kosten. BolWijzer is een onafhankelijk platform dat gratis tools bouwt voor bol.com verkopers. We verdienen een kleine commissie via links naar tools die we reviewen, maar jij betaalt daar nooit extra voor.</div></div>
       </div>
       <div class="faq-item">
-        <button class="faq-q" onclick="toggleFaq(this)">Hoe betrouwbaar zijn de commissiepercentages?<span class="faq-arrow">+</span></button>
+        <button class="faq-q" onclick="toggleFaq(this)">Hoe betrouwbaar zijn de commissiepercentages?<span class="faq-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
         <div class="faq-a"><div class="faq-a-inner">Bol publiceert per categorie een bandbreedte, bijvoorbeeld 4,1% tot 20,7% voor Speelgoed/Spellen. Het exacte tarief hangt af van de productgroep en de verkoopprijs. Wij gebruiken de bandbreedtes van het bol Partnerplatform (gecontroleerd op 20 december 2026) en vullen een gangbaar tarief in, dat je zelf kunt aanpassen. Controleer altijd het exacte bedrag in je eigen verkoopaccount bij 'Artikelen' voor de definitieve commissie.</div></div>
       </div>
       <div class="faq-item">
-        <button class="faq-q" onclick="toggleFaq(this)">Wat is een goede marge op bol.com?<span class="faq-arrow">+</span></button>
-        <div class="faq-a"><div class="faq-a-inner">Als vuistregel: richt op minimaal <strong>30% bruto marge</strong> (verkoopprijs excl. btw minus inkoopprijs minus commissie). Na aftrek van verzending, retouren en overige kosten wil je minimaal <strong>15-20% netto marge</strong> overhouden. Producten onder de 15% netto zijn risicovol, vooral in categorieën met hoge retouren.</div></div>
+        <button class="faq-q" onclick="toggleFaq(this)">Wat is een goede marge op bol.com?<span class="faq-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+        <div class="faq-a"><div class="faq-a-inner">Als vuistregel: richt op minimaal <strong>30% bruto marge</strong> (verkoopprijs excl. btw minus inkoopprijs minus commissie). Na aftrek van verzending, retouren en overige kosten wil je minimaal <strong>20% netto marge</strong> overhouden. Tussen 10 en 20% is krap, onder de 10% is risicovol, vooral in categorieën met hoge retouren.</div></div>
       </div>
       <div class="faq-item">
-        <button class="faq-q" onclick="toggleFaq(this)">Wat is een realistisch retourpercentage?<span class="faq-arrow">+</span></button>
+        <button class="faq-q" onclick="toggleFaq(this)">Wat is een realistisch retourpercentage?<span class="faq-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
         <div class="faq-a"><div class="faq-a-inner">Dit verschilt sterk per categorie. Richtlijnen: <strong>Kleding &amp; Mode: 20-30%</strong>, Schoenen: 15-25%, Elektronica: 5-10%, Speelgoed: 3-8%, Boeken: 1-3%. De calculator laat je zelf het percentage instellen zodat je kunt zien hoe het je winst beinvloedt.</div></div>
       </div>
       <div class="faq-item">
-        <button class="faq-q" onclick="toggleFaq(this)">Wat is het verschil tussen bruto marge en netto winst?<span class="faq-arrow">+</span></button>
+        <button class="faq-q" onclick="toggleFaq(this)">Wat is het verschil tussen bruto marge en netto winst?<span class="faq-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
         <div class="faq-a"><div class="faq-a-inner"><strong>Bruto marge</strong> = (verkoopprijs excl. btw - inkoopprijs - commissie) / verkoopprijs excl. btw. Dit is je marge voordat je verzending en retouren aftrekt. <strong>Netto winst</strong> = wat er overblijft na de btw die je afdraagt en alle kosten (commissie + vast bedrag + verzending + retourkosten). De netto winst is wat je daadwerkelijk overhoudt per verkoop.</div></div>
       </div>
       <div class="faq-item">
-        <button class="faq-q" onclick="toggleFaq(this)">Hoe zit het met BTW bij inkoop en verkoop?<span class="faq-arrow">+</span></button>
+        <button class="faq-q" onclick="toggleFaq(this)">Hoe zit het met BTW bij inkoop en verkoop?<span class="faq-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
         <div class="faq-a"><div class="faq-a-inner">Je verkoopprijs op bol.com is altijd inclusief BTW (21%). Je inkoopprijs is meestal exclusief BTW als je bij een leverancier koopt. De BTW die je ontvangt van klanten draag je af aan de Belastingdienst, minus de BTW die je zelf hebt betaald op inkoop. De calculator vraagt daarom om je verkoopprijs incl. BTW en inkoopprijs excl. BTW.</div></div>
       </div>
       <div class="faq-item">
-        <button class="faq-q" onclick="toggleFaq(this)">Kan ik de calculator voor meerdere producten tegelijk gebruiken?<span class="faq-arrow">+</span></button>
+        <button class="faq-q" onclick="toggleFaq(this)">Kan ik de calculator voor meerdere producten tegelijk gebruiken?<span class="faq-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
         <div class="faq-a"><div class="faq-a-inner">De calculator op deze pagina rekent &eacute;&eacute;n product tegelijk. Wil je meerdere producten naast elkaar zetten? Gebruik dan de gratis <a href="#productcheck" style="color:var(--blue-soft)">Productcheck-spreadsheet</a>: tot 100 producten, met minimumprijs, advertentieruimte en voorraadcheck. Werkt in Google Sheets en Excel.</div></div>
       </div>
       <div class="faq-item">
-        <button class="faq-q" onclick="toggleFaq(this)">Zijn LVB-kosten, advertenties en verpakking meegenomen?<span class="faq-arrow">+</span></button>
+        <button class="faq-q" onclick="toggleFaq(this)">Zijn LVB-kosten, advertenties en verpakking meegenomen?<span class="faq-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
         <div class="faq-a"><div class="faq-a-inner">De calculator bevat de belangrijkste kostenposten: de btw die je afdraagt, commissie, verzendkosten en retourkosten. <strong>Niet meegenomen</strong> zijn: LVB-opslagkosten, bol.com advertentiekosten (Sponsored Products), verpakkingsmateriaal, en je eigen tijd/overhead. In de praktijk liggen je werkelijke kosten dus iets hoger dan het resultaat.</div></div>
       </div>
       <div class="faq-item">
-        <button class="faq-q" onclick="toggleFaq(this)">Hoe vaak worden de tarieven bijgewerkt?<span class="faq-arrow">+</span></button>
+        <button class="faq-q" onclick="toggleFaq(this)">Hoe vaak worden de tarieven bijgewerkt?<span class="faq-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
         <div class="faq-a"><div class="faq-a-inner">We controleren de bol.com commissietarieven en verzendtarieven bij elke grote tariefwijziging van bol.com of de vervoerders. De commissie-bandbreedtes zijn voor het laatst gecontroleerd op 20 december 2026. Bij significante wijzigingen updaten we de calculator zo snel mogelijk.</div></div>
       </div>
       <div class="faq-item">
-        <button class="faq-q" onclick="toggleFaq(this)">Waarom is mijn werkelijke commissie anders dan de calculator toont?<span class="faq-arrow">+</span></button>
+        <button class="faq-q" onclick="toggleFaq(this)">Waarom is mijn werkelijke commissie anders dan de calculator toont?<span class="faq-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
         <div class="faq-a"><div class="faq-a-inner">Bol.com hanteert soms afwijkende percentages per subcategorie of prijsklasse. Ook zijn er tijdelijke verlaagde commissies voor geselecteerde artikelen. De calculator vult een gangbaar tarief in; vul je exacte tarief in als dat afwijkt. Controleer je exacte commissie altijd in je verkoopaccount onder 'Artikelen'.</div></div>
+      </div>
       </div>
     </div>
   </section>
 
   <!-- ============ 9. DISCLAIMER ============ -->
-  <section class="section" style="padding-top:0;">
-    <div class="disclaimer-box"><strong>Disclaimer:</strong> de calculators geven een indicatie op basis van publiek beschikbare tarieven van bol.com, PostNL, DHL en DPD (commissie gecontroleerd op 20 december 2026). BolWijzer is niet gelieerd aan bol.com en geeft geen financieel advies. Sommige links zijn affiliate links, zonder extra kosten voor jou.</div>
+  <section class="section hb-disc-wrap">
+    <p class="hb-disc"><span aria-hidden="true">&#9432;</span> <span><strong>Disclaimer:</strong> de calculators geven een indicatie op basis van publiek beschikbare tarieven van bol.com, PostNL, DHL en DPD (commissie gecontroleerd op 20 december 2026). BolWijzer is niet gelieerd aan bol.com en geeft geen financieel advies. Sommige links zijn affiliate links, zonder extra kosten voor jou.</span></p>
   </section>
 
   <!-- ============ 10. NEWSLETTER ============ -->
