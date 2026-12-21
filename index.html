@@ -30,7 +30,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "BolWijzer", "url": "https://bolwijzer.nl", "description": "Gratis bol.com winstcalculator en tools voor verkopers", "image": "https://bolwijzer.nl/og/home.jpg"}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "BolWijzer Winstcalculator", "url": "https://bolwijzer.nl/#calculator", "description": "Gratis bol.com winstcalculator 2026. Bereken je netto winst inclusief commissie, verzendkosten, retouren en BTW per productcategorie.", "applicationCategory": "BusinessApplication", "operatingSystem": "Web", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "image": "https://bolwijzer.nl/og/home.jpg"}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Hoe bereken ik mijn winst op bol.com?", "acceptedAnswer": {"@type": "Answer", "text": "Trek van je verkoopprijs eerst de btw af (bij 21% btw deel je door 1,21). Haal daarna je inkoopprijs, de bol-commissie (percentage over de prijs incl. btw plus een vast bedrag), je verzendkosten en je retourkosten eraf. Wat overblijft is je netto winst per verkoop. Onze gratis winstcalculator doet dit automatisch."}}, {"@type": "Question", "name": "Hoe werkt de BolWijzer winstcalculator?", "acceptedAnswer": {"@type": "Answer", "text": "Vul je verkoopprijs, inkoopprijs en productcategorie in. De calculator vult een gangbaar commissietarief in binnen de bandbreedte van bol, dat je zelf kunt aanpassen, en rekent verzendkosten en retourkosten mee. Je ziet direct je netto winst, bruto marge en ROI per verkoop."}}, {"@type": "Question", "name": "Is de calculator echt gratis?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, 100% gratis. Geen account nodig, geen registratie, geen verborgen kosten. De berekening draait volledig in je browser, we slaan geen data op."}}, {"@type": "Question", "name": "Wat is een goede marge op bol.com?", "acceptedAnswer": {"@type": "Answer", "text": "Een bruto marge van minimaal 30% is een gezonde richtlijn. Na aftrek van alle kosten (commissie, verzending, retouren) wil je minimaal 20% netto marge overhouden. Tussen 10 en 20% is krap."}}, {"@type": "Question", "name": "Hoe hoog is de bol.com commissie?", "acceptedAnswer": {"@type": "Answer", "text": "De commissie verschilt per productcategorie. Bol publiceert per categorie een bandbreedte: van 2,1% (Communicatie, Computers/Video games) tot 20,7% (Persoonlijke accessoires, Speelgoed/Spellen) van de prijs incl. btw, plus een vast bedrag per artikel. Bij de meeste productgroepen is dat 0,25 euro tot 10 euro, 0,45 euro tot 20 euro en 0,95 euro daarboven, en veel artikelen hebben 12,4%. Je exacte tarief zie je in je verkoopaccount."}}]}</script>
-  <link rel="stylesheet" href="style.css?v=20261221e">
+  <link rel="stylesheet" href="style.css?v=20261221f">
 <script>if(/[?&]embed=1\b/.test(location.search))document.documentElement.classList.add("embed");</script>
   <style>
     /* EXTRA STYLES FOR REDESIGN */
@@ -282,20 +282,6 @@
     .hb-tool:hover .hb-go { background: var(--blue); color: #fff; transform: translateX(3px); }
 
     .hb-arts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
-    .hb-art { display: flex; flex-direction: column; background: #fff; border: 1px solid var(--border); border-radius: 18px; overflow: hidden; color: inherit; box-shadow: 0 1px 2px rgba(16,24,40,.04), 0 8px 24px rgba(16,24,40,.05); transition: transform .2s, box-shadow .2s; }
-    .hb-art:hover { transform: translateY(-4px); box-shadow: 0 2px 4px rgba(16,24,40,.05), 0 18px 40px rgba(16,24,40,.10); }
-    .hb-art-img { position: relative; display: block; aspect-ratio: 16/10; overflow: hidden; background: radial-gradient(120% 90% at 70% 30%, #E9EFFF 0%, #F4F6FB 60%, #F8F9FC 100%); border-bottom: 1px solid #EEF1F6; }
-    .hb-art:nth-child(2) .hb-art-img { background: radial-gradient(120% 90% at 70% 30%, #FFEEDF 0%, #F7F4F2 60%, #F9F8F7 100%); }
-    .hb-art:nth-child(3) .hb-art-img { background: radial-gradient(120% 90% at 70% 30%, #FDE8E8 0%, #F7F4F5 60%, #F9F8F9 100%); }
-    .hb-art-img img { width: 100%; height: 100%; object-fit: contain; padding: 14px 18px 6px; display: block; transition: transform .4s; }
-    .hb-art:hover .hb-art-img img { transform: scale(1.04); }
-    .hb-tag { position: absolute; top: 12px; left: 12px; font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 999px; background: rgba(255,255,255,.94); color: var(--blue); box-shadow: 0 2px 8px rgba(0,0,0,.12); }
-    .hb-tag.tag-an { color: #C2410C; }
-    .hb-art-body { display: flex; flex-direction: column; gap: 8px; padding: 20px 22px 22px; flex: 1; }
-    .hb-art-body h3 { font-size: 18px; font-weight: 700; line-height: 1.4; color: var(--text); margin: 0; }
-    .hb-art-txt { color: var(--text-dim); font-size: 15px; line-height: 1.6; }
-    .hb-art-foot { margin-top: auto; padding-top: 14px; display: flex; justify-content: space-between; align-items: center; font-size: 13.5px; color: var(--text-muted); border-top: 1px solid #EEF1F6; }
-    .hb-read { color: var(--blue); font-weight: 600; }
 
     .hb-about { display: grid; grid-template-columns: 220px 1fr; gap: 40px; background: #fff; border: 1px solid var(--border); border-radius: 22px; padding: 40px 44px; box-shadow: 0 1px 2px rgba(16,24,40,.04), 0 8px 24px rgba(16,24,40,.05); }
     .hb-about-side { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px; padding-top: 6px; }
@@ -694,7 +680,7 @@
       <a class="hb-all" href="/artikelen/">Alle gidsen &#8594;</a>
     </div>
     <div class="hb-arts">
-      <a class="hb-art" href="artikelen/verkopen-op-bol-com">
+      <a class="hb-art t-blue" href="artikelen/verkopen-op-bol-com">
         <span class="hb-art-img"><img src="/illustraties/gidsen.svg" alt="" width="560" height="420" loading="lazy"><span class="hb-tag">Gids</span></span>
         <span class="hb-art-body">
           <h3>Verkopen op bol.com: het complete stappenplan [2026]</h3>
@@ -702,7 +688,7 @@
           <span class="hb-art-foot"><span>12 min leestijd</span><span class="hb-read">Lees de gids &#8594;</span></span>
         </span>
       </a>
-      <a class="hb-art" href="artikelen/koopblok-winnen">
+      <a class="hb-art t-orange" href="artikelen/koopblok-winnen">
         <span class="hb-art-img"><img src="/illustraties/koopblok.svg" alt="" width="560" height="420" loading="lazy"><span class="hb-tag">Gids</span></span>
         <span class="hb-art-body">
           <h3>Koopblok bol.com: zo win je het in 2026</h3>
@@ -710,7 +696,7 @@
           <span class="hb-art-foot"><span>10 min leestijd</span><span class="hb-read">Lees de gids &#8594;</span></span>
         </span>
       </a>
-      <a class="hb-art" href="artikelen/waarom-verkopers-stoppen">
+      <a class="hb-art t-red" href="artikelen/waarom-verkopers-stoppen">
         <span class="hb-art-img"><img src="/illustraties/stoppen.svg" alt="" width="560" height="420" loading="lazy"><span class="hb-tag tag-an">Analyse</span></span>
         <span class="hb-art-body">
           <h3>Waarom 6.500+ verkopers stopten met bol.com</h3>
