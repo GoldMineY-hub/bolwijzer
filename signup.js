@@ -1,6 +1,7 @@
 /* BolWijzer: aanmeldblok voor de gratis Productcheck (Brevo, dubbele bevestiging).
    Plaats <div data-bw-signup></div> (groot) of <div data-bw-signup="compact"></div>. */
 (function () {
+  var T0 = Date.now();
   var FORMS = {
     nee: 'https://a5130788.sibforms.com/serve/MUIFAEmH1f6j4dkxN-vTR5295i6tcvfgV0aPTmalWZ5llZIcwP7Gtkr9RVeZgvEapM0_tSp5Skr15vDuRKqJVh5-iHomZz_D7UCg8zrxl2mbrozhtnC6oNAv00V3BM7PmjulBoSNa5-MaUrsUuv04QZSkUQJwMAWrWHH8UcHXfls_IG86ycI2QUKSoiHtCHUhd3f2hcJ7S_rx2n4cA==',
     ja: 'https://a5130788.sibforms.com/serve/MUIFAF-T5HeRnAnerBiCQvcGEoBMahxkY1scAn2c7oerGjQunL6gBE_3MQ3NITrd4tOzbVFkGzJwZeWLUSBWxqOuqIeh-oEG-92fC_V1_RlfZHDokWwnD5Qj-FKguVA2gqSV25_i1vhtcA0SQN5q8CGklz4QjsN8_7g64_hI31xXhQndDwK3Fmc4NBeSpP3ZLD2rZvONzFTcs5DgmQ=='
@@ -43,6 +44,8 @@
       msg.className = 'bws-msg';
       if (!v) { msg.textContent = 'Kies eerst of je al verkoopt op bol.'; msg.classList.add('err'); return; }
       if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { msg.textContent = 'Vul een geldig e-mailadres in.'; msg.classList.add('err'); return; }
+      /* Botfilter: binnen 3 seconden na laden verstuurd = bot. Lijkt gelukt, maar er gaat niets naar Brevo. */
+      if (Date.now() - T0 < 3000) { form.innerHTML = '<div class="bws-ok"><strong>Bijna klaar! Check je inbox.</strong></div>'; return; }
       var btn = form.querySelector('button'); btn.disabled = true; btn.textContent = 'Even geduld...';
       var fd = new FormData();
       fd.append('EMAIL', email);
