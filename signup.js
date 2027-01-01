@@ -51,8 +51,9 @@
       fd.append('EMAIL', email);
       fd.append('VERKOOPT_AL', v.value);
       fd.append('email_address_check', form.email_address_check.value);
-      fd.append('ts', String(T0));
-      fd.append('js', 'ok-' + (T0 % 9973));
+      var el = Date.now() - T0;
+      fd.append('el', String(el));
+      fd.append('jse', 'ok-' + (el % 9973));
       function verwerk(j) {
         if (j && j.success) {
           try { localStorage.setItem('bw_signed_up', '1'); } catch (e) {}

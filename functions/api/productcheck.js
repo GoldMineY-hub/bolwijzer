@@ -47,6 +47,17 @@ function vanEigenSite(request) {
   } catch (e) { return false; }
 }
 
+// Tijdcheck op basis van hoe lang het formulier open stond (el, gemeten in de browser).
+// Zo maakt een afwijkende klok op de computer van de bezoeker niets uit.
+function tijdOk(fd) {
+  const el = parseInt(fd.get('el') || '', 10);
+  if (!isNaN(el)) return el >= 3000 && el < 86400000 && fd.get('jse') === 'ok-' + (el % 9973);
+  // Oude versie van het formulier (nog in de cache): alleen het token controleren.
+  const ts = parseInt(fd.get('ts') || '0', 10);
+  const age = Date.now() - ts;
+  return !!ts && age > -3600000 && age < 86400000 && fd.get('js') === 'ok-' + (ts % 9973);
+}
+
 export async function onRequestPost({ request, env }) {
   if (!env || !env.BREVO_API_KEY) return json({ success: false, fallback: true }, 503);
   if (!vanEigenSite(request)) return json({ success: false }, 403);
@@ -58,9 +69,7 @@ export async function onRequestPost({ request, env }) {
 
   if ((fd.get('email_address_check') || '') !== '') return stilOk();
 
-  const ts = parseInt(fd.get('ts') || '0', 10);
-  const age = Date.now() - ts;
-  if (!ts || age < 3000 || age > 86400000 || fd.get('js') !== 'ok-' + (ts % 9973)) return stilOk();
+  if (!tijdOk(fd)) return stilOk();
 
   const email = String(fd.get('EMAIL') || '').trim().toLowerCase();
   if (email.length > 254 || !/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/.test(email)) return json({ success: false, message: 'Dit e-mailadres lijkt niet te kloppen. Controleer het even.' });
