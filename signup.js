@@ -51,18 +51,33 @@
       fd.append('EMAIL', email);
       fd.append('VERKOOPT_AL', v.value);
       fd.append('email_address_check', form.email_address_check.value);
-      fd.append('locale', 'nl');
-      fetch(FORMS[v.value] + '?isAjax=1', { method: 'POST', body: fd })
-        .then(function (r) { return r.json().catch(function () { return { success: r.ok }; }); })
-        .then(function (j) {
-          if (j && j.success) {
-            try { localStorage.setItem('bw_signed_up', '1'); } catch (e) {}
-            form.innerHTML = '<div class="bws-ok"><strong>Bijna klaar! Check je inbox.</strong><br>We hebben je een bevestigingsmail gestuurd. Klik op de knop in die mail, dan krijg je de Productcheck direct toegestuurd. Niets ontvangen? Kijk in je spam of reclamemap.</div>';
-          } else {
-            msg.textContent = (j && j.errors && j.errors.EMAIL) ? 'Dit e-mailadres lijkt niet te kloppen. Controleer het even.' : 'Aanmelden lukte niet. Probeer het later nog eens.';
-            msg.classList.add('err'); btn.disabled = false; btn.textContent = 'Stuur mij de Productcheck';
-          }
+      fd.append('ts', String(T0));
+      fd.append('js', 'ok-' + (T0 % 9973));
+      function verwerk(j) {
+        if (j && j.success) {
+          try { localStorage.setItem('bw_signed_up', '1'); } catch (e) {}
+          form.innerHTML = '<div class="bws-ok"><strong>Bijna klaar! Check je inbox.</strong><br>We hebben je een bevestigingsmail gestuurd. Klik op de knop in die mail, dan krijg je de Productcheck direct toegestuurd. Niets ontvangen? Kijk in je spam of reclamemap.</div>';
+        } else {
+          msg.textContent = (j && j.message) ? j.message : ((j && j.errors && j.errors.EMAIL) ? 'Dit e-mailadres lijkt niet te kloppen. Controleer het even.' : 'Aanmelden lukte niet. Probeer het later nog eens.');
+          msg.classList.add('err'); btn.disabled = false; btn.textContent = 'Stuur mij de Productcheck';
+        }
+      }
+      /* Reserve: het Brevo-formulier, als onze eigen aanmeldfunctie (nog) niet beschikbaar is */
+      function viaBrevo() {
+        var bf = new FormData();
+        bf.append('EMAIL', email);
+        bf.append('VERKOOPT_AL', v.value);
+        bf.append('email_address_check', form.email_address_check.value);
+        bf.append('locale', 'nl');
+        return fetch(FORMS[v.value] + '?isAjax=1', { method: 'POST', body: bf })
+          .then(function (r) { return r.json().catch(function () { return { success: r.ok }; }); });
+      }
+      fetch('/api/productcheck', { method: 'POST', body: fd })
+        .then(function (r) {
+          if (r.status === 503 || r.status === 404 || r.status === 405) return viaBrevo();
+          return r.json().catch(function () { return { success: false }; });
         })
+        .then(verwerk)
         .catch(function () {
           msg.textContent = 'Aanmelden lukte niet. Controleer je verbinding en probeer het opnieuw.';
           msg.classList.add('err'); btn.disabled = false; btn.textContent = 'Stuur mij de Productcheck';
